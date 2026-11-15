@@ -1,0 +1,389 @@
+@prefix : <http://www.semanticweb.org/aptonto#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix apt: <http://www.semanticweb.org/aptonto#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/aptonto> .
+
+<http://www.semanticweb.org/aptonto> rdf:type owl:Ontology ;
+                                      dc:creator "Semantic Web Course Project" ;
+                                      dc:date "2026-06-18" ;
+                                      rdfs:comment "An OWL ontology for modeling APT groups, their tactics, techniques, procedures (TTPs), tools, and attribution. Built on MITRE ATT&CK / STIX 2.1, enriched with ETDA (ThaiCERT Threat Group Cards) and Malpedia (Fraunhofer FKIE) actor data. Threat actors are keyed on their MITRE ATT&CK G-ID; ETDA and Malpedia records are linked to the matching MITRE group."@en ;
+                                      rdfs:label "APTOnto: APT Threat Actor Profiling Ontology"@en ;
+                                      owl:versionInfo "0.2.0" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/elements/1.1/creator
+dc:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/date
+dc:date rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/aptonto#attributedTo
+apt:attributedTo rdf:type owl:ObjectProperty ;
+                 rdfs:domain apt:ThreatActor ;
+                 rdfs:range apt:Country ;
+                 rdfs:comment "Origin country of the threat actor."@en ;
+                 rdfs:label "attributed to"@en .
+
+
+###  http://www.semanticweb.org/aptonto#collaboratesWith
+apt:collaboratesWith rdf:type owl:ObjectProperty ,
+                              owl:SymmetricProperty ;
+                     rdfs:domain apt:ThreatActor ;
+                     rdfs:range apt:ThreatActor ;
+                     rdfs:label "collaborates with"@en .
+
+
+###  http://www.semanticweb.org/aptonto#conductedCampaign
+apt:conductedCampaign rdf:type owl:ObjectProperty ;
+                      rdfs:domain apt:ThreatActor ;
+                      rdfs:range apt:Campaign ;
+                      rdfs:label "conducted campaign"@en .
+
+
+###  http://www.semanticweb.org/aptonto#exploits
+apt:exploits rdf:type owl:ObjectProperty ;
+             rdfs:domain apt:ThreatActor ;
+             rdfs:range apt:Vulnerability ;
+             rdfs:label "exploits"@en .
+
+
+###  http://www.semanticweb.org/aptonto#hasAlias
+apt:hasAlias rdf:type owl:ObjectProperty ,
+                      owl:SymmetricProperty ;
+             rdfs:domain apt:ThreatActor ;
+             rdfs:range apt:ThreatActor ;
+             rdfs:comment "Threat actor naming aliases. SYMMETRIC."@en ;
+             rdfs:label "has alias"@en .
+
+
+###  http://www.semanticweb.org/aptonto#implementsTechnique
+apt:implementsTechnique rdf:type owl:ObjectProperty ;
+                        rdfs:domain apt:Software ;
+                        rdfs:range apt:Technique ;
+                        rdfs:label "implements technique"@en .
+
+
+###  http://www.semanticweb.org/aptonto#mitigates
+apt:mitigates rdf:type owl:ObjectProperty ;
+              rdfs:domain apt:Mitigation ;
+              rdfs:range apt:Technique ;
+              rdfs:label "mitigates"@en .
+
+
+###  http://www.semanticweb.org/aptonto#partOfTactic
+apt:partOfTactic rdf:type owl:ObjectProperty ;
+                 rdfs:domain apt:Technique ;
+                 rdfs:range apt:Tactic ;
+                 rdfs:label "part of tactic"@en .
+
+
+###  http://www.semanticweb.org/aptonto#subTechniqueOf
+apt:subTechniqueOf rdf:type owl:ObjectProperty ,
+                            owl:TransitiveProperty ;
+                   rdfs:domain apt:Technique ;
+                   rdfs:range apt:Technique ;
+                   rdfs:comment "A sub-technique is a more specific form of a parent technique. TRANSITIVE."@en ;
+                   rdfs:label "sub-technique of"@en .
+
+
+###  http://www.semanticweb.org/aptonto#targets
+apt:targets rdf:type owl:ObjectProperty ;
+            rdfs:domain apt:ThreatActor ;
+            rdfs:range apt:Target ;
+            rdfs:label "targets"@en .
+
+
+###  http://www.semanticweb.org/aptonto#usedBy
+apt:usedBy rdf:type owl:ObjectProperty ;
+           owl:inverseOf apt:uses ;
+           rdfs:comment "Inverse of uses."@en ;
+           rdfs:label "used by"@en .
+
+
+###  http://www.semanticweb.org/aptonto#uses
+apt:uses rdf:type owl:ObjectProperty ;
+         rdfs:domain apt:ThreatActor ;
+         rdfs:comment "A threat actor uses a technique or software."@en ;
+         rdfs:label "uses"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/aptonto#aliasName
+apt:aliasName rdf:type owl:DatatypeProperty ;
+              rdfs:domain apt:ThreatActor ;
+              rdfs:range xsd:string ;
+              rdfs:comment "An alternative name/synonym for a threat actor, collected from MITRE aliases, ETDA names, and Malpedia synonyms."@en ;
+              rdfs:label "alias name"@en .
+
+
+###  http://www.semanticweb.org/aptonto#cveId
+apt:cveId rdf:type owl:DatatypeProperty ;
+          rdfs:range xsd:string ;
+          rdfs:label "CVE ID"@en .
+
+
+###  http://www.semanticweb.org/aptonto#etdaId
+apt:etdaId rdf:type owl:DatatypeProperty ;
+           rdfs:domain apt:ThreatActor ;
+           rdfs:range xsd:string ;
+           rdfs:comment "Provenance: UUID of the ETDA (ThaiCERT) Threat Group Card for this actor."@en ;
+           rdfs:label "ETDA ID"@en .
+
+
+###  http://www.semanticweb.org/aptonto#firstSeenDate
+apt:firstSeenDate rdf:type owl:DatatypeProperty ;
+                  rdfs:range rdfs:Literal ;
+                  rdfs:comment "Range rdfs:Literal: değer xsd:date, xsd:gYear veya xsd:gYearMonth olabilir (ETDA çoğunlukla yıl verir)."@en ;
+                  rdfs:label "first seen date"@en .
+
+
+###  http://www.semanticweb.org/aptonto#hasDescription
+apt:hasDescription rdf:type owl:DatatypeProperty ;
+                   rdfs:range rdfs:Literal ;
+                   rdfs:comment "Range rdfs:Literal: değerler hem düz string hem de dil etiketli (ör. @en) olabilir."@en ;
+                   rdfs:label "has description"@en .
+
+
+###  http://www.semanticweb.org/aptonto#hasName
+apt:hasName rdf:type owl:DatatypeProperty ;
+            rdfs:range xsd:string ;
+            rdfs:label "has name"@en .
+
+
+###  http://www.semanticweb.org/aptonto#lastActiveDate
+apt:lastActiveDate rdf:type owl:DatatypeProperty ;
+                   rdfs:range rdfs:Literal ;
+                   rdfs:label "last active date"@en .
+
+
+###  http://www.semanticweb.org/aptonto#malpediaId
+apt:malpediaId rdf:type owl:DatatypeProperty ;
+               rdfs:range xsd:string ;
+               rdfs:comment "Provenance: Malpedia (Fraunhofer FKIE) slug, e.g. 'lazarus_group' for actors or 'win.wannacryptor' for malware families."@en ;
+               rdfs:label "Malpedia ID"@en .
+
+
+###  http://www.semanticweb.org/aptonto#mitreId
+apt:mitreId rdf:type owl:DatatypeProperty ;
+            rdfs:range xsd:string ;
+            rdfs:comment "MITRE ATT&CK identifier (e.g., G0007, T1059, S0002)."@en ;
+            rdfs:label "MITRE ID"@en .
+
+
+###  http://www.semanticweb.org/aptonto#motivation
+apt:motivation rdf:type owl:DatatypeProperty ;
+               rdfs:domain apt:ThreatActor ;
+               rdfs:range xsd:string ;
+               rdfs:comment "Primary motivation(s) of the threat actor (ETDA): e.g. 'Information theft and espionage', 'Sabotage and destruction', 'Financial crime'."@en ;
+               rdfs:label "motivation"@en .
+
+
+###  http://www.semanticweb.org/aptonto#sophisticationLevel
+apt:sophisticationLevel rdf:type owl:DatatypeProperty ;
+                        rdfs:range xsd:string ;
+                        rdfs:label "sophistication level"@en .
+
+
+###  http://www.semanticweb.org/aptonto#sponsor
+apt:sponsor rdf:type owl:DatatypeProperty ;
+            rdfs:domain apt:ThreatActor ;
+            rdfs:range xsd:string ;
+            rdfs:comment "Backing sponsor of the threat actor (ETDA). Free text, e.g. state unit."@en ;
+            rdfs:label "sponsor"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/aptonto#APTGroup
+apt:APTGroup rdf:type owl:Class ;
+             rdfs:subClassOf apt:ThreatActor ;
+             rdfs:comment "State-sponsored Advanced Persistent Threat group."@en ;
+             rdfs:label "APT Group"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Backdoor
+apt:Backdoor rdf:type owl:Class ;
+             rdfs:subClassOf apt:Malware ;
+             rdfs:label "Backdoor"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Campaign
+apt:Campaign rdf:type owl:Class ;
+             rdfs:comment "A specific intrusion campaign with a defined timeframe and objectives."@en ;
+             rdfs:label "Campaign"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Country
+apt:Country rdf:type owl:Class ;
+            rdfs:subClassOf apt:Target ;
+            rdfs:comment "A country — either as a target or as an attribution origin."@en ;
+            rdfs:label "Country"@en .
+
+
+###  http://www.semanticweb.org/aptonto#CybercrimeGroup
+apt:CybercrimeGroup rdf:type owl:Class ;
+                    rdfs:subClassOf apt:ThreatActor ;
+                    rdfs:comment "Financially motivated threat group."@en ;
+                    rdfs:label "Cybercrime Group"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Hacktivist
+apt:Hacktivist rdf:type owl:Class ;
+               rdfs:subClassOf apt:ThreatActor ;
+               rdfs:comment "Ideologically motivated threat actor."@en ;
+               rdfs:label "Hacktivist"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Malware
+apt:Malware rdf:type owl:Class ;
+            rdfs:subClassOf apt:Software ;
+            rdfs:label "Malware"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Mitigation
+apt:Mitigation rdf:type owl:Class ;
+               rdfs:comment "A defensive measure against techniques."@en ;
+               rdfs:label "Mitigation"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Organization
+apt:Organization rdf:type owl:Class ;
+                 rdfs:subClassOf apt:Target ;
+                 rdfs:label "Organization"@en .
+
+
+###  http://www.semanticweb.org/aptonto#RAT
+apt:RAT rdf:type owl:Class ;
+        rdfs:subClassOf apt:Malware ;
+        rdfs:label "Remote Access Trojan"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Ransomware
+apt:Ransomware rdf:type owl:Class ;
+               rdfs:subClassOf apt:Malware ;
+               rdfs:label "Ransomware"@en .
+
+
+###  http://www.semanticweb.org/aptonto#RansomwareOperator
+apt:RansomwareOperator rdf:type owl:Class ;
+                       owl:equivalentClass [ owl:intersectionOf ( apt:ThreatActor
+                                                                  [ rdf:type owl:Restriction ;
+                                                                    owl:onProperty apt:uses ;
+                                                                    owl:someValuesFrom apt:Ransomware
+                                                                  ]
+                                                                ) ;
+                                             rdf:type owl:Class
+                                           ] ;
+                       rdfs:comment "Inferred class: actors known to use ransomware."@en ;
+                       rdfs:label "Ransomware Operator"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Sector
+apt:Sector rdf:type owl:Class ;
+           rdfs:subClassOf apt:Target ;
+           rdfs:comment "Industry sector (finance, healthcare, energy, defense...)."@en ;
+           rdfs:label "Sector"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Software
+apt:Software rdf:type owl:Class ;
+             rdfs:comment "Software used in attacks — covers both malware and legitimate tools."@en ;
+             rdfs:label "Software"@en .
+
+
+###  http://www.semanticweb.org/aptonto#StateSponsoredAPT
+apt:StateSponsoredAPT rdf:type owl:Class ;
+                      owl:equivalentClass [ owl:intersectionOf ( apt:APTGroup
+                                                                 [ rdf:type owl:Restriction ;
+                                                                   owl:onProperty apt:attributedTo ;
+                                                                   owl:someValuesFrom apt:Country
+                                                                 ]
+                                                               ) ;
+                                            rdf:type owl:Class
+                                          ] ;
+                      rdfs:comment "Inferred class: APT groups attributed to a state actor."@en ;
+                      rdfs:label "State-Sponsored APT"@en .
+
+
+###  http://www.semanticweb.org/aptonto#SubTechnique
+apt:SubTechnique rdf:type owl:Class ;
+                 rdfs:subClassOf apt:Technique ;
+                 rdfs:comment "A more specific variant of a parent technique."@en ;
+                 rdfs:label "Sub-Technique"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Tactic
+apt:Tactic rdf:type owl:Class ;
+           rdfs:comment "A MITRE ATT&CK Tactic (Kill Chain phase) — e.g., Initial Access, Execution, Lateral Movement."@en ;
+           rdfs:label "Tactic"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Target
+apt:Target rdf:type owl:Class ;
+           rdfs:comment "An entity targeted by a threat actor — sector, country, organization."@en ;
+           rdfs:label "Target"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Technique
+apt:Technique rdf:type owl:Class ;
+              rdfs:comment "An attack technique — the 'how' of achieving a tactic."@en ;
+              rdfs:label "Technique"@en .
+
+
+###  http://www.semanticweb.org/aptonto#ThreatActor
+apt:ThreatActor rdf:type owl:Class ;
+                rdfs:comment "A generic threat actor — any individual or group that conducts cyber attacks."@en ;
+                rdfs:label "Threat Actor"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Tool
+apt:Tool rdf:type owl:Class ;
+         rdfs:subClassOf apt:Software ;
+         rdfs:comment "Legitimate tool used in attacks (living-off-the-land)."@en ;
+         rdfs:label "Tool"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Vulnerability
+apt:Vulnerability rdf:type owl:Class ;
+                  rdfs:comment "A known vulnerability (CVE)."@en ;
+                  rdfs:label "Vulnerability"@en .
+
+
+###  http://www.semanticweb.org/aptonto#Wiper
+apt:Wiper rdf:type owl:Class ;
+          rdfs:subClassOf apt:Malware ;
+          rdfs:label "Wiper Malware"@en .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( apt:APTGroup
+                apt:CybercrimeGroup
+                apt:Hacktivist
+              )
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

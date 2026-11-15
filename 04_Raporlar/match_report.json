@@ -1,0 +1,20 @@
+{
+  "class_APTGroup": 152,
+  "class_CybercrimeGroup": 22,
+  "etda_alias": 42,
+  "etda_alias-gid": 1,
+  "etda_ambiguous": 3,
+  "etda_gid": 120,
+  "etda_merged": 163,
+  "etda_none": 337,
+  "malpedia_alias": 106,
+  "malpedia_alias-gid": 74,
+  "malpedia_ambiguous": 3,
+  "malpedia_merged": 180,
+  "malpedia_none": 827,
+  "mitre_groups": 174,
+  "mitre_mitigations": 44,
+  "mitre_software": 821,
+  "mitre_techniques": 697,
+  "total_triples": 45797
+}

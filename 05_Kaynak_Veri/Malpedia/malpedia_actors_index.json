@@ -1,0 +1,5058 @@
+{
+  "source": "Malpedia (Fraunhofer FKIE) - actors list",
+  "source_url": "https://malpedia.caad.fkie.fraunhofer.de/actors",
+  "generated_at": "2026-06-19T08:24:04.154910+00:00",
+  "actor_count": 1010,
+  "actors": [
+    {
+      "common_name": "Lazarus Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lazarus_group",
+      "slug": "lazarus_group"
+    },
+    {
+      "common_name": "APT28",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt28",
+      "slug": "apt28"
+    },
+    {
+      "common_name": "Turla",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/turla",
+      "slug": "turla"
+    },
+    {
+      "common_name": "Cleaver",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cleaver",
+      "slug": "cleaver"
+    },
+    {
+      "common_name": "APT1",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt1",
+      "slug": "apt1"
+    },
+    {
+      "common_name": "UNC2452",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc2452",
+      "slug": "unc2452"
+    },
+    {
+      "common_name": "APT41",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt41",
+      "slug": "apt41"
+    },
+    {
+      "common_name": "APT29",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt29",
+      "slug": "apt29"
+    },
+    {
+      "common_name": "CHRYSENE",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/chrysene",
+      "slug": "chrysene"
+    },
+    {
+      "common_name": "OilRig",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/oilrig",
+      "slug": "oilrig"
+    },
+    {
+      "common_name": "Silent Chollima",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/silent_chollima",
+      "slug": "silent_chollima"
+    },
+    {
+      "common_name": "APT40",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt40",
+      "slug": "apt40"
+    },
+    {
+      "common_name": "Sandworm",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sandworm",
+      "slug": "sandworm"
+    },
+    {
+      "common_name": "APT32",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt32",
+      "slug": "apt32"
+    },
+    {
+      "common_name": "APT37",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt37",
+      "slug": "apt37"
+    },
+    {
+      "common_name": "Kimsuky",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/kimsuky",
+      "slug": "kimsuky"
+    },
+    {
+      "common_name": "Operation C-Major",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_c-major",
+      "slug": "operation_c-major"
+    },
+    {
+      "common_name": "TA505",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta505",
+      "slug": "ta505"
+    },
+    {
+      "common_name": "WageMole",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/wagemole",
+      "slug": "wagemole"
+    },
+    {
+      "common_name": "FIN11",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fin11",
+      "slug": "fin11"
+    },
+    {
+      "common_name": "IRIDIUM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/iridium",
+      "slug": "iridium"
+    },
+    {
+      "common_name": "Gamaredon Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gamaredon_group",
+      "slug": "gamaredon_group"
+    },
+    {
+      "common_name": "APT15",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt15",
+      "slug": "apt15"
+    },
+    {
+      "common_name": "APT33",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt33",
+      "slug": "apt33"
+    },
+    {
+      "common_name": "Equation Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/equation_group",
+      "slug": "equation_group"
+    },
+    {
+      "common_name": "MuddyWater",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/muddywater",
+      "slug": "muddywater"
+    },
+    {
+      "common_name": "APT35",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt35",
+      "slug": "apt35"
+    },
+    {
+      "common_name": "BlackTech",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/blacktech",
+      "slug": "blacktech"
+    },
+    {
+      "common_name": "APT27",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt27",
+      "slug": "apt27"
+    },
+    {
+      "common_name": "Molerats",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/molerats",
+      "slug": "molerats"
+    },
+    {
+      "common_name": "AridViper",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/aridviper",
+      "slug": "aridviper"
+    },
+    {
+      "common_name": "Charming Kitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/charming_kitten",
+      "slug": "charming_kitten"
+    },
+    {
+      "common_name": "DarkHotel",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/darkhotel",
+      "slug": "darkhotel"
+    },
+    {
+      "common_name": "FIN7",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fin7",
+      "slug": "fin7"
+    },
+    {
+      "common_name": "HAZY TIGER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hazy_tiger",
+      "slug": "hazy_tiger"
+    },
+    {
+      "common_name": "Vanilla Tempest",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/vanilla_tempest",
+      "slug": "vanilla_tempest"
+    },
+    {
+      "common_name": "APT31",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt31",
+      "slug": "apt31"
+    },
+    {
+      "common_name": "Earth Lusca",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_lusca",
+      "slug": "earth_lusca"
+    },
+    {
+      "common_name": "GALLIUM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gallium",
+      "slug": "gallium"
+    },
+    {
+      "common_name": "MUSTANG PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mustang_panda",
+      "slug": "mustang_panda"
+    },
+    {
+      "common_name": "Operation Soft Cell",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_soft_cell",
+      "slug": "operation_soft_cell"
+    },
+    {
+      "common_name": "APT3",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt3",
+      "slug": "apt3"
+    },
+    {
+      "common_name": "FIN6",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fin6",
+      "slug": "fin6"
+    },
+    {
+      "common_name": "Rocket Kitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/rocket_kitten",
+      "slug": "rocket_kitten"
+    },
+    {
+      "common_name": "Tick",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tick",
+      "slug": "tick"
+    },
+    {
+      "common_name": "APT17",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt17",
+      "slug": "apt17"
+    },
+    {
+      "common_name": "Cobalt",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cobalt",
+      "slug": "cobalt"
+    },
+    {
+      "common_name": "DragonOK",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dragonok",
+      "slug": "dragonok"
+    },
+    {
+      "common_name": "Hellsing",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hellsing",
+      "slug": "hellsing"
+    },
+    {
+      "common_name": "Naikon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/naikon",
+      "slug": "naikon"
+    },
+    {
+      "common_name": "QUILTED TIGER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/quilted_tiger",
+      "slug": "quilted_tiger"
+    },
+    {
+      "common_name": "The Gorgon Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/the_gorgon_group",
+      "slug": "the_gorgon_group"
+    },
+    {
+      "common_name": "Tonto Team",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tonto_team",
+      "slug": "tonto_team"
+    },
+    {
+      "common_name": "VICEROY TIGER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/viceroy_tiger",
+      "slug": "viceroy_tiger"
+    },
+    {
+      "common_name": "TA428",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta428",
+      "slug": "ta428"
+    },
+    {
+      "common_name": "APT39",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt39",
+      "slug": "apt39"
+    },
+    {
+      "common_name": "GOLD CABIN",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_cabin",
+      "slug": "gold_cabin"
+    },
+    {
+      "common_name": "HenBox",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/henbox",
+      "slug": "henbox"
+    },
+    {
+      "common_name": "POLONIUM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/polonium",
+      "slug": "polonium"
+    },
+    {
+      "common_name": "UNC1878",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc1878",
+      "slug": "unc1878"
+    },
+    {
+      "common_name": "VENOM SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/venom_spider",
+      "slug": "venom_spider"
+    },
+    {
+      "common_name": "WIZARD SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/wizard_spider",
+      "slug": "wizard_spider"
+    },
+    {
+      "common_name": "[Unnamed group]",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/%5Bunnamed_group%5D",
+      "slug": "%5Bunnamed_group%5D"
+    },
+    {
+      "common_name": "APT12",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt12",
+      "slug": "apt12"
+    },
+    {
+      "common_name": "Callisto",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/callisto",
+      "slug": "callisto"
+    },
+    {
+      "common_name": "Earth Estries",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_estries",
+      "slug": "earth_estries"
+    },
+    {
+      "common_name": "Evilnum",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/evilnum",
+      "slug": "evilnum"
+    },
+    {
+      "common_name": "Gelsemium",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gelsemium",
+      "slug": "gelsemium"
+    },
+    {
+      "common_name": "Longhorn",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/longhorn",
+      "slug": "longhorn"
+    },
+    {
+      "common_name": "Lucky Cat",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lucky_cat",
+      "slug": "lucky_cat"
+    },
+    {
+      "common_name": "Thrip",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/thrip",
+      "slug": "thrip"
+    },
+    {
+      "common_name": "DarkHydrus",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/darkhydrus",
+      "slug": "darkhydrus"
+    },
+    {
+      "common_name": "El Machete",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/el_machete",
+      "slug": "el_machete"
+    },
+    {
+      "common_name": "Handala",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/handala",
+      "slug": "handala"
+    },
+    {
+      "common_name": "LOTUS PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lotus_panda",
+      "slug": "lotus_panda"
+    },
+    {
+      "common_name": "LYCEUM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lyceum",
+      "slug": "lyceum"
+    },
+    {
+      "common_name": "PLATINUM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/platinum",
+      "slug": "platinum"
+    },
+    {
+      "common_name": "RANCOR",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/rancor",
+      "slug": "rancor"
+    },
+    {
+      "common_name": "RAZOR TIGER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/razor_tiger",
+      "slug": "razor_tiger"
+    },
+    {
+      "common_name": "Red Menshen",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/red_menshen",
+      "slug": "red_menshen"
+    },
+    {
+      "common_name": "RomCom",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/romcom",
+      "slug": "romcom"
+    },
+    {
+      "common_name": "SideCopy",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sidecopy",
+      "slug": "sidecopy"
+    },
+    {
+      "common_name": "SNOWGLOBE",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/snowglobe",
+      "slug": "snowglobe"
+    },
+    {
+      "common_name": "SWEED",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sweed",
+      "slug": "sweed"
+    },
+    {
+      "common_name": "TA410",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta410",
+      "slug": "ta410"
+    },
+    {
+      "common_name": "TA4922",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta4922",
+      "slug": "ta4922"
+    },
+    {
+      "common_name": "Tortoiseshell",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tortoiseshell",
+      "slug": "tortoiseshell"
+    },
+    {
+      "common_name": "UAC-0063",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0063",
+      "slug": "uac-0063"
+    },
+    {
+      "common_name": "UAT-9244",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-9244",
+      "slug": "uat-9244"
+    },
+    {
+      "common_name": "Volt Typhoon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/volt_typhoon",
+      "slug": "volt_typhoon"
+    },
+    {
+      "common_name": "YoroTrooper",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/yorotrooper",
+      "slug": "yorotrooper"
+    },
+    {
+      "common_name": "Aoqin Dragon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/aoqin_dragon",
+      "slug": "aoqin_dragon"
+    },
+    {
+      "common_name": "APT-C-36",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt-c-36",
+      "slug": "apt-c-36"
+    },
+    {
+      "common_name": "APT-C-60",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt-c-60",
+      "slug": "apt-c-60"
+    },
+    {
+      "common_name": "APT18",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt18",
+      "slug": "apt18"
+    },
+    {
+      "common_name": "APT19",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt19",
+      "slug": "apt19"
+    },
+    {
+      "common_name": "APT21",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt21",
+      "slug": "apt21"
+    },
+    {
+      "common_name": "APT30",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt30",
+      "slug": "apt30"
+    },
+    {
+      "common_name": "Dark Caracal",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dark_caracal",
+      "slug": "dark_caracal"
+    },
+    {
+      "common_name": "DNSpionage",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dnspionage",
+      "slug": "dnspionage"
+    },
+    {
+      "common_name": "DOPPEL SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/doppel_spider",
+      "slug": "doppel_spider"
+    },
+    {
+      "common_name": "Earth Berberoka",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_berberoka",
+      "slug": "earth_berberoka"
+    },
+    {
+      "common_name": "Evil Corp",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/evil_corp",
+      "slug": "evil_corp"
+    },
+    {
+      "common_name": "FIN8",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fin8",
+      "slug": "fin8"
+    },
+    {
+      "common_name": "Ghostwriter",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ghostwriter",
+      "slug": "ghostwriter"
+    },
+    {
+      "common_name": "GOLD DUPONT",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_dupont",
+      "slug": "gold_dupont"
+    },
+    {
+      "common_name": "Greenbug",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/greenbug",
+      "slug": "greenbug"
+    },
+    {
+      "common_name": "GreyEnergy",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/greyenergy",
+      "slug": "greyenergy"
+    },
+    {
+      "common_name": "GreyVibe",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/greyvibe",
+      "slug": "greyvibe"
+    },
+    {
+      "common_name": "HAFNIUM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hafnium",
+      "slug": "hafnium"
+    },
+    {
+      "common_name": "IcePeony",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/icepeony",
+      "slug": "icepeony"
+    },
+    {
+      "common_name": "Inception Framework",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/inception_framework",
+      "slug": "inception_framework"
+    },
+    {
+      "common_name": "INDRIK SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/indrik_spider",
+      "slug": "indrik_spider"
+    },
+    {
+      "common_name": "Larva-208",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/larva-208",
+      "slug": "larva-208"
+    },
+    {
+      "common_name": "MirrorFace",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mirrorface",
+      "slug": "mirrorface"
+    },
+    {
+      "common_name": "MUMMY SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mummy_spider",
+      "slug": "mummy_spider"
+    },
+    {
+      "common_name": "PlushDaemon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/plushdaemon",
+      "slug": "plushdaemon"
+    },
+    {
+      "common_name": "POISON CARP",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/poison_carp",
+      "slug": "poison_carp"
+    },
+    {
+      "common_name": "RansomHub",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ransomhub",
+      "slug": "ransomhub"
+    },
+    {
+      "common_name": "Rocke",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/rocke",
+      "slug": "rocke"
+    },
+    {
+      "common_name": "Scarlet Mimic",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/scarlet_mimic",
+      "slug": "scarlet_mimic"
+    },
+    {
+      "common_name": "Silence group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/silence_group",
+      "slug": "silence_group"
+    },
+    {
+      "common_name": "Sowbug",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sowbug",
+      "slug": "sowbug"
+    },
+    {
+      "common_name": "Storm-1567",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1567",
+      "slug": "storm-1567"
+    },
+    {
+      "common_name": "TA2101",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta2101",
+      "slug": "ta2101"
+    },
+    {
+      "common_name": "TA578",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta578",
+      "slug": "ta578"
+    },
+    {
+      "common_name": "UNC1069",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc1069",
+      "slug": "unc1069"
+    },
+    {
+      "common_name": "UNC1860",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc1860",
+      "slug": "unc1860"
+    },
+    {
+      "common_name": "UNC2970",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc2970",
+      "slug": "unc2970"
+    },
+    {
+      "common_name": "UNC4393",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc4393",
+      "slug": "unc4393"
+    },
+    {
+      "common_name": "UNC5174",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc5174",
+      "slug": "unc5174"
+    },
+    {
+      "common_name": "Unfading Sea Haze",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unfading_sea_haze",
+      "slug": "unfading_sea_haze"
+    },
+    {
+      "common_name": "Void Manticore",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/void_manticore",
+      "slug": "void_manticore"
+    },
+    {
+      "common_name": "Yanbian Gang",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/yanbian_gang",
+      "slug": "yanbian_gang"
+    },
+    {
+      "common_name": "1937CN",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/1937cn",
+      "slug": "1937cn"
+    },
+    {
+      "common_name": "Actor240524",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/actor240524",
+      "slug": "actor240524"
+    },
+    {
+      "common_name": "Alpha Spider",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/alpha_spider",
+      "slug": "alpha_spider"
+    },
+    {
+      "common_name": "Angry Likho",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/angry_likho",
+      "slug": "angry_likho"
+    },
+    {
+      "common_name": "ANTHROPOID SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/anthropoid_spider",
+      "slug": "anthropoid_spider"
+    },
+    {
+      "common_name": "Antlion",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/antlion",
+      "slug": "antlion"
+    },
+    {
+      "common_name": "APT-C-12",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt-c-12",
+      "slug": "apt-c-12"
+    },
+    {
+      "common_name": "APT-C-27",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt-c-27",
+      "slug": "apt-c-27"
+    },
+    {
+      "common_name": "APT-C-34",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt-c-34",
+      "slug": "apt-c-34"
+    },
+    {
+      "common_name": "APT10",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt10",
+      "slug": "apt10"
+    },
+    {
+      "common_name": "APT16",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt16",
+      "slug": "apt16"
+    },
+    {
+      "common_name": "APT2",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt2",
+      "slug": "apt2"
+    },
+    {
+      "common_name": "APT23",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt23",
+      "slug": "apt23"
+    },
+    {
+      "common_name": "APT24",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt24",
+      "slug": "apt24"
+    },
+    {
+      "common_name": "APT42",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt42",
+      "slug": "apt42"
+    },
+    {
+      "common_name": "APT5",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt5",
+      "slug": "apt5"
+    },
+    {
+      "common_name": "APT9",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt9",
+      "slug": "apt9"
+    },
+    {
+      "common_name": "Bahamut",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bahamut",
+      "slug": "bahamut"
+    },
+    {
+      "common_name": "Blackwood",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/blackwood",
+      "slug": "blackwood"
+    },
+    {
+      "common_name": "BRONZE HIGHLAND",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bronze_highland",
+      "slug": "bronze_highland"
+    },
+    {
+      "common_name": "BuhTrap",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/buhtrap",
+      "slug": "buhtrap"
+    },
+    {
+      "common_name": "Calypso",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/calypso",
+      "slug": "calypso"
+    },
+    {
+      "common_name": "Caramel Tsunami",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/caramel_tsunami",
+      "slug": "caramel_tsunami"
+    },
+    {
+      "common_name": "Careto",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/careto",
+      "slug": "careto"
+    },
+    {
+      "common_name": "CeranaKeeper",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ceranakeeper",
+      "slug": "ceranakeeper"
+    },
+    {
+      "common_name": "CL-STA-1009",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cl-sta-1009",
+      "slug": "cl-sta-1009"
+    },
+    {
+      "common_name": "CL-STA-1087",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cl-sta-1087",
+      "slug": "cl-sta-1087"
+    },
+    {
+      "common_name": "CopyKittens",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/copykittens",
+      "slug": "copykittens"
+    },
+    {
+      "common_name": "CoralRaider",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/coralraider",
+      "slug": "coralraider"
+    },
+    {
+      "common_name": "CosmicBeetle",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cosmicbeetle",
+      "slug": "cosmicbeetle"
+    },
+    {
+      "common_name": "Cyber Av3ngers",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyber_av3ngers",
+      "slug": "cyber_av3ngers"
+    },
+    {
+      "common_name": "Cyber Serp",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyber_serp",
+      "slug": "cyber_serp"
+    },
+    {
+      "common_name": "DAGGER PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dagger_panda",
+      "slug": "dagger_panda"
+    },
+    {
+      "common_name": "Danti",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/danti",
+      "slug": "danti"
+    },
+    {
+      "common_name": "Denim Tsunami",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/denim_tsunami",
+      "slug": "denim_tsunami"
+    },
+    {
+      "common_name": "Domestic Kitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/domestic_kitten",
+      "slug": "domestic_kitten"
+    },
+    {
+      "common_name": "DragonForce",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dragonforce",
+      "slug": "dragonforce"
+    },
+    {
+      "common_name": "Dust Storm",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dust_storm",
+      "slug": "dust_storm"
+    },
+    {
+      "common_name": "Earth Baxia",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_baxia",
+      "slug": "earth_baxia"
+    },
+    {
+      "common_name": "Evasive Panda",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/evasive_panda",
+      "slug": "evasive_panda"
+    },
+    {
+      "common_name": "ExCobalt",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/excobalt",
+      "slug": "excobalt"
+    },
+    {
+      "common_name": "EXOTIC LILY",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/exotic_lily",
+      "slug": "exotic_lily"
+    },
+    {
+      "common_name": "Flax Typhoon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/flax_typhoon",
+      "slug": "flax_typhoon"
+    },
+    {
+      "common_name": "GhostEmperor",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ghostemperor",
+      "slug": "ghostemperor"
+    },
+    {
+      "common_name": "GOLD PRELUDE",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_prelude",
+      "slug": "gold_prelude"
+    },
+    {
+      "common_name": "GOLD REBELLION",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_rebellion",
+      "slug": "gold_rebellion"
+    },
+    {
+      "common_name": "GOLD WINTER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_winter",
+      "slug": "gold_winter"
+    },
+    {
+      "common_name": "GRIM SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/grim_spider",
+      "slug": "grim_spider"
+    },
+    {
+      "common_name": "Groundbait",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/groundbait",
+      "slug": "groundbait"
+    },
+    {
+      "common_name": "Hacking Team",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hacking_team",
+      "slug": "hacking_team"
+    },
+    {
+      "common_name": "Higaisa",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/higaisa",
+      "slug": "higaisa"
+    },
+    {
+      "common_name": "Hive0137",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hive0137",
+      "slug": "hive0137"
+    },
+    {
+      "common_name": "Hive0163",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hive0163",
+      "slug": "hive0163"
+    },
+    {
+      "common_name": "Infy",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/infy",
+      "slug": "infy"
+    },
+    {
+      "common_name": "Iron Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/iron_group",
+      "slug": "iron_group"
+    },
+    {
+      "common_name": "LightBasin",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lightbasin",
+      "slug": "lightbasin"
+    },
+    {
+      "common_name": "MageCart",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/magecart",
+      "slug": "magecart"
+    },
+    {
+      "common_name": "MALLARD SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mallard_spider",
+      "slug": "mallard_spider"
+    },
+    {
+      "common_name": "Mofang",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mofang",
+      "slug": "mofang"
+    },
+    {
+      "common_name": "MONTY SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/monty_spider",
+      "slug": "monty_spider"
+    },
+    {
+      "common_name": "MosesStaff",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mosesstaff",
+      "slug": "mosesstaff"
+    },
+    {
+      "common_name": "MoustachedBouncer",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/moustachedbouncer",
+      "slug": "moustachedbouncer"
+    },
+    {
+      "common_name": "Mythic Likho",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mythic_likho",
+      "slug": "mythic_likho"
+    },
+    {
+      "common_name": "NARWHAL SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/narwhal_spider",
+      "slug": "narwhal_spider"
+    },
+    {
+      "common_name": "Nazar",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/nazar",
+      "slug": "nazar"
+    },
+    {
+      "common_name": "Nexus Zeta",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/nexus_zeta",
+      "slug": "nexus_zeta"
+    },
+    {
+      "common_name": "NoName057(16)",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/noname057(16)",
+      "slug": "noname057(16)"
+    },
+    {
+      "common_name": "Operation ShadowHammer",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_shadowhammer",
+      "slug": "operation_shadowhammer"
+    },
+    {
+      "common_name": "Operation Sharpshooter",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_sharpshooter",
+      "slug": "operation_sharpshooter"
+    },
+    {
+      "common_name": "Orangeworm",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/orangeworm",
+      "slug": "orangeworm"
+    },
+    {
+      "common_name": "Pacha Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/pacha_group",
+      "slug": "pacha_group"
+    },
+    {
+      "common_name": "Packrat",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/packrat",
+      "slug": "packrat"
+    },
+    {
+      "common_name": "Pink Sandstorm",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/pink_sandstorm",
+      "slug": "pink_sandstorm"
+    },
+    {
+      "common_name": "Poseidon Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/poseidon_group",
+      "slug": "poseidon_group"
+    },
+    {
+      "common_name": "PowerPool",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/powerpool",
+      "slug": "powerpool"
+    },
+    {
+      "common_name": "ProjectSauron",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/projectsauron",
+      "slug": "projectsauron"
+    },
+    {
+      "common_name": "PROMETHIUM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/promethium",
+      "slug": "promethium"
+    },
+    {
+      "common_name": "Rebel Jackal",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/rebel_jackal",
+      "slug": "rebel_jackal"
+    },
+    {
+      "common_name": "RIDDLE SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/riddle_spider",
+      "slug": "riddle_spider"
+    },
+    {
+      "common_name": "RipperSec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/rippersec",
+      "slug": "rippersec"
+    },
+    {
+      "common_name": "SaintBear",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/saintbear",
+      "slug": "saintbear"
+    },
+    {
+      "common_name": "SCULLY SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/scully_spider",
+      "slug": "scully_spider"
+    },
+    {
+      "common_name": "Sea Turtle",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sea_turtle",
+      "slug": "sea_turtle"
+    },
+    {
+      "common_name": "SEXi",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sexi",
+      "slug": "sexi"
+    },
+    {
+      "common_name": "SHADOW-WATER-063",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shadow-water-063",
+      "slug": "shadow-water-063"
+    },
+    {
+      "common_name": "SharpPanda",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sharppanda",
+      "slug": "sharppanda"
+    },
+    {
+      "common_name": "SLIME29",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/slime29",
+      "slug": "slime29"
+    },
+    {
+      "common_name": "SLIME88",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/slime88",
+      "slug": "slime88"
+    },
+    {
+      "common_name": "SloppyLemming",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sloppylemming",
+      "slug": "sloppylemming"
+    },
+    {
+      "common_name": "SMOKY SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/smoky_spider",
+      "slug": "smoky_spider"
+    },
+    {
+      "common_name": "SOLAR SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/solar_spider",
+      "slug": "solar_spider"
+    },
+    {
+      "common_name": "STAC5143",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/stac5143",
+      "slug": "stac5143"
+    },
+    {
+      "common_name": "Stealth Falcon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/stealth_falcon",
+      "slug": "stealth_falcon"
+    },
+    {
+      "common_name": "Storm-0249",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0249",
+      "slug": "storm-0249"
+    },
+    {
+      "common_name": "Storm-0494",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0494",
+      "slug": "storm-0494"
+    },
+    {
+      "common_name": "Storm-0501",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0501",
+      "slug": "storm-0501"
+    },
+    {
+      "common_name": "Storm-0506",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0506",
+      "slug": "storm-0506"
+    },
+    {
+      "common_name": "Storm-0826",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0826",
+      "slug": "storm-0826"
+    },
+    {
+      "common_name": "Storm-1113",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1113",
+      "slug": "storm-1113"
+    },
+    {
+      "common_name": "Swan Vector",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/swan_vector",
+      "slug": "swan_vector"
+    },
+    {
+      "common_name": "TA579",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta579",
+      "slug": "ta579"
+    },
+    {
+      "common_name": "TA866",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta866",
+      "slug": "ta866"
+    },
+    {
+      "common_name": "TAG-140",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tag-140",
+      "slug": "tag-140"
+    },
+    {
+      "common_name": "TeamXRat",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/teamxrat",
+      "slug": "teamxrat"
+    },
+    {
+      "common_name": "The Gentlemen",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/the_gentlemen",
+      "slug": "the_gentlemen"
+    },
+    {
+      "common_name": "TianWu",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tianwu",
+      "slug": "tianwu"
+    },
+    {
+      "common_name": "TraderTraitor",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tradertraitor",
+      "slug": "tradertraitor"
+    },
+    {
+      "common_name": "UAC-0006",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0006",
+      "slug": "uac-0006"
+    },
+    {
+      "common_name": "UAC-0050",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0050",
+      "slug": "uac-0050"
+    },
+    {
+      "common_name": "UAC-0149",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0149",
+      "slug": "uac-0149"
+    },
+    {
+      "common_name": "UAC-0226",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0226",
+      "slug": "uac-0226"
+    },
+    {
+      "common_name": "UNC1549",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc1549",
+      "slug": "unc1549"
+    },
+    {
+      "common_name": "UNC215",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc215",
+      "slug": "unc215"
+    },
+    {
+      "common_name": "UNC2814",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc2814",
+      "slug": "unc2814"
+    },
+    {
+      "common_name": "UNC3569",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc3569",
+      "slug": "unc3569"
+    },
+    {
+      "common_name": "UNC3973",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc3973",
+      "slug": "unc3973"
+    },
+    {
+      "common_name": "UNC5537",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc5537",
+      "slug": "unc5537"
+    },
+    {
+      "common_name": "UNC6353",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6353",
+      "slug": "unc6353"
+    },
+    {
+      "common_name": "UNC6692",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6692",
+      "slug": "unc6692"
+    },
+    {
+      "common_name": "Unit 8200",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unit_8200",
+      "slug": "unit_8200"
+    },
+    {
+      "common_name": "UTA0178",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uta0178",
+      "slug": "uta0178"
+    },
+    {
+      "common_name": "Void Arachne",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/void_arachne",
+      "slug": "void_arachne"
+    },
+    {
+      "common_name": "Void Blizzard",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/void_blizzard",
+      "slug": "void_blizzard"
+    },
+    {
+      "common_name": "Water Barghest",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/water_barghest",
+      "slug": "water_barghest"
+    },
+    {
+      "common_name": "Water Orthrus",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/water_orthrus",
+      "slug": "water_orthrus"
+    },
+    {
+      "common_name": "Webworm",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/webworm",
+      "slug": "webworm"
+    },
+    {
+      "common_name": "WET PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/wet_panda",
+      "slug": "wet_panda"
+    },
+    {
+      "common_name": "WildNeutron",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/wildneutron",
+      "slug": "wildneutron"
+    },
+    {
+      "common_name": "WindShift",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/windshift",
+      "slug": "windshift"
+    },
+    {
+      "common_name": "Winter Vivern",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/winter_vivern",
+      "slug": "winter_vivern"
+    },
+    {
+      "common_name": "WIRTE",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/wirte",
+      "slug": "wirte"
+    },
+    {
+      "common_name": "Xcatze",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/xcatze",
+      "slug": "xcatze"
+    },
+    {
+      "common_name": "313 Team",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/313_team",
+      "slug": "313_team"
+    },
+    {
+      "common_name": "Ababil of Minab",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ababil_of_minab",
+      "slug": "ababil_of_minab"
+    },
+    {
+      "common_name": "Adrastea",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/adrastea",
+      "slug": "adrastea"
+    },
+    {
+      "common_name": "AeroBlade",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/aeroblade",
+      "slug": "aeroblade"
+    },
+    {
+      "common_name": "Aggressive Inventory Zombies",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/aggressive_inventory_zombies",
+      "slug": "aggressive_inventory_zombies"
+    },
+    {
+      "common_name": "ALLANITE",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/allanite",
+      "slug": "allanite"
+    },
+    {
+      "common_name": "Altahrea Team",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/altahrea_team",
+      "slug": "altahrea_team"
+    },
+    {
+      "common_name": "ALTDOS",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/altdos",
+      "slug": "altdos"
+    },
+    {
+      "common_name": "Altoufan Team",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/altoufan_team",
+      "slug": "altoufan_team"
+    },
+    {
+      "common_name": "Amaranth-Dragon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/amaranth-dragon",
+      "slug": "amaranth-dragon"
+    },
+    {
+      "common_name": "ANDROMEDA SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/andromeda_spider",
+      "slug": "andromeda_spider"
+    },
+    {
+      "common_name": "Anonymous64",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/anonymous64",
+      "slug": "anonymous64"
+    },
+    {
+      "common_name": "Anonymous KSA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/anonymous_ksa",
+      "slug": "anonymous_ksa"
+    },
+    {
+      "common_name": "Anonymous Sudan",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/anonymous_sudan",
+      "slug": "anonymous_sudan"
+    },
+    {
+      "common_name": "AppMilad",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/appmilad",
+      "slug": "appmilad"
+    },
+    {
+      "common_name": "APT.3102",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt.3102",
+      "slug": "apt.3102"
+    },
+    {
+      "common_name": "APT14",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt14",
+      "slug": "apt14"
+    },
+    {
+      "common_name": "APT20",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt20",
+      "slug": "apt20"
+    },
+    {
+      "common_name": "APT22",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt22",
+      "slug": "apt22"
+    },
+    {
+      "common_name": "APT26",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt26",
+      "slug": "apt26"
+    },
+    {
+      "common_name": "APT4",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt4",
+      "slug": "apt4"
+    },
+    {
+      "common_name": "APT43",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt43",
+      "slug": "apt43"
+    },
+    {
+      "common_name": "APT45",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt45",
+      "slug": "apt45"
+    },
+    {
+      "common_name": "APT6",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt6",
+      "slug": "apt6"
+    },
+    {
+      "common_name": "APT73",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt73",
+      "slug": "apt73"
+    },
+    {
+      "common_name": "APTIran",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/aptiran",
+      "slug": "aptiran"
+    },
+    {
+      "common_name": "ArcaneDoor",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/arcanedoor",
+      "slug": "arcanedoor"
+    },
+    {
+      "common_name": "Aslan Neferler Tim",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/aslan_neferler_tim",
+      "slug": "aslan_neferler_tim"
+    },
+    {
+      "common_name": "Asnarök",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/asnar%C3%B6k",
+      "slug": "asnar%C3%B6k"
+    },
+    {
+      "common_name": "AtlasCross",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/atlascross",
+      "slug": "atlascross"
+    },
+    {
+      "common_name": "Attor",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/attor",
+      "slug": "attor"
+    },
+    {
+      "common_name": "Avivore",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/avivore",
+      "slug": "avivore"
+    },
+    {
+      "common_name": "Awaken Likho",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/awaken_likho",
+      "slug": "awaken_likho"
+    },
+    {
+      "common_name": "Ayyıldız Tim",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ayy%C4%B1ld%C4%B1z_tim",
+      "slug": "ayy%C4%B1ld%C4%B1z_tim"
+    },
+    {
+      "common_name": "AzzaSec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/azzasec",
+      "slug": "azzasec"
+    },
+    {
+      "common_name": "BackdoorDiplomacy",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/backdoordiplomacy",
+      "slug": "backdoordiplomacy"
+    },
+    {
+      "common_name": "BadRory",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/badrory",
+      "slug": "badrory"
+    },
+    {
+      "common_name": "BAMBOO SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bamboo_spider",
+      "slug": "bamboo_spider"
+    },
+    {
+      "common_name": "BANISHED KITTEN",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/banished_kitten",
+      "slug": "banished_kitten"
+    },
+    {
+      "common_name": "BatShadow",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/batshadow",
+      "slug": "batshadow"
+    },
+    {
+      "common_name": "BazarCall",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bazarcall",
+      "slug": "bazarcall"
+    },
+    {
+      "common_name": "Bearlyfy",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bearlyfy",
+      "slug": "bearlyfy"
+    },
+    {
+      "common_name": "Beijing Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/beijing_group",
+      "slug": "beijing_group"
+    },
+    {
+      "common_name": "BelialDemon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/belialdemon",
+      "slug": "belialdemon"
+    },
+    {
+      "common_name": "Belsen Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/belsen_group",
+      "slug": "belsen_group"
+    },
+    {
+      "common_name": "BiBiGun",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bibigun",
+      "slug": "bibigun"
+    },
+    {
+      "common_name": "Bignosa",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bignosa",
+      "slug": "bignosa"
+    },
+    {
+      "common_name": "BIG PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/big_panda",
+      "slug": "big_panda"
+    },
+    {
+      "common_name": "BITWISE SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bitwise_spider",
+      "slug": "bitwise_spider"
+    },
+    {
+      "common_name": "Blackatom",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/blackatom",
+      "slug": "blackatom"
+    },
+    {
+      "common_name": "Blackgear",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/blackgear",
+      "slug": "blackgear"
+    },
+    {
+      "common_name": "BlackJack",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/blackjack",
+      "slug": "blackjack"
+    },
+    {
+      "common_name": "BlackMaskers",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/blackmaskers",
+      "slug": "blackmaskers"
+    },
+    {
+      "common_name": "Blackmeta",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/blackmeta",
+      "slug": "blackmeta"
+    },
+    {
+      "common_name": "BlackOasis",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/blackoasis",
+      "slug": "blackoasis"
+    },
+    {
+      "common_name": "Blacktail",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/blacktail",
+      "slug": "blacktail"
+    },
+    {
+      "common_name": "BladedFeline",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bladedfeline",
+      "slug": "bladedfeline"
+    },
+    {
+      "common_name": "BladeHawk",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bladehawk",
+      "slug": "bladehawk"
+    },
+    {
+      "common_name": "BlueBottle",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bluebottle",
+      "slug": "bluebottle"
+    },
+    {
+      "common_name": "BlueHornet",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bluehornet",
+      "slug": "bluehornet"
+    },
+    {
+      "common_name": "Blue Termite",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/blue_termite",
+      "slug": "blue_termite"
+    },
+    {
+      "common_name": "Blue Tsunami",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/blue_tsunami",
+      "slug": "blue_tsunami"
+    },
+    {
+      "common_name": "Bohrium",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bohrium",
+      "slug": "bohrium"
+    },
+    {
+      "common_name": "Bondnet",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bondnet",
+      "slug": "bondnet"
+    },
+    {
+      "common_name": "Boolka",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/boolka",
+      "slug": "boolka"
+    },
+    {
+      "common_name": "BOSON SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/boson_spider",
+      "slug": "boson_spider"
+    },
+    {
+      "common_name": "BOSS SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/boss_spider",
+      "slug": "boss_spider"
+    },
+    {
+      "common_name": "Boulder Bear",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/boulder_bear",
+      "slug": "boulder_bear"
+    },
+    {
+      "common_name": "BrazenBamboo",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/brazenbamboo",
+      "slug": "brazenbamboo"
+    },
+    {
+      "common_name": "BreachLaboratory",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/breachlaboratory",
+      "slug": "breachlaboratory"
+    },
+    {
+      "common_name": "BRONZE EDGEWOOD",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bronze_edgewood",
+      "slug": "bronze_edgewood"
+    },
+    {
+      "common_name": "BRONZE SPIRAL",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bronze_spiral",
+      "slug": "bronze_spiral"
+    },
+    {
+      "common_name": "BRONZE SPRING",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bronze_spring",
+      "slug": "bronze_spring"
+    },
+    {
+      "common_name": "BRONZE STARLIGHT",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bronze_starlight",
+      "slug": "bronze_starlight"
+    },
+    {
+      "common_name": "BRONZE VAPOR",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bronze_vapor",
+      "slug": "bronze_vapor"
+    },
+    {
+      "common_name": "Budminer",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/budminer",
+      "slug": "budminer"
+    },
+    {
+      "common_name": "ByteToBreach",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bytetobreach",
+      "slug": "bytetobreach"
+    },
+    {
+      "common_name": "Cadelle",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cadelle",
+      "slug": "cadelle"
+    },
+    {
+      "common_name": "Caliente Bandits",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/caliente_bandits",
+      "slug": "caliente_bandits"
+    },
+    {
+      "common_name": "Camaro Dragon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/camaro_dragon",
+      "slug": "camaro_dragon"
+    },
+    {
+      "common_name": "Caracal Kitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/caracal_kitten",
+      "slug": "caracal_kitten"
+    },
+    {
+      "common_name": "Carderbee",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/carderbee",
+      "slug": "carderbee"
+    },
+    {
+      "common_name": "CardinalLizard",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cardinallizard",
+      "slug": "cardinallizard"
+    },
+    {
+      "common_name": "Carmine Tsunami",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/carmine_tsunami",
+      "slug": "carmine_tsunami"
+    },
+    {
+      "common_name": "CashRewindo",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cashrewindo",
+      "slug": "cashrewindo"
+    },
+    {
+      "common_name": "ChainedShark",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/chainedshark",
+      "slug": "chainedshark"
+    },
+    {
+      "common_name": "Chamelgang",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/chamelgang",
+      "slug": "chamelgang"
+    },
+    {
+      "common_name": "Chaya_004",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/chaya_004",
+      "slug": "chaya_004"
+    },
+    {
+      "common_name": "Chernovite",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/chernovite",
+      "slug": "chernovite"
+    },
+    {
+      "common_name": "Chronus Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/chronus_group",
+      "slug": "chronus_group"
+    },
+    {
+      "common_name": "CiberInteligenciaSV",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ciberinteligenciasv",
+      "slug": "ciberinteligenciasv"
+    },
+    {
+      "common_name": "CIRCUS SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/circus_spider",
+      "slug": "circus_spider"
+    },
+    {
+      "common_name": "CL-STA-0043",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cl-sta-0043",
+      "slug": "cl-sta-0043"
+    },
+    {
+      "common_name": "CL-STA-0048",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cl-sta-0048",
+      "slug": "cl-sta-0048"
+    },
+    {
+      "common_name": "CL-STA-1020",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cl-sta-1020",
+      "slug": "cl-sta-1020"
+    },
+    {
+      "common_name": "CL-UNK-1068",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cl-unk-1068",
+      "slug": "cl-unk-1068"
+    },
+    {
+      "common_name": "Clever Kitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/clever_kitten",
+      "slug": "clever_kitten"
+    },
+    {
+      "common_name": "CLOCKWORK SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/clockwork_spider",
+      "slug": "clockwork_spider"
+    },
+    {
+      "common_name": "CloudSorcerer",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cloudsorcerer",
+      "slug": "cloudsorcerer"
+    },
+    {
+      "common_name": "COBALT JUNO",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cobalt_juno",
+      "slug": "cobalt_juno"
+    },
+    {
+      "common_name": "COBALT KATANA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cobalt_katana",
+      "slug": "cobalt_katana"
+    },
+    {
+      "common_name": "Codefinger",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/codefinger",
+      "slug": "codefinger"
+    },
+    {
+      "common_name": "Coinbase Cartel",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/coinbase_cartel",
+      "slug": "coinbase_cartel"
+    },
+    {
+      "common_name": "Cold River",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cold_river",
+      "slug": "cold_river"
+    },
+    {
+      "common_name": "ComicForm",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/comicform",
+      "slug": "comicform"
+    },
+    {
+      "common_name": "Common Raven",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/common_raven",
+      "slug": "common_raven"
+    },
+    {
+      "common_name": "Confucious",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/confucious",
+      "slug": "confucious"
+    },
+    {
+      "common_name": "Conquerors Electronic Army",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/conquerors_electronic_army",
+      "slug": "conquerors_electronic_army"
+    },
+    {
+      "common_name": "Contagious Interview",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/contagious_interview",
+      "slug": "contagious_interview"
+    },
+    {
+      "common_name": "Copy-Paste",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/copy-paste",
+      "slug": "copy-paste"
+    },
+    {
+      "common_name": "Corsair Jackal",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/corsair_jackal",
+      "slug": "corsair_jackal"
+    },
+    {
+      "common_name": "Cosmic Lynx",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cosmic_lynx",
+      "slug": "cosmic_lynx"
+    },
+    {
+      "common_name": "CostaRicto",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/costaricto",
+      "slug": "costaricto"
+    },
+    {
+      "common_name": "Cotton Sandstorm",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cotton_sandstorm",
+      "slug": "cotton_sandstorm"
+    },
+    {
+      "common_name": "CoughingDown",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/coughingdown",
+      "slug": "coughingdown"
+    },
+    {
+      "common_name": "Crimson Collective",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/crimson_collective",
+      "slug": "crimson_collective"
+    },
+    {
+      "common_name": "CryptoChameleon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cryptochameleon",
+      "slug": "cryptochameleon"
+    },
+    {
+      "common_name": "CRYSTALRAY",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/crystalray",
+      "slug": "crystalray"
+    },
+    {
+      "common_name": "Cuboid Sandstorm",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cuboid_sandstorm",
+      "slug": "cuboid_sandstorm"
+    },
+    {
+      "common_name": "Curious Gorge",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/curious_gorge",
+      "slug": "curious_gorge"
+    },
+    {
+      "common_name": "Curly COMrades",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/curly_comrades",
+      "slug": "curly_comrades"
+    },
+    {
+      "common_name": "Cutting Kitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cutting_kitten",
+      "slug": "cutting_kitten"
+    },
+    {
+      "common_name": "Cyber.Anarchy.Squad",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyber.anarchy.squad",
+      "slug": "cyber.anarchy.squad"
+    },
+    {
+      "common_name": "CyberNiggers",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyberniggers",
+      "slug": "cyberniggers"
+    },
+    {
+      "common_name": "Cyber Alliance",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyber_alliance",
+      "slug": "cyber_alliance"
+    },
+    {
+      "common_name": "Cyber Army of Russia Reborn",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyber_army_of_russia_reborn",
+      "slug": "cyber_army_of_russia_reborn"
+    },
+    {
+      "common_name": "Cyber Berkut",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyber_berkut",
+      "slug": "cyber_berkut"
+    },
+    {
+      "common_name": "Cyber Caliphate Army",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyber_caliphate_army",
+      "slug": "cyber_caliphate_army"
+    },
+    {
+      "common_name": "Cyber fighters of Izz Ad-Din Al Qassam",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyber_fighters_of_izz_ad-din_al_qassam",
+      "slug": "cyber_fighters_of_izz_ad-din_al_qassam"
+    },
+    {
+      "common_name": "Cyber Islamic Resistance",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyber_islamic_resistance",
+      "slug": "cyber_islamic_resistance"
+    },
+    {
+      "common_name": "Cyber Partisans",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyber_partisans",
+      "slug": "cyber_partisans"
+    },
+    {
+      "common_name": "Cyber Toufan",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/cyber_toufan",
+      "slug": "cyber_toufan"
+    },
+    {
+      "common_name": "Daixin Team",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/daixin_team",
+      "slug": "daixin_team"
+    },
+    {
+      "common_name": "Dalbit",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dalbit",
+      "slug": "dalbit"
+    },
+    {
+      "common_name": "Dancing Salome",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dancing_salome",
+      "slug": "dancing_salome"
+    },
+    {
+      "common_name": "DangerousSavanna",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dangeroussavanna",
+      "slug": "dangeroussavanna"
+    },
+    {
+      "common_name": "DarkCasino",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/darkcasino",
+      "slug": "darkcasino"
+    },
+    {
+      "common_name": "DarkGaboon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/darkgaboon",
+      "slug": "darkgaboon"
+    },
+    {
+      "common_name": "DarkPink",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/darkpink",
+      "slug": "darkpink"
+    },
+    {
+      "common_name": "DarkRaaS",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/darkraas",
+      "slug": "darkraas"
+    },
+    {
+      "common_name": "DarkSpectre",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/darkspectre",
+      "slug": "darkspectre"
+    },
+    {
+      "common_name": "DarkVishnya",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/darkvishnya",
+      "slug": "darkvishnya"
+    },
+    {
+      "common_name": "Dark Basin",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dark_basin",
+      "slug": "dark_basin"
+    },
+    {
+      "common_name": "Deadeye Jackal",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/deadeye_jackal",
+      "slug": "deadeye_jackal"
+    },
+    {
+      "common_name": "DefrayX",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/defrayx",
+      "slug": "defrayx"
+    },
+    {
+      "common_name": "Desorden Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/desorden_group",
+      "slug": "desorden_group"
+    },
+    {
+      "common_name": "DEV-0147",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dev-0147",
+      "slug": "dev-0147"
+    },
+    {
+      "common_name": "DEV-0270",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dev-0270",
+      "slug": "dev-0270"
+    },
+    {
+      "common_name": "DEV-0569",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dev-0569",
+      "slug": "dev-0569"
+    },
+    {
+      "common_name": "DEV-0586",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dev-0586",
+      "slug": "dev-0586"
+    },
+    {
+      "common_name": "DEV-0928",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dev-0928",
+      "slug": "dev-0928"
+    },
+    {
+      "common_name": "DEV-0950",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dev-0950",
+      "slug": "dev-0950"
+    },
+    {
+      "common_name": "DEV-1028",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dev-1028",
+      "slug": "dev-1028"
+    },
+    {
+      "common_name": "DEXTOROUS SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dextorous_spider",
+      "slug": "dextorous_spider"
+    },
+    {
+      "common_name": "DiceyF",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/diceyf",
+      "slug": "diceyf"
+    },
+    {
+      "common_name": "DieNet",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dienet",
+      "slug": "dienet"
+    },
+    {
+      "common_name": "DIZZY PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dizzy_panda",
+      "slug": "dizzy_panda"
+    },
+    {
+      "common_name": "DragonBreath",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dragonbreath",
+      "slug": "dragonbreath"
+    },
+    {
+      "common_name": "Dragonbridge",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dragonbridge",
+      "slug": "dragonbridge"
+    },
+    {
+      "common_name": "DragonRank",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dragonrank",
+      "slug": "dragonrank"
+    },
+    {
+      "common_name": "DragonSpark",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dragonspark",
+      "slug": "dragonspark"
+    },
+    {
+      "common_name": "DriftingCloud",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/driftingcloud",
+      "slug": "driftingcloud"
+    },
+    {
+      "common_name": "DriveSurge",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/drivesurge",
+      "slug": "drivesurge"
+    },
+    {
+      "common_name": "DUNGEON SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dungeon_spider",
+      "slug": "dungeon_spider"
+    },
+    {
+      "common_name": "DustSquad",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/dustsquad",
+      "slug": "dustsquad"
+    },
+    {
+      "common_name": "Earth Alux",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_alux",
+      "slug": "earth_alux"
+    },
+    {
+      "common_name": "Earth Freybug",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_freybug",
+      "slug": "earth_freybug"
+    },
+    {
+      "common_name": "Earth Kapre",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_kapre",
+      "slug": "earth_kapre"
+    },
+    {
+      "common_name": "Earth Kitsune",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_kitsune",
+      "slug": "earth_kitsune"
+    },
+    {
+      "common_name": "Earth Krahang",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_krahang",
+      "slug": "earth_krahang"
+    },
+    {
+      "common_name": "Earth Kurma",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_kurma",
+      "slug": "earth_kurma"
+    },
+    {
+      "common_name": "Earth Lamia",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_lamia",
+      "slug": "earth_lamia"
+    },
+    {
+      "common_name": "Earth Longzhi",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_longzhi",
+      "slug": "earth_longzhi"
+    },
+    {
+      "common_name": "Earth Naga",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_naga",
+      "slug": "earth_naga"
+    },
+    {
+      "common_name": "Earth Wendigo",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_wendigo",
+      "slug": "earth_wendigo"
+    },
+    {
+      "common_name": "Earth Yako",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_yako",
+      "slug": "earth_yako"
+    },
+    {
+      "common_name": "EC2 Grouper",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ec2_grouper",
+      "slug": "ec2_grouper"
+    },
+    {
+      "common_name": "Edalat-e Ali",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/edalat-e_ali",
+      "slug": "edalat-e_ali"
+    },
+    {
+      "common_name": "Educated Manticore",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/educated_manticore",
+      "slug": "educated_manticore"
+    },
+    {
+      "common_name": "ELECTRIC PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/electric_panda",
+      "slug": "electric_panda"
+    },
+    {
+      "common_name": "ELOQUENT PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/eloquent_panda",
+      "slug": "eloquent_panda"
+    },
+    {
+      "common_name": "ELUSIVE COMET",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/elusive_comet",
+      "slug": "elusive_comet"
+    },
+    {
+      "common_name": "ENERGETIC BEAR",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/energetic_bear",
+      "slug": "energetic_bear"
+    },
+    {
+      "common_name": "Evilbyte",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/evilbyte",
+      "slug": "evilbyte"
+    },
+    {
+      "common_name": "EvilPost",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/evilpost",
+      "slug": "evilpost"
+    },
+    {
+      "common_name": "EvilTraffic",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/eviltraffic",
+      "slug": "eviltraffic"
+    },
+    {
+      "common_name": "EvilWeb",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/evilweb",
+      "slug": "evilweb"
+    },
+    {
+      "common_name": "Fail0verflow",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fail0verflow",
+      "slug": "fail0verflow"
+    },
+    {
+      "common_name": "FASTCash",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fastcash",
+      "slug": "fastcash"
+    },
+    {
+      "common_name": "Femwar02",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/femwar02",
+      "slug": "femwar02"
+    },
+    {
+      "common_name": "Ferocious Kitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ferocious_kitten",
+      "slug": "ferocious_kitten"
+    },
+    {
+      "common_name": "FIN1",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fin1",
+      "slug": "fin1"
+    },
+    {
+      "common_name": "FIN10",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fin10",
+      "slug": "fin10"
+    },
+    {
+      "common_name": "FIN13",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fin13",
+      "slug": "fin13"
+    },
+    {
+      "common_name": "FIN5",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fin5",
+      "slug": "fin5"
+    },
+    {
+      "common_name": "Fishing Elephant",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fishing_elephant",
+      "slug": "fishing_elephant"
+    },
+    {
+      "common_name": "FishMedley",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fishmedley",
+      "slug": "fishmedley"
+    },
+    {
+      "common_name": "Flash Kitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/flash_kitten",
+      "slug": "flash_kitten"
+    },
+    {
+      "common_name": "FlowerStorm",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/flowerstorm",
+      "slug": "flowerstorm"
+    },
+    {
+      "common_name": "FlyingYeti",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/flyingyeti",
+      "slug": "flyingyeti"
+    },
+    {
+      "common_name": "Flying Kitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/flying_kitten",
+      "slug": "flying_kitten"
+    },
+    {
+      "common_name": "FOXY PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/foxy_panda",
+      "slug": "foxy_panda"
+    },
+    {
+      "common_name": "Fox Kitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fox_kitten",
+      "slug": "fox_kitten"
+    },
+    {
+      "common_name": "FrostyNeighbor",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/frostyneighbor",
+      "slug": "frostyneighbor"
+    },
+    {
+      "common_name": "FunkSec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/funksec",
+      "slug": "funksec"
+    },
+    {
+      "common_name": "FusionCore",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fusioncore",
+      "slug": "fusioncore"
+    },
+    {
+      "common_name": "Fxmsp",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/fxmsp",
+      "slug": "fxmsp"
+    },
+    {
+      "common_name": "Gallmaker",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gallmaker",
+      "slug": "gallmaker"
+    },
+    {
+      "common_name": "GamaCopy",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gamacopy",
+      "slug": "gamacopy"
+    },
+    {
+      "common_name": "GambleForce",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gambleforce",
+      "slug": "gambleforce"
+    },
+    {
+      "common_name": "GC01",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gc01",
+      "slug": "gc01"
+    },
+    {
+      "common_name": "GC02",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gc02",
+      "slug": "gc02"
+    },
+    {
+      "common_name": "GCMAN",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gcman",
+      "slug": "gcman"
+    },
+    {
+      "common_name": "GhostNet",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ghostnet",
+      "slug": "ghostnet"
+    },
+    {
+      "common_name": "GhostR",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ghostr",
+      "slug": "ghostr"
+    },
+    {
+      "common_name": "GhostRedirector",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ghostredirector",
+      "slug": "ghostredirector"
+    },
+    {
+      "common_name": "GhostSec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ghostsec",
+      "slug": "ghostsec"
+    },
+    {
+      "common_name": "Ghost Jackal",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ghost_jackal",
+      "slug": "ghost_jackal"
+    },
+    {
+      "common_name": "GHOST STADIUM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ghost_stadium",
+      "slug": "ghost_stadium"
+    },
+    {
+      "common_name": "GIBBERISH PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gibberish_panda",
+      "slug": "gibberish_panda"
+    },
+    {
+      "common_name": "Gitloker",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gitloker",
+      "slug": "gitloker"
+    },
+    {
+      "common_name": "Gnosticplayers",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gnosticplayers",
+      "slug": "gnosticplayers"
+    },
+    {
+      "common_name": "GOBLIN PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/goblin_panda",
+      "slug": "goblin_panda"
+    },
+    {
+      "common_name": "GOFFEE",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/goffee",
+      "slug": "goffee"
+    },
+    {
+      "common_name": "GoldenJackal",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/goldenjackal",
+      "slug": "goldenjackal"
+    },
+    {
+      "common_name": "GoldFactory",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/goldfactory",
+      "slug": "goldfactory"
+    },
+    {
+      "common_name": "GOLD BURLAP",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_burlap",
+      "slug": "gold_burlap"
+    },
+    {
+      "common_name": "GOLD EVERGREEN",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_evergreen",
+      "slug": "gold_evergreen"
+    },
+    {
+      "common_name": "GOLD FAIRFAX",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_fairfax",
+      "slug": "gold_fairfax"
+    },
+    {
+      "common_name": "GOLD FLANDERS",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_flanders",
+      "slug": "gold_flanders"
+    },
+    {
+      "common_name": "GOLD GALLEON",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_galleon",
+      "slug": "gold_galleon"
+    },
+    {
+      "common_name": "GOLD GARDEN",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_garden",
+      "slug": "gold_garden"
+    },
+    {
+      "common_name": "GOLD MANSARD",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_mansard",
+      "slug": "gold_mansard"
+    },
+    {
+      "common_name": "GOLD NORTHFIELD",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_northfield",
+      "slug": "gold_northfield"
+    },
+    {
+      "common_name": "GOLD RIVERVIEW",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_riverview",
+      "slug": "gold_riverview"
+    },
+    {
+      "common_name": "GOLD SKYLINE",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_skyline",
+      "slug": "gold_skyline"
+    },
+    {
+      "common_name": "GOLD SOUTHFIELD",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_southfield",
+      "slug": "gold_southfield"
+    },
+    {
+      "common_name": "GOLD SYMPHONY",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_symphony",
+      "slug": "gold_symphony"
+    },
+    {
+      "common_name": "GOLD WATERFALL",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_waterfall",
+      "slug": "gold_waterfall"
+    },
+    {
+      "common_name": "GopherWhisper",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gopherwhisper",
+      "slug": "gopherwhisper"
+    },
+    {
+      "common_name": "Gorilla",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gorilla",
+      "slug": "gorilla"
+    },
+    {
+      "common_name": "GozNym",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/goznym",
+      "slug": "goznym"
+    },
+    {
+      "common_name": "GrayBravo",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/graybravo",
+      "slug": "graybravo"
+    },
+    {
+      "common_name": "GrayCharlie",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/graycharlie",
+      "slug": "graycharlie"
+    },
+    {
+      "common_name": "Grayling",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/grayling",
+      "slug": "grayling"
+    },
+    {
+      "common_name": "Gray Sandstorm",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gray_sandstorm",
+      "slug": "gray_sandstorm"
+    },
+    {
+      "common_name": "GreedyBear",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/greedybear",
+      "slug": "greedybear"
+    },
+    {
+      "common_name": "GreenSpot",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/greenspot",
+      "slug": "greenspot"
+    },
+    {
+      "common_name": "GREF",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gref",
+      "slug": "gref"
+    },
+    {
+      "common_name": "Group5",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/group5",
+      "slug": "group5"
+    },
+    {
+      "common_name": "GTFire",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gtfire",
+      "slug": "gtfire"
+    },
+    {
+      "common_name": "GTG-1002",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/gtg-1002",
+      "slug": "gtg-1002"
+    },
+    {
+      "common_name": "Guacamaya",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/guacamaya",
+      "slug": "guacamaya"
+    },
+    {
+      "common_name": "GURU SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/guru_spider",
+      "slug": "guru_spider"
+    },
+    {
+      "common_name": "Hagga",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hagga",
+      "slug": "hagga"
+    },
+    {
+      "common_name": "Head Mare",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/head_mare",
+      "slug": "head_mare"
+    },
+    {
+      "common_name": "HellHounds",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hellhounds",
+      "slug": "hellhounds"
+    },
+    {
+      "common_name": "HexagonalRodent",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hexagonalrodent",
+      "slug": "hexagonalrodent"
+    },
+    {
+      "common_name": "Hezb",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hezb",
+      "slug": "hezb"
+    },
+    {
+      "common_name": "HiddenArt",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hiddenart",
+      "slug": "hiddenart"
+    },
+    {
+      "common_name": "HikkI-Chan",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hikki-chan",
+      "slug": "hikki-chan"
+    },
+    {
+      "common_name": "HIVE-0145",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hive-0145",
+      "slug": "hive-0145"
+    },
+    {
+      "common_name": "Hive0117",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hive0117",
+      "slug": "hive0117"
+    },
+    {
+      "common_name": "HollowQuill",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hollowquill",
+      "slug": "hollowquill"
+    },
+    {
+      "common_name": "HomeLand Justice",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/homeland_justice",
+      "slug": "homeland_justice"
+    },
+    {
+      "common_name": "Honeybee",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/honeybee",
+      "slug": "honeybee"
+    },
+    {
+      "common_name": "HookAds",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hookads",
+      "slug": "hookads"
+    },
+    {
+      "common_name": "Houken",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/houken",
+      "slug": "houken"
+    },
+    {
+      "common_name": "HOUND SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hound_spider",
+      "slug": "hound_spider"
+    },
+    {
+      "common_name": "HummingBad",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hummingbad",
+      "slug": "hummingbad"
+    },
+    {
+      "common_name": "Hunt3r Kill3rs",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hunt3r_kill3rs",
+      "slug": "hunt3r_kill3rs"
+    },
+    {
+      "common_name": "HURRICANE PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/hurricane_panda",
+      "slug": "hurricane_panda"
+    },
+    {
+      "common_name": "IMPERSONATING PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/impersonating_panda",
+      "slug": "impersonating_panda"
+    },
+    {
+      "common_name": "IndigoZebra",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/indigozebra",
+      "slug": "indigozebra"
+    },
+    {
+      "common_name": "INDOHAXSEC TEAM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/indohaxsec_team",
+      "slug": "indohaxsec_team"
+    },
+    {
+      "common_name": "Infrastructure Destruction Squad",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/infrastructure_destruction_squad",
+      "slug": "infrastructure_destruction_squad"
+    },
+    {
+      "common_name": "INJ3CTOR3",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/inj3ctor3",
+      "slug": "inj3ctor3"
+    },
+    {
+      "common_name": "Inteid",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/inteid",
+      "slug": "inteid"
+    },
+    {
+      "common_name": "IntelBroker",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/intelbroker",
+      "slug": "intelbroker"
+    },
+    {
+      "common_name": "InvisiMole",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/invisimole",
+      "slug": "invisimole"
+    },
+    {
+      "common_name": "IRLeaks",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/irleaks",
+      "slug": "irleaks"
+    },
+    {
+      "common_name": "IronErn440",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ironern440",
+      "slug": "ironern440"
+    },
+    {
+      "common_name": "IronHusky",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ironhusky",
+      "slug": "ironhusky"
+    },
+    {
+      "common_name": "ItaDuke",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/itaduke",
+      "slug": "itaduke"
+    },
+    {
+      "common_name": "Jabaroot",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/jabaroot",
+      "slug": "jabaroot"
+    },
+    {
+      "common_name": "JavaGhost",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/javaghost",
+      "slug": "javaghost"
+    },
+    {
+      "common_name": "JINX-0126",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/jinx-0126",
+      "slug": "jinx-0126"
+    },
+    {
+      "common_name": "JINX-0164",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/jinx-0164",
+      "slug": "jinx-0164"
+    },
+    {
+      "common_name": "JuiceLedger",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/juiceledger",
+      "slug": "juiceledger"
+    },
+    {
+      "common_name": "Kairos",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/kairos",
+      "slug": "kairos"
+    },
+    {
+      "common_name": "Karakurt",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/karakurt",
+      "slug": "karakurt"
+    },
+    {
+      "common_name": "Karkadann",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/karkadann",
+      "slug": "karkadann"
+    },
+    {
+      "common_name": "Kasablanka",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/kasablanka",
+      "slug": "kasablanka"
+    },
+    {
+      "common_name": "KAX17",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/kax17",
+      "slug": "kax17"
+    },
+    {
+      "common_name": "Kazu",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/kazu",
+      "slug": "kazu"
+    },
+    {
+      "common_name": "Keksec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/keksec",
+      "slug": "keksec"
+    },
+    {
+      "common_name": "KelvinSecurity",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/kelvinsecurity",
+      "slug": "kelvinsecurity"
+    },
+    {
+      "common_name": "Keymous+",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/keymous+",
+      "slug": "keymous+"
+    },
+    {
+      "common_name": "Killnet",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/killnet",
+      "slug": "killnet"
+    },
+    {
+      "common_name": "Kinsing",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/kinsing",
+      "slug": "kinsing"
+    },
+    {
+      "common_name": "Kiss-a-Dog",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/kiss-a-dog",
+      "slug": "kiss-a-dog"
+    },
+    {
+      "common_name": "KromSec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/kromsec",
+      "slug": "kromsec"
+    },
+    {
+      "common_name": "Krybit",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/krybit",
+      "slug": "krybit"
+    },
+    {
+      "common_name": "LabHost",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/labhost",
+      "slug": "labhost"
+    },
+    {
+      "common_name": "Lamashtu",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lamashtu",
+      "slug": "lamashtu"
+    },
+    {
+      "common_name": "Lancefly",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lancefly",
+      "slug": "lancefly"
+    },
+    {
+      "common_name": "LAPSUS",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lapsus",
+      "slug": "lapsus"
+    },
+    {
+      "common_name": "Larva-24005",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/larva-24005",
+      "slug": "larva-24005"
+    },
+    {
+      "common_name": "Larva-24010",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/larva-24010",
+      "slug": "larva-24010"
+    },
+    {
+      "common_name": "Larva-26002",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/larva-26002",
+      "slug": "larva-26002"
+    },
+    {
+      "common_name": "Larva‑25012",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/larva%E2%80%9125012",
+      "slug": "larva%E2%80%9125012"
+    },
+    {
+      "common_name": "Libyan Scorpions",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/libyan_scorpions",
+      "slug": "libyan_scorpions"
+    },
+    {
+      "common_name": "Lifting Zmiy",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lifting_zmiy",
+      "slug": "lifting_zmiy"
+    },
+    {
+      "common_name": "LilacSquid",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lilacsquid",
+      "slug": "lilacsquid"
+    },
+    {
+      "common_name": "Lilac Typhoon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lilac_typhoon",
+      "slug": "lilac_typhoon"
+    },
+    {
+      "common_name": "LIMINAL PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/liminal_panda",
+      "slug": "liminal_panda"
+    },
+    {
+      "common_name": "LinkC Pub",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/linkc_pub",
+      "slug": "linkc_pub"
+    },
+    {
+      "common_name": "LofyGang",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lofygang",
+      "slug": "lofygang"
+    },
+    {
+      "common_name": "LongNosedGoblin",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/longnosedgoblin",
+      "slug": "longnosedgoblin"
+    },
+    {
+      "common_name": "LulzIntel",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lulzintel",
+      "slug": "lulzintel"
+    },
+    {
+      "common_name": "LulzSec Black",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lulzsec_black",
+      "slug": "lulzsec_black"
+    },
+    {
+      "common_name": "LUNAR SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/lunar_spider",
+      "slug": "lunar_spider"
+    },
+    {
+      "common_name": "Luna Moth",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/luna_moth",
+      "slug": "luna_moth"
+    },
+    {
+      "common_name": "luoxk",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/luoxk",
+      "slug": "luoxk"
+    },
+    {
+      "common_name": "Madi",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/madi",
+      "slug": "madi"
+    },
+    {
+      "common_name": "Magic Kitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/magic_kitten",
+      "slug": "magic_kitten"
+    },
+    {
+      "common_name": "MAGNETIC SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/magnetic_spider",
+      "slug": "magnetic_spider"
+    },
+    {
+      "common_name": "MalKamak",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/malkamak",
+      "slug": "malkamak"
+    },
+    {
+      "common_name": "Malsmoke",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/malsmoke",
+      "slug": "malsmoke"
+    },
+    {
+      "common_name": "Malteiro",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/malteiro",
+      "slug": "malteiro"
+    },
+    {
+      "common_name": "Mana Team",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mana_team",
+      "slug": "mana_team"
+    },
+    {
+      "common_name": "Markopolo",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/markopolo",
+      "slug": "markopolo"
+    },
+    {
+      "common_name": "Massgrave",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/massgrave",
+      "slug": "massgrave"
+    },
+    {
+      "common_name": "Metador",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/metador",
+      "slug": "metador"
+    },
+    {
+      "common_name": "MIMIC SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mimic_spider",
+      "slug": "mimic_spider"
+    },
+    {
+      "common_name": "Mirage Tiger",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mirage_tiger",
+      "slug": "mirage_tiger"
+    },
+    {
+      "common_name": "Mocha Manakin",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mocha_manakin",
+      "slug": "mocha_manakin"
+    },
+    {
+      "common_name": "ModifiedElephant",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/modifiedelephant",
+      "slug": "modifiedelephant"
+    },
+    {
+      "common_name": "Mogilevich",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mogilevich",
+      "slug": "mogilevich"
+    },
+    {
+      "common_name": "Molatori",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/molatori",
+      "slug": "molatori"
+    },
+    {
+      "common_name": "MoneyTaker",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/moneytaker",
+      "slug": "moneytaker"
+    },
+    {
+      "common_name": "Mora_001",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mora_001",
+      "slug": "mora_001"
+    },
+    {
+      "common_name": "MORH4x",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/morh4x",
+      "slug": "morh4x"
+    },
+    {
+      "common_name": "Moshen Dragon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/moshen_dragon",
+      "slug": "moshen_dragon"
+    },
+    {
+      "common_name": "Moskalvzapoe",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/moskalvzapoe",
+      "slug": "moskalvzapoe"
+    },
+    {
+      "common_name": "Mr_Rot13",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mr_rot13",
+      "slug": "mr_rot13"
+    },
+    {
+      "common_name": "MurenShark",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/murenshark",
+      "slug": "murenshark"
+    },
+    {
+      "common_name": "Mustard Tempest",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/mustard_tempest",
+      "slug": "mustard_tempest"
+    },
+    {
+      "common_name": "N4ughtysecTU",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/n4ughtysectu",
+      "slug": "n4ughtysectu"
+    },
+    {
+      "common_name": "Nam3L3ss",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/nam3l3ss",
+      "slug": "nam3l3ss"
+    },
+    {
+      "common_name": "Narketing163",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/narketing163",
+      "slug": "narketing163"
+    },
+    {
+      "common_name": "Natohub",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/natohub",
+      "slug": "natohub"
+    },
+    {
+      "common_name": "NB65",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/nb65",
+      "slug": "nb65"
+    },
+    {
+      "common_name": "NEODYMIUM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/neodymium",
+      "slug": "neodymium"
+    },
+    {
+      "common_name": "NetRunnerPR",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/netrunnerpr",
+      "slug": "netrunnerpr"
+    },
+    {
+      "common_name": "NewsPenguin",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/newspenguin",
+      "slug": "newspenguin"
+    },
+    {
+      "common_name": "Nickel Alley",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/nickel_alley",
+      "slug": "nickel_alley"
+    },
+    {
+      "common_name": "NightEagle",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/nighteagle",
+      "slug": "nighteagle"
+    },
+    {
+      "common_name": "Night Dragon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/night_dragon",
+      "slug": "night_dragon"
+    },
+    {
+      "common_name": "Nitro",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/nitro",
+      "slug": "nitro"
+    },
+    {
+      "common_name": "NOCTURNAL SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/nocturnal_spider",
+      "slug": "nocturnal_spider"
+    },
+    {
+      "common_name": "NOMAD PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/nomad_panda",
+      "slug": "nomad_panda"
+    },
+    {
+      "common_name": "NOTROBIN",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/notrobin",
+      "slug": "notrobin"
+    },
+    {
+      "common_name": "Nullbulge",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/nullbulge",
+      "slug": "nullbulge"
+    },
+    {
+      "common_name": "NyxarGroup",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/nyxargroup",
+      "slug": "nyxargroup"
+    },
+    {
+      "common_name": "OilAlpha",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/oilalpha",
+      "slug": "oilalpha"
+    },
+    {
+      "common_name": "OldGremlin",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/oldgremlin",
+      "slug": "oldgremlin"
+    },
+    {
+      "common_name": "OnionDog",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/oniondog",
+      "slug": "oniondog"
+    },
+    {
+      "common_name": "Opal Sleet",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/opal_sleet",
+      "slug": "opal_sleet"
+    },
+    {
+      "common_name": "Operation BugDrop",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_bugdrop",
+      "slug": "operation_bugdrop"
+    },
+    {
+      "common_name": "Operation Cobalt Whisper",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_cobalt_whisper",
+      "slug": "operation_cobalt_whisper"
+    },
+    {
+      "common_name": "Operation Comando",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_comando",
+      "slug": "operation_comando"
+    },
+    {
+      "common_name": "Operation DRBControl",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_drbcontrol",
+      "slug": "operation_drbcontrol"
+    },
+    {
+      "common_name": "Operation Emmental",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_emmental",
+      "slug": "operation_emmental"
+    },
+    {
+      "common_name": "Operation ForumTroll",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_forumtroll",
+      "slug": "operation_forumtroll"
+    },
+    {
+      "common_name": "Operation Ghoul",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_ghoul",
+      "slug": "operation_ghoul"
+    },
+    {
+      "common_name": "Operation Kabar Cobra",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_kabar_cobra",
+      "slug": "operation_kabar_cobra"
+    },
+    {
+      "common_name": "Operation Parliament",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_parliament",
+      "slug": "operation_parliament"
+    },
+    {
+      "common_name": "Operation Poison Needles",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_poison_needles",
+      "slug": "operation_poison_needles"
+    },
+    {
+      "common_name": "Operation Red Signature",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_red_signature",
+      "slug": "operation_red_signature"
+    },
+    {
+      "common_name": "Operation Shadow Force",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_shadow_force",
+      "slug": "operation_shadow_force"
+    },
+    {
+      "common_name": "Operation Triangulation",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_triangulation",
+      "slug": "operation_triangulation"
+    },
+    {
+      "common_name": "Operation WizardOpium",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_wizardopium",
+      "slug": "operation_wizardopium"
+    },
+    {
+      "common_name": "Operation Wocao",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/operation_wocao",
+      "slug": "operation_wocao"
+    },
+    {
+      "common_name": "OurMine",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ourmine",
+      "slug": "ourmine"
+    },
+    {
+      "common_name": "OUTLAW SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/outlaw_spider",
+      "slug": "outlaw_spider"
+    },
+    {
+      "common_name": "OverFlame",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/overflame",
+      "slug": "overflame"
+    },
+    {
+      "common_name": "OVERLORD SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/overlord_spider",
+      "slug": "overlord_spider"
+    },
+    {
+      "common_name": "PALE PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/pale_panda",
+      "slug": "pale_panda"
+    },
+    {
+      "common_name": "PARINACOTA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/parinacota",
+      "slug": "parinacota"
+    },
+    {
+      "common_name": "PassCV",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/passcv",
+      "slug": "passcv"
+    },
+    {
+      "common_name": "Patched Lightning",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/patched_lightning",
+      "slug": "patched_lightning"
+    },
+    {
+      "common_name": "PayTool",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/paytool",
+      "slug": "paytool"
+    },
+    {
+      "common_name": "Pearl Sleet",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/pearl_sleet",
+      "slug": "pearl_sleet"
+    },
+    {
+      "common_name": "People's Cyber Army of Russia",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/people's_cyber_army_of_russia",
+      "slug": "people's_cyber_army_of_russia"
+    },
+    {
+      "common_name": "PerSwaysion",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/perswaysion",
+      "slug": "perswaysion"
+    },
+    {
+      "common_name": "PhantomControl",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/phantomcontrol",
+      "slug": "phantomcontrol"
+    },
+    {
+      "common_name": "Phlox Tempest",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/phlox_tempest",
+      "slug": "phlox_tempest"
+    },
+    {
+      "common_name": "Pickaxe",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/pickaxe",
+      "slug": "pickaxe"
+    },
+    {
+      "common_name": "PINCHY SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/pinchy_spider",
+      "slug": "pinchy_spider"
+    },
+    {
+      "common_name": "PIZZO SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/pizzo_spider",
+      "slug": "pizzo_spider"
+    },
+    {
+      "common_name": "PoisonSeed",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/poisonseed",
+      "slug": "poisonseed"
+    },
+    {
+      "common_name": "POISONUS PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/poisonus_panda",
+      "slug": "poisonus_panda"
+    },
+    {
+      "common_name": "Predatory Sparrow",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/predatory_sparrow",
+      "slug": "predatory_sparrow"
+    },
+    {
+      "common_name": "PREDATOR PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/predator_panda",
+      "slug": "predator_panda"
+    },
+    {
+      "common_name": "ProCC",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/procc",
+      "slug": "procc"
+    },
+    {
+      "common_name": "Prolific Puma",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/prolific_puma",
+      "slug": "prolific_puma"
+    },
+    {
+      "common_name": "Prophet Spider",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/prophet_spider",
+      "slug": "prophet_spider"
+    },
+    {
+      "common_name": "puNK-003",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/punk-003",
+      "slug": "punk-003"
+    },
+    {
+      "common_name": "PurpleHaze",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/purplehaze",
+      "slug": "purplehaze"
+    },
+    {
+      "common_name": "R00tK1T",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/r00tk1t",
+      "slug": "r00tk1t"
+    },
+    {
+      "common_name": "RADIO PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/radio_panda",
+      "slug": "radio_panda"
+    },
+    {
+      "common_name": "RaHDit",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/rahdit",
+      "slug": "rahdit"
+    },
+    {
+      "common_name": "RansomHouse",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ransomhouse",
+      "slug": "ransomhouse"
+    },
+    {
+      "common_name": "RansomVC",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ransomvc",
+      "slug": "ransomvc"
+    },
+    {
+      "common_name": "Raspberry Typhoon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/raspberry_typhoon",
+      "slug": "raspberry_typhoon"
+    },
+    {
+      "common_name": "RASPITE",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/raspite",
+      "slug": "raspite"
+    },
+    {
+      "common_name": "RATPAK SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ratpak_spider",
+      "slug": "ratpak_spider"
+    },
+    {
+      "common_name": "Reckless Rabbit",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/reckless_rabbit",
+      "slug": "reckless_rabbit"
+    },
+    {
+      "common_name": "Red-Lili",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/red-lili",
+      "slug": "red-lili"
+    },
+    {
+      "common_name": "RedAlpha",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/redalpha",
+      "slug": "redalpha"
+    },
+    {
+      "common_name": "RedDelta",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/reddelta",
+      "slug": "reddelta"
+    },
+    {
+      "common_name": "RedEcho",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/redecho",
+      "slug": "redecho"
+    },
+    {
+      "common_name": "Redfly",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/redfly",
+      "slug": "redfly"
+    },
+    {
+      "common_name": "RedGolf",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/redgolf",
+      "slug": "redgolf"
+    },
+    {
+      "common_name": "RedJuliett",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/redjuliett",
+      "slug": "redjuliett"
+    },
+    {
+      "common_name": "RedKitten",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/redkitten",
+      "slug": "redkitten"
+    },
+    {
+      "common_name": "RedStinger",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/redstinger",
+      "slug": "redstinger"
+    },
+    {
+      "common_name": "Red Charon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/red_charon",
+      "slug": "red_charon"
+    },
+    {
+      "common_name": "Red Dev 17",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/red_dev_17",
+      "slug": "red_dev_17"
+    },
+    {
+      "common_name": "Red Nue",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/red_nue",
+      "slug": "red_nue"
+    },
+    {
+      "common_name": "REF2924",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ref2924",
+      "slug": "ref2924"
+    },
+    {
+      "common_name": "REF5961",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ref5961",
+      "slug": "ref5961"
+    },
+    {
+      "common_name": "REF7707",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ref7707",
+      "slug": "ref7707"
+    },
+    {
+      "common_name": "ResumeLooters",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/resumelooters",
+      "slug": "resumelooters"
+    },
+    {
+      "common_name": "Returned Libra",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/returned_libra",
+      "slug": "returned_libra"
+    },
+    {
+      "common_name": "RevengeHotels",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/revengehotels",
+      "slug": "revengehotels"
+    },
+    {
+      "common_name": "RGB-TEAM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/rgb-team",
+      "slug": "rgb-team"
+    },
+    {
+      "common_name": "Roaming Mantis",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/roaming_mantis",
+      "slug": "roaming_mantis"
+    },
+    {
+      "common_name": "Roaming Tiger",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/roaming_tiger",
+      "slug": "roaming_tiger"
+    },
+    {
+      "common_name": "RTM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/rtm",
+      "slug": "rtm"
+    },
+    {
+      "common_name": "RUBYCARP",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/rubycarp",
+      "slug": "rubycarp"
+    },
+    {
+      "common_name": "Ruby Sleet",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ruby_sleet",
+      "slug": "ruby_sleet"
+    },
+    {
+      "common_name": "RuskiNet",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ruskinet",
+      "slug": "ruskinet"
+    },
+    {
+      "common_name": "Ruthless Rabbit",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ruthless_rabbit",
+      "slug": "ruthless_rabbit"
+    },
+    {
+      "common_name": "Saad Tycoon",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/saad_tycoon",
+      "slug": "saad_tycoon"
+    },
+    {
+      "common_name": "SABRE PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sabre_panda",
+      "slug": "sabre_panda"
+    },
+    {
+      "common_name": "SALTY SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/salty_spider",
+      "slug": "salty_spider"
+    },
+    {
+      "common_name": "SAMBASPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sambaspider",
+      "slug": "sambaspider"
+    },
+    {
+      "common_name": "SAMURAI PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/samurai_panda",
+      "slug": "samurai_panda"
+    },
+    {
+      "common_name": "SandCat",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sandcat",
+      "slug": "sandcat"
+    },
+    {
+      "common_name": "Sandman APT",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sandman_apt",
+      "slug": "sandman_apt"
+    },
+    {
+      "common_name": "Sands Casino",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sands_casino",
+      "slug": "sands_casino"
+    },
+    {
+      "common_name": "Sath-ı Müdafaa",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sath-%C4%B1_m%C3%BCdafaa",
+      "slug": "sath-%C4%B1_m%C3%BCdafaa"
+    },
+    {
+      "common_name": "ScamClub",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/scamclub",
+      "slug": "scamclub"
+    },
+    {
+      "common_name": "Scarab",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/scarab",
+      "slug": "scarab"
+    },
+    {
+      "common_name": "SCARLETEEL",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/scarleteel",
+      "slug": "scarleteel"
+    },
+    {
+      "common_name": "Scarred Manticore",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/scarred_manticore",
+      "slug": "scarred_manticore"
+    },
+    {
+      "common_name": "Scattered Canary",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/scattered_canary",
+      "slug": "scattered_canary"
+    },
+    {
+      "common_name": "Scattered Spider",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/scattered_spider",
+      "slug": "scattered_spider"
+    },
+    {
+      "common_name": "ScreamedJungle",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/screamedjungle",
+      "slug": "screamedjungle"
+    },
+    {
+      "common_name": "Scripted Sparrow",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/scripted_sparrow",
+      "slug": "scripted_sparrow"
+    },
+    {
+      "common_name": "SHADOW-AETHER-015",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shadow-aether-015",
+      "slug": "shadow-aether-015"
+    },
+    {
+      "common_name": "Shadow-Earth-053",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shadow-earth-053",
+      "slug": "shadow-earth-053"
+    },
+    {
+      "common_name": "SHADOW-VOID-042",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shadow-void-042",
+      "slug": "shadow-void-042"
+    },
+    {
+      "common_name": "ShadowSyndicate",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shadowsyndicate",
+      "slug": "shadowsyndicate"
+    },
+    {
+      "common_name": "Shadow Network",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shadow_network",
+      "slug": "shadow_network"
+    },
+    {
+      "common_name": "ShadyPanda",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shadypanda",
+      "slug": "shadypanda"
+    },
+    {
+      "common_name": "ShaggyPanther",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shaggypanther",
+      "slug": "shaggypanther"
+    },
+    {
+      "common_name": "Shahid Hemmat",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shahid_hemmat",
+      "slug": "shahid_hemmat"
+    },
+    {
+      "common_name": "Shamoon Group",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shamoon_group",
+      "slug": "shamoon_group"
+    },
+    {
+      "common_name": "SHARK SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shark_spider",
+      "slug": "shark_spider"
+    },
+    {
+      "common_name": "ShinyHunters",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shinyhunters",
+      "slug": "shinyhunters"
+    },
+    {
+      "common_name": "ShroudedSnooper",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/shroudedsnooper",
+      "slug": "shroudedsnooper"
+    },
+    {
+      "common_name": "SiegedSec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/siegedsec",
+      "slug": "siegedsec"
+    },
+    {
+      "common_name": "Siesta",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/siesta",
+      "slug": "siesta"
+    },
+    {
+      "common_name": "Silent Librarian",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/silent_librarian",
+      "slug": "silent_librarian"
+    },
+    {
+      "common_name": "SilitNetwork",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/silitnetwork",
+      "slug": "silitnetwork"
+    },
+    {
+      "common_name": "SILKFIN AGENCY",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/silkfin_agency",
+      "slug": "silkfin_agency"
+    },
+    {
+      "common_name": "SilkSpecter",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/silkspecter",
+      "slug": "silkspecter"
+    },
+    {
+      "common_name": "SilverFish",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/silverfish",
+      "slug": "silverfish"
+    },
+    {
+      "common_name": "SilverTerrier",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/silverterrier",
+      "slug": "silverterrier"
+    },
+    {
+      "common_name": "Sima",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sima",
+      "slug": "sima"
+    },
+    {
+      "common_name": "SINGING SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/singing_spider",
+      "slug": "singing_spider"
+    },
+    {
+      "common_name": "SingularityMD",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/singularitymd",
+      "slug": "singularitymd"
+    },
+    {
+      "common_name": "Sinobi",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sinobi",
+      "slug": "sinobi"
+    },
+    {
+      "common_name": "SkidSec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/skidsec",
+      "slug": "skidsec"
+    },
+    {
+      "common_name": "Slingshot",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/slingshot",
+      "slug": "slingshot"
+    },
+    {
+      "common_name": "SlopAds",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/slopads",
+      "slug": "slopads"
+    },
+    {
+      "common_name": "Smishing Triad",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/smishing_triad",
+      "slug": "smishing_triad"
+    },
+    {
+      "common_name": "SmugX",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/smugx",
+      "slug": "smugx"
+    },
+    {
+      "common_name": "Snake Wine",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/snake_wine",
+      "slug": "snake_wine"
+    },
+    {
+      "common_name": "SneakyChef",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sneakychef",
+      "slug": "sneakychef"
+    },
+    {
+      "common_name": "SnowSoul",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/snowsoul",
+      "slug": "snowsoul"
+    },
+    {
+      "common_name": "Solntsepek",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/solntsepek",
+      "slug": "solntsepek"
+    },
+    {
+      "common_name": "SongXY",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/songxy",
+      "slug": "songxy"
+    },
+    {
+      "common_name": "Sp1d3r",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sp1d3r",
+      "slug": "sp1d3r"
+    },
+    {
+      "common_name": "SpaceBears",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/spacebears",
+      "slug": "spacebears"
+    },
+    {
+      "common_name": "SparklingGoblin",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sparklinggoblin",
+      "slug": "sparklinggoblin"
+    },
+    {
+      "common_name": "SPICY PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/spicy_panda",
+      "slug": "spicy_panda"
+    },
+    {
+      "common_name": "SPIKEDWINE",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/spikedwine",
+      "slug": "spikedwine"
+    },
+    {
+      "common_name": "STARDUST CHOLLIMA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/stardust_chollima",
+      "slug": "stardust_chollima"
+    },
+    {
+      "common_name": "Stargazer Goblin",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/stargazer_goblin",
+      "slug": "stargazer_goblin"
+    },
+    {
+      "common_name": "Starry Addax",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/starry_addax",
+      "slug": "starry_addax"
+    },
+    {
+      "common_name": "Storm-0062",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0062",
+      "slug": "storm-0062"
+    },
+    {
+      "common_name": "Storm-0324",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0324",
+      "slug": "storm-0324"
+    },
+    {
+      "common_name": "Storm-0381",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0381",
+      "slug": "storm-0381"
+    },
+    {
+      "common_name": "Storm-0473",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0473",
+      "slug": "storm-0473"
+    },
+    {
+      "common_name": "Storm-0530",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0530",
+      "slug": "storm-0530"
+    },
+    {
+      "common_name": "Storm-0539",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0539",
+      "slug": "storm-0539"
+    },
+    {
+      "common_name": "Storm-0558",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0558",
+      "slug": "storm-0558"
+    },
+    {
+      "common_name": "Storm-0829",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0829",
+      "slug": "storm-0829"
+    },
+    {
+      "common_name": "Storm-0835",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0835",
+      "slug": "storm-0835"
+    },
+    {
+      "common_name": "Storm-0867",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0867",
+      "slug": "storm-0867"
+    },
+    {
+      "common_name": "Storm-0940",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0940",
+      "slug": "storm-0940"
+    },
+    {
+      "common_name": "Storm-1044",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1044",
+      "slug": "storm-1044"
+    },
+    {
+      "common_name": "Storm-1084",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1084",
+      "slug": "storm-1084"
+    },
+    {
+      "common_name": "Storm-1099",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1099",
+      "slug": "storm-1099"
+    },
+    {
+      "common_name": "Storm-1101",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1101",
+      "slug": "storm-1101"
+    },
+    {
+      "common_name": "Storm-1133",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1133",
+      "slug": "storm-1133"
+    },
+    {
+      "common_name": "Storm-1152",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1152",
+      "slug": "storm-1152"
+    },
+    {
+      "common_name": "Storm-1167",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1167",
+      "slug": "storm-1167"
+    },
+    {
+      "common_name": "Storm-1175",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1175",
+      "slug": "storm-1175"
+    },
+    {
+      "common_name": "Storm-1283",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1283",
+      "slug": "storm-1283"
+    },
+    {
+      "common_name": "Storm-1286",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1286",
+      "slug": "storm-1286"
+    },
+    {
+      "common_name": "Storm-1295",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1295",
+      "slug": "storm-1295"
+    },
+    {
+      "common_name": "Storm-1516",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1516",
+      "slug": "storm-1516"
+    },
+    {
+      "common_name": "Storm-1575",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1575",
+      "slug": "storm-1575"
+    },
+    {
+      "common_name": "Storm-1674",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1674",
+      "slug": "storm-1674"
+    },
+    {
+      "common_name": "Storm-1679",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1679",
+      "slug": "storm-1679"
+    },
+    {
+      "common_name": "Storm-1747",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1747",
+      "slug": "storm-1747"
+    },
+    {
+      "common_name": "Storm-1849",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1849",
+      "slug": "storm-1849"
+    },
+    {
+      "common_name": "Storm-1977",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1977",
+      "slug": "storm-1977"
+    },
+    {
+      "common_name": "Storm-2077",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-2077",
+      "slug": "storm-2077"
+    },
+    {
+      "common_name": "Storm-2139",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-2139",
+      "slug": "storm-2139"
+    },
+    {
+      "common_name": "Storm-2372",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-2372",
+      "slug": "storm-2372"
+    },
+    {
+      "common_name": "Storm-2460",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-2460",
+      "slug": "storm-2460"
+    },
+    {
+      "common_name": "Storm-2561",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-2561",
+      "slug": "storm-2561"
+    },
+    {
+      "common_name": "Storm-2603",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-2603",
+      "slug": "storm-2603"
+    },
+    {
+      "common_name": "Storm-2657",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-2657",
+      "slug": "storm-2657"
+    },
+    {
+      "common_name": "Storm-2949",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-2949",
+      "slug": "storm-2949"
+    },
+    {
+      "common_name": "Storm Cloud",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/storm_cloud",
+      "slug": "storm_cloud"
+    },
+    {
+      "common_name": "StucxTeam",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/stucxteam",
+      "slug": "stucxteam"
+    },
+    {
+      "common_name": "Sunglow Blizzard",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sunglow_blizzard",
+      "slug": "sunglow_blizzard"
+    },
+    {
+      "common_name": "SYLHET GANG-SG",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sylhet_gang-sg",
+      "slug": "sylhet_gang-sg"
+    },
+    {
+      "common_name": "TA2536",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta2536",
+      "slug": "ta2536"
+    },
+    {
+      "common_name": "TA2541",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta2541",
+      "slug": "ta2541"
+    },
+    {
+      "common_name": "TA2552",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta2552",
+      "slug": "ta2552"
+    },
+    {
+      "common_name": "TA2719",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta2719",
+      "slug": "ta2719"
+    },
+    {
+      "common_name": "TA2722",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta2722",
+      "slug": "ta2722"
+    },
+    {
+      "common_name": "TA2723",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta2723",
+      "slug": "ta2723"
+    },
+    {
+      "common_name": "TA2725",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta2725",
+      "slug": "ta2725"
+    },
+    {
+      "common_name": "TA402",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta402",
+      "slug": "ta402"
+    },
+    {
+      "common_name": "TA406",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta406",
+      "slug": "ta406"
+    },
+    {
+      "common_name": "TA444",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta444",
+      "slug": "ta444"
+    },
+    {
+      "common_name": "TA453",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta453",
+      "slug": "ta453"
+    },
+    {
+      "common_name": "TA455",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta455",
+      "slug": "ta455"
+    },
+    {
+      "common_name": "TA459",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta459",
+      "slug": "ta459"
+    },
+    {
+      "common_name": "TA482",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta482",
+      "slug": "ta482"
+    },
+    {
+      "common_name": "TA4903",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta4903",
+      "slug": "ta4903"
+    },
+    {
+      "common_name": "TA499",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta499",
+      "slug": "ta499"
+    },
+    {
+      "common_name": "TA516",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta516",
+      "slug": "ta516"
+    },
+    {
+      "common_name": "TA530",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta530",
+      "slug": "ta530"
+    },
+    {
+      "common_name": "TA547",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta547",
+      "slug": "ta547"
+    },
+    {
+      "common_name": "TA554",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta554",
+      "slug": "ta554"
+    },
+    {
+      "common_name": "TA555",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta555",
+      "slug": "ta555"
+    },
+    {
+      "common_name": "TA558",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta558",
+      "slug": "ta558"
+    },
+    {
+      "common_name": "TA570",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta570",
+      "slug": "ta570"
+    },
+    {
+      "common_name": "TA571",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta571",
+      "slug": "ta571"
+    },
+    {
+      "common_name": "TA575",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta575",
+      "slug": "ta575"
+    },
+    {
+      "common_name": "TA577",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta577",
+      "slug": "ta577"
+    },
+    {
+      "common_name": "TA584",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta584",
+      "slug": "ta584"
+    },
+    {
+      "common_name": "TA800",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta800",
+      "slug": "ta800"
+    },
+    {
+      "common_name": "TA829",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ta829",
+      "slug": "ta829"
+    },
+    {
+      "common_name": "TAG-112",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tag-112",
+      "slug": "tag-112"
+    },
+    {
+      "common_name": "TAG-124",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tag-124",
+      "slug": "tag-124"
+    },
+    {
+      "common_name": "TAG-28",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tag-28",
+      "slug": "tag-28"
+    },
+    {
+      "common_name": "TAG-56",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tag-56",
+      "slug": "tag-56"
+    },
+    {
+      "common_name": "Taidoor",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/taidoor",
+      "slug": "taidoor"
+    },
+    {
+      "common_name": "TaskMasters",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/taskmasters",
+      "slug": "taskmasters"
+    },
+    {
+      "common_name": "Team-Xecuter",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/team-xecuter",
+      "slug": "team-xecuter"
+    },
+    {
+      "common_name": "Team46",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/team46",
+      "slug": "team46"
+    },
+    {
+      "common_name": "TeamPCP",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/teampcp",
+      "slug": "teampcp"
+    },
+    {
+      "common_name": "TeamSpy Crew",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/teamspy_crew",
+      "slug": "teamspy_crew"
+    },
+    {
+      "common_name": "TeamTNT",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/teamtnt",
+      "slug": "teamtnt"
+    },
+    {
+      "common_name": "Teleboyi",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/teleboyi",
+      "slug": "teleboyi"
+    },
+    {
+      "common_name": "TEMP.Hermit",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/temp.hermit",
+      "slug": "temp.hermit"
+    },
+    {
+      "common_name": "TEMP.Veles",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/temp.veles",
+      "slug": "temp.veles"
+    },
+    {
+      "common_name": "TEMPER PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/temper_panda",
+      "slug": "temper_panda"
+    },
+    {
+      "common_name": "TempTick",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/temptick",
+      "slug": "temptick"
+    },
+    {
+      "common_name": "TEMP_Heretic",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/temp_heretic",
+      "slug": "temp_heretic"
+    },
+    {
+      "common_name": "TERBIUM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/terbium",
+      "slug": "terbium"
+    },
+    {
+      "common_name": "TEST PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/test_panda",
+      "slug": "test_panda"
+    },
+    {
+      "common_name": "TetrisPhantom",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tetrisphantom",
+      "slug": "tetrisphantom"
+    },
+    {
+      "common_name": "TheDarkOverlord",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/thedarkoverlord",
+      "slug": "thedarkoverlord"
+    },
+    {
+      "common_name": "TheWizards",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/thewizards",
+      "slug": "thewizards"
+    },
+    {
+      "common_name": "The Big Bang",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/the_big_bang",
+      "slug": "the_big_bang"
+    },
+    {
+      "common_name": "The Shadow Brokers",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/the_shadow_brokers",
+      "slug": "the_shadow_brokers"
+    },
+    {
+      "common_name": "Threatsec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/threatsec",
+      "slug": "threatsec"
+    },
+    {
+      "common_name": "Threat Actor 888",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/threat_actor_888",
+      "slug": "threat_actor_888"
+    },
+    {
+      "common_name": "TIDRONE",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tidrone",
+      "slug": "tidrone"
+    },
+    {
+      "common_name": "TiltedTemple",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tiltedtemple",
+      "slug": "tiltedtemple"
+    },
+    {
+      "common_name": "TINY SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tiny_spider",
+      "slug": "tiny_spider"
+    },
+    {
+      "common_name": "ToddyCat",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/toddycat",
+      "slug": "toddycat"
+    },
+    {
+      "common_name": "TOXCAR CYBER TEAM",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/toxcar_cyber_team",
+      "slug": "toxcar_cyber_team"
+    },
+    {
+      "common_name": "TOXIC PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/toxic_panda",
+      "slug": "toxic_panda"
+    },
+    {
+      "common_name": "TRACER KITTEN",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tracer_kitten",
+      "slug": "tracer_kitten"
+    },
+    {
+      "common_name": "TRAVELING SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/traveling_spider",
+      "slug": "traveling_spider"
+    },
+    {
+      "common_name": "TridentLocker",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tridentlocker",
+      "slug": "tridentlocker"
+    },
+    {
+      "common_name": "TRIPLESTRENGTH",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/triplestrength",
+      "slug": "triplestrength"
+    },
+    {
+      "common_name": "Tstark",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tstark",
+      "slug": "tstark"
+    },
+    {
+      "common_name": "TunnelSnake",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/tunnelsnake",
+      "slug": "tunnelsnake"
+    },
+    {
+      "common_name": "TurkHackTeam",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/turkhackteam",
+      "slug": "turkhackteam"
+    },
+    {
+      "common_name": "TwoSail Junk",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/twosail_junk",
+      "slug": "twosail_junk"
+    },
+    {
+      "common_name": "UAC-0020",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0020",
+      "slug": "uac-0020"
+    },
+    {
+      "common_name": "UAC-0094",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0094",
+      "slug": "uac-0094"
+    },
+    {
+      "common_name": "UAC-0099",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0099",
+      "slug": "uac-0099"
+    },
+    {
+      "common_name": "UAC-0102",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0102",
+      "slug": "uac-0102"
+    },
+    {
+      "common_name": "UAC-0118",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0118",
+      "slug": "uac-0118"
+    },
+    {
+      "common_name": "UAC-0154",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0154",
+      "slug": "uac-0154"
+    },
+    {
+      "common_name": "UAC-0184",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0184",
+      "slug": "uac-0184"
+    },
+    {
+      "common_name": "UAC-0185",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0185",
+      "slug": "uac-0185"
+    },
+    {
+      "common_name": "UAC-0194",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0194",
+      "slug": "uac-0194"
+    },
+    {
+      "common_name": "UAC-0215",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0215",
+      "slug": "uac-0215"
+    },
+    {
+      "common_name": "UAC-0219",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0219",
+      "slug": "uac-0219"
+    },
+    {
+      "common_name": "UAC-0227",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0227",
+      "slug": "uac-0227"
+    },
+    {
+      "common_name": "UAC-0239",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0239",
+      "slug": "uac-0239"
+    },
+    {
+      "common_name": "UAC-0241",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0241",
+      "slug": "uac-0241"
+    },
+    {
+      "common_name": "UAC-0245",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uac-0245",
+      "slug": "uac-0245"
+    },
+    {
+      "common_name": "UAT-10362",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-10362",
+      "slug": "uat-10362"
+    },
+    {
+      "common_name": "UAT-10608",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-10608",
+      "slug": "uat-10608"
+    },
+    {
+      "common_name": "UAT-5394",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-5394",
+      "slug": "uat-5394"
+    },
+    {
+      "common_name": "UAT-5918",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-5918",
+      "slug": "uat-5918"
+    },
+    {
+      "common_name": "UAT-6382",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-6382",
+      "slug": "uat-6382"
+    },
+    {
+      "common_name": "UAT-7237",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-7237",
+      "slug": "uat-7237"
+    },
+    {
+      "common_name": "UAT-8099",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-8099",
+      "slug": "uat-8099"
+    },
+    {
+      "common_name": "UAT-8302",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-8302",
+      "slug": "uat-8302"
+    },
+    {
+      "common_name": "UAT-8616",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-8616",
+      "slug": "uat-8616"
+    },
+    {
+      "common_name": "UAT-8837",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-8837",
+      "slug": "uat-8837"
+    },
+    {
+      "common_name": "UAT-9686",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-9686",
+      "slug": "uat-9686"
+    },
+    {
+      "common_name": "UAT-9921",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uat-9921",
+      "slug": "uat-9921"
+    },
+    {
+      "common_name": "Ukrainian Cyber Alliance",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ukrainian_cyber_alliance",
+      "slug": "ukrainian_cyber_alliance"
+    },
+    {
+      "common_name": "UNC2447",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc2447",
+      "slug": "unc2447"
+    },
+    {
+      "common_name": "UNC2465",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc2465",
+      "slug": "unc2465"
+    },
+    {
+      "common_name": "UNC2565",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc2565",
+      "slug": "unc2565"
+    },
+    {
+      "common_name": "UNC2630",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc2630",
+      "slug": "unc2630"
+    },
+    {
+      "common_name": "UNC2659",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc2659",
+      "slug": "unc2659"
+    },
+    {
+      "common_name": "UNC2717",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc2717",
+      "slug": "unc2717"
+    },
+    {
+      "common_name": "UNC3524",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc3524",
+      "slug": "unc3524"
+    },
+    {
+      "common_name": "UNC3886",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc3886",
+      "slug": "unc3886"
+    },
+    {
+      "common_name": "UNC3890",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc3890",
+      "slug": "unc3890"
+    },
+    {
+      "common_name": "UNC4191",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc4191",
+      "slug": "unc4191"
+    },
+    {
+      "common_name": "UNC4487",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc4487",
+      "slug": "unc4487"
+    },
+    {
+      "common_name": "UNC4536",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc4536",
+      "slug": "unc4536"
+    },
+    {
+      "common_name": "UNC4540",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc4540",
+      "slug": "unc4540"
+    },
+    {
+      "common_name": "UNC4736",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc4736",
+      "slug": "unc4736"
+    },
+    {
+      "common_name": "UNC4841",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc4841",
+      "slug": "unc4841"
+    },
+    {
+      "common_name": "UNC4990",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc4990",
+      "slug": "unc4990"
+    },
+    {
+      "common_name": "UNC5266",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc5266",
+      "slug": "unc5266"
+    },
+    {
+      "common_name": "UNC5291",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc5291",
+      "slug": "unc5291"
+    },
+    {
+      "common_name": "UNC5325",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc5325",
+      "slug": "unc5325"
+    },
+    {
+      "common_name": "UNC5330",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc5330",
+      "slug": "unc5330"
+    },
+    {
+      "common_name": "UNC5337",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc5337",
+      "slug": "unc5337"
+    },
+    {
+      "common_name": "UNC5342",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc5342",
+      "slug": "unc5342"
+    },
+    {
+      "common_name": "UNC5820",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc5820",
+      "slug": "unc5820"
+    },
+    {
+      "common_name": "UNC6032",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6032",
+      "slug": "unc6032"
+    },
+    {
+      "common_name": "UNC6040",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6040",
+      "slug": "unc6040"
+    },
+    {
+      "common_name": "UNC6148",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6148",
+      "slug": "unc6148"
+    },
+    {
+      "common_name": "UNC6201",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6201",
+      "slug": "unc6201"
+    },
+    {
+      "common_name": "UNC6293",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6293",
+      "slug": "unc6293"
+    },
+    {
+      "common_name": "UNC6384",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6384",
+      "slug": "unc6384"
+    },
+    {
+      "common_name": "UNC6395",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6395",
+      "slug": "unc6395"
+    },
+    {
+      "common_name": "UNC6426",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6426",
+      "slug": "unc6426"
+    },
+    {
+      "common_name": "UNC6485",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6485",
+      "slug": "unc6485"
+    },
+    {
+      "common_name": "UNC6619",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6619",
+      "slug": "unc6619"
+    },
+    {
+      "common_name": "UNC6671",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6671",
+      "slug": "unc6671"
+    },
+    {
+      "common_name": "UNC6691",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6691",
+      "slug": "unc6691"
+    },
+    {
+      "common_name": "UNC6748",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6748",
+      "slug": "unc6748"
+    },
+    {
+      "common_name": "UNG0002",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ung0002",
+      "slug": "ung0002"
+    },
+    {
+      "common_name": "UNG0901",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/ung0901",
+      "slug": "ung0901"
+    },
+    {
+      "common_name": "UNION PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/union_panda",
+      "slug": "union_panda"
+    },
+    {
+      "common_name": "UNION SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/union_spider",
+      "slug": "union_spider"
+    },
+    {
+      "common_name": "UNK_AcademicFlare",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unk_academicflare",
+      "slug": "unk_academicflare"
+    },
+    {
+      "common_name": "UNK_DropPitch",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unk_droppitch",
+      "slug": "unk_droppitch"
+    },
+    {
+      "common_name": "UNK_FistBump",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unk_fistbump",
+      "slug": "unk_fistbump"
+    },
+    {
+      "common_name": "UNK_RemoteRogue",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unk_remoterogue",
+      "slug": "unk_remoterogue"
+    },
+    {
+      "common_name": "UNK_SparkyCarp",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unk_sparkycarp",
+      "slug": "unk_sparkycarp"
+    },
+    {
+      "common_name": "Unnamed Actor",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unnamed_actor",
+      "slug": "unnamed_actor"
+    },
+    {
+      "common_name": "UnsolicitedBooker",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/unsolicitedbooker",
+      "slug": "unsolicitedbooker"
+    },
+    {
+      "common_name": "Urpage",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/urpage",
+      "slug": "urpage"
+    },
+    {
+      "common_name": "USDoD",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/usdod",
+      "slug": "usdod"
+    },
+    {
+      "common_name": "UserSec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/usersec",
+      "slug": "usersec"
+    },
+    {
+      "common_name": "UTA0218",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uta0218",
+      "slug": "uta0218"
+    },
+    {
+      "common_name": "UTA0352",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uta0352",
+      "slug": "uta0352"
+    },
+    {
+      "common_name": "UTA0355",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uta0355",
+      "slug": "uta0355"
+    },
+    {
+      "common_name": "UTA0388",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/uta0388",
+      "slug": "uta0388"
+    },
+    {
+      "common_name": "UTG-Q-008",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/utg-q-008",
+      "slug": "utg-q-008"
+    },
+    {
+      "common_name": "UTG-Q-010",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/utg-q-010",
+      "slug": "utg-q-010"
+    },
+    {
+      "common_name": "Velvet Tempest",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/velvet_tempest",
+      "slug": "velvet_tempest"
+    },
+    {
+      "common_name": "ViceLeaker",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/viceleaker",
+      "slug": "viceleaker"
+    },
+    {
+      "common_name": "VICE SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/vice_spider",
+      "slug": "vice_spider"
+    },
+    {
+      "common_name": "ViciousTrap",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/vicioustrap",
+      "slug": "vicioustrap"
+    },
+    {
+      "common_name": "Vicious Panda",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/vicious_panda",
+      "slug": "vicious_panda"
+    },
+    {
+      "common_name": "Viking Jackal",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/viking_jackal",
+      "slug": "viking_jackal"
+    },
+    {
+      "common_name": "VIKING SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/viking_spider",
+      "slug": "viking_spider"
+    },
+    {
+      "common_name": "Void Balaur",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/void_balaur",
+      "slug": "void_balaur"
+    },
+    {
+      "common_name": "Void Banshee",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/void_banshee",
+      "slug": "void_banshee"
+    },
+    {
+      "common_name": "Void Rabisu",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/void_rabisu",
+      "slug": "void_rabisu"
+    },
+    {
+      "common_name": "Volatile Cedar",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/volatile_cedar",
+      "slug": "volatile_cedar"
+    },
+    {
+      "common_name": "VulzSecTeam",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/vulzsecteam",
+      "slug": "vulzsecteam"
+    },
+    {
+      "common_name": "WARP PANDA",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/warp_panda",
+      "slug": "warp_panda"
+    },
+    {
+      "common_name": "Wassonite",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/wassonite",
+      "slug": "wassonite"
+    },
+    {
+      "common_name": "Watchdog",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/watchdog",
+      "slug": "watchdog"
+    },
+    {
+      "common_name": "Water Bakunawa",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/water_bakunawa",
+      "slug": "water_bakunawa"
+    },
+    {
+      "common_name": "Water Curupira",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/water_curupira",
+      "slug": "water_curupira"
+    },
+    {
+      "common_name": "Water Gamayun",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/water_gamayun",
+      "slug": "water_gamayun"
+    },
+    {
+      "common_name": "Water Kurita",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/water_kurita",
+      "slug": "water_kurita"
+    },
+    {
+      "common_name": "Water Labbu",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/water_labbu",
+      "slug": "water_labbu"
+    },
+    {
+      "common_name": "Water Makara",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/water_makara",
+      "slug": "water_makara"
+    },
+    {
+      "common_name": "Water Saci",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/water_saci",
+      "slug": "water_saci"
+    },
+    {
+      "common_name": "Water Sigbin",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/water_sigbin",
+      "slug": "water_sigbin"
+    },
+    {
+      "common_name": "WeedSec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/weedsec",
+      "slug": "weedsec"
+    },
+    {
+      "common_name": "WeRedEvils",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/weredevils",
+      "slug": "weredevils"
+    },
+    {
+      "common_name": "WhiteCobra",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/whitecobra",
+      "slug": "whitecobra"
+    },
+    {
+      "common_name": "Whitefly",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/whitefly",
+      "slug": "whitefly"
+    },
+    {
+      "common_name": "White Bear",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/white_bear",
+      "slug": "white_bear"
+    },
+    {
+      "common_name": "WildCard",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/wildcard",
+      "slug": "wildcard"
+    },
+    {
+      "common_name": "WildPressure",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/wildpressure",
+      "slug": "wildpressure"
+    },
+    {
+      "common_name": "WIP19",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/wip19",
+      "slug": "wip19"
+    },
+    {
+      "common_name": "Witchetty",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/witchetty",
+      "slug": "witchetty"
+    },
+    {
+      "common_name": "WOLF SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/wolf_spider",
+      "slug": "wolf_spider"
+    },
+    {
+      "common_name": "Worok",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/worok",
+      "slug": "worok"
+    },
+    {
+      "common_name": "XakNet",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/xaknet",
+      "slug": "xaknet"
+    },
+    {
+      "common_name": "XDSpy",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/xdspy",
+      "slug": "xdspy"
+    },
+    {
+      "common_name": "Xiaoqiying",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/xiaoqiying",
+      "slug": "xiaoqiying"
+    },
+    {
+      "common_name": "XinXin",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/xinxin",
+      "slug": "xinxin"
+    },
+    {
+      "common_name": "Z-Pentest Alliance",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/z-pentest_alliance",
+      "slug": "z-pentest_alliance"
+    },
+    {
+      "common_name": "Zarya",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/zarya",
+      "slug": "zarya"
+    },
+    {
+      "common_name": "ZeffSec",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/zeffsec",
+      "slug": "zeffsec"
+    },
+    {
+      "common_name": "ZeroSevenGroup",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/zerosevengroup",
+      "slug": "zerosevengroup"
+    },
+    {
+      "common_name": "ZOMBIE SPIDER",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/zombie_spider",
+      "slug": "zombie_spider"
+    },
+    {
+      "common_name": "ZooPark",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/zoopark",
+      "slug": "zoopark"
+    },
+    {
+      "common_name": "[Vault 7/8]",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/%5Bvault_7_8%5D",
+      "slug": "%5Bvault_7_8%5D"
+    },
+    {
+      "common_name": "Stealth Mango and Tangelo",
+      "url": "https://malpedia.caad.fkie.fraunhofer.de/actor/_stealth_mango_and_tangelo_",
+      "slug": "_stealth_mango_and_tangelo_"
+    }
+  ]
+}

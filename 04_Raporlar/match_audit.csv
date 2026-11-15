@@ -1,0 +1,1514 @@
+source,source_actor,method,mitre_gid,mitre_name,evidence
+ETDA,"Turbine Panda, APT 26, Shell Crew, WebMasters, KungFu Kittens",alias,G0009,Deep Panda,Shell Crew
+ETDA,Covellite,alias,G0032,Lazarus Group,Nickel Academy
+ETDA,Iridium,alias,G0034,Sandworm Team,Iridium
+ETDA,TeleBots,alias,G0034,Sandworm Team,TeleBots
+ETDA,"Berserk Bear, Dragonfly 2.0",alias,G0035,Dragonfly,Berserk Bear
+ETDA,"Operation HangOver, Monsoon, Viceroy Tiger",alias,G0040,Patchwork,Operation HangOver
+ETDA,Bismuth,alias,G0050,APT32,Bismuth
+ETDA,ITG18,alias,G0059,Magic Hound,ITG18
+ETDA,BeagleBoyz,alias,G0082,APT38,BeagleBoyz
+ETDA,Barium,alias,G0096,APT41,Barium
+ETDA,FIN12,alias,G0102,Wizard Spider,FIN12
+ETDA,UNC1878,alias,G0102,Wizard Spider,UNC1878
+ETDA,Bahamut,alias,G0112,Windshift,Bahamut
+ETDA,RedDelta,alias,G0129,Mustang Panda,RedDelta
+ETDA,Cadet Blizzard,alias,G1003,Ember Bear,Cadet Blizzard
+ETDA,"RedHotel, TAG-22",alias,G1006,Earth Lusca,TAG-22
+ETDA,"Tortoiseshell, Imperial Kitten",alias,G1012,CURIUM,Tortoiseshell
+ETDA,Scattered Spider,alias,G1015,Scattered Spider,Scattered Spider
+ETDA,Elephant Beetle,alias,G1016,FIN13,Elephant Beetle
+ETDA,FIN13,alias,G1016,FIN13,FIN13
+ETDA,Volt Typhoon,alias,G1017,Volt Typhoon,Volt Typhoon
+ETDA,TA2541,alias,G1018,TA2541,TA2541
+ETDA,MoustachedBouncer,alias,G1019,MoustachedBouncer,MoustachedBouncer
+ETDA,Bronze Starlight,alias,G1021,Cinnamon Tempest,Bronze Starlight
+ETDA,ToddyCat,alias,G1022,ToddyCat,ToddyCat
+ETDA,"APT 5, Keyhole Panda",alias,G1023,APT5,APT 5
+ETDA,Desert Falcons,alias,G1028,APT-C-23,APT-C-23
+ETDA,Agrius,alias,G1030,Agrius,Agrius
+ETDA,Callisto Group,alias,G1033,Star Blizzard,Callisto Group
+ETDA,Cold River,alias,G1033,Star Blizzard,Cold River
+ETDA,Bronze Highland,alias,G1034,Daggerfly,Bronze Highland
+ETDA,Winter Vivern,alias,G1035,Winter Vivern,Winter Vivern
+ETDA,Moonstone Sleet,alias,G1036,Moonstone Sleet,Moonstone Sleet
+ETDA,RedCurl,alias,G1039,RedCurl,RedCurl
+ETDA,Sea Turtle,alias,G1041,Sea Turtle,Sea Turtle
+ETDA,RedEcho,alias,G1042,RedEcho,RedEcho
+ETDA,APT 42,alias,G1044,APT42,APT 42
+ETDA,"Salt Typhoon, GhostEmperor",alias,G1045,Salt Typhoon,Salt Typhoon
+ETDA,Velvet Ant,alias,G1047,Velvet Ant,Velvet Ant
+ETDA,Operation Contagious Interview,alias,G1052,Contagious Interview,Tenacious Pungsan
+ETDA,"Operation LiberalFace, MirrorFace",alias,G1054,MirrorFace,MirrorFace
+ETDA,HomeLand Justice,alias,G1055,VOID MANTICORE,HomeLand Justice
+ETDA,Aquatic Panda,alias-gid,G0143,Aquatic Panda,G0143
+ETDA,LuminousMoth,ambiguous,,,G0129(Mustang Panda); G1014(LuminousMoth)
+ETDA,"Rocket Kitten, Newscaster, NewsBeef",ambiguous,,,G0059(Magic Hound); G0130(Ajax Security Team)
+ETDA,UNC3886,ambiguous,,,G0129(Mustang Panda); G1048(UNC3886)
+ETDA,"Axiom, Group 72",gid,G0001,Axiom,G0001
+ETDA,Moafee,gid,G0002,Moafee,G0002
+ETDA,"Cutting Kitten, TG-2889",gid,G0003,Cleaver,G0003
+ETDA,"Ke3chang, Vixen Panda, APT 15, GREF, Playful Dragon",gid,G0004,Ke3chang,G0004
+ETDA,"APT 12, Numbered Panda",gid,G0005,APT12,G0005
+ETDA,"Comment Crew, APT 1",gid,G0006,APT1,G0006
+ETDA,"Sofacy, APT 28, Fancy Bear, Sednit",gid,G0007,APT28,G0007
+ETDA,"Carbanak, Anunak",gid,G0008,Carbanak,G0008
+ETDA,"APT 19, Deep Panda, C0d0so0",gid,G0009,Deep Panda,G0009
+ETDA,"Turla, Waterbug, Venomous Bear",gid,G0010,Turla,G0010
+ETDA,"PittyTiger, Pitty Panda",gid,G0011,PittyTiger,G0011
+ETDA,DarkHotel,gid,G0012,Darkhotel,G0012
+ETDA,"APT 30, Override Panda",gid,G0013,APT30,G0013
+ETDA,"APT 29, Cozy Bear, The Dukes",gid,G0016,APT29,G0016
+ETDA,DragonOK,gid,G0017,DragonOK,G0017
+ETDA,"Temper Panda, admin@338",gid,G0018,admin@338,G0018
+ETDA,"Naikon, Lotus Panda",gid,G0019,Naikon,G0019
+ETDA,Equation Group,gid,G0020,Equation,G0020
+ETDA,"Molerats, Extreme Jackal, Gaza Cybergang",gid,G0021,Molerats,G0021
+ETDA,"APT 3, Gothic Panda, Buckeye",gid,G0022,APT3,G0022
+ETDA,"APT 16, SVCMONDR",gid,G0023,APT16,G0023
+ETDA,"Putter Panda, APT 2",gid,G0024,Putter Panda,G0024
+ETDA,"APT 17, Deputy Dog, Elderwood, Sneaky Panda",gid,G0025,APT17,G0025
+ETDA,"APT 18, Dynamite Panda, Wekby",gid,G0026,APT18,G0026
+ETDA,"Emissary Panda, APT 27, LuckyMouse, Bronze Union",gid,G0027,Threat Group-3390,G0027
+ETDA,Scarlet Mimic,gid,G0029,Scarlet Mimic,G0029
+ETDA,"Lotus Blossom, Spring Dragon, Thrip",gid,G0030,Lotus Blossom,G0030
+ETDA,"Lazarus Group, Hidden Cobra, Labyrinth Chollima",gid,G0032,Lazarus Group,G0032
+ETDA,Poseidon Group,gid,G0033,Poseidon Group,G0033
+ETDA,"Sandworm Team, Iron Viking, Voodoo Bear",gid,G0034,Sandworm Team,G0034
+ETDA,"Energetic Bear, Dragonfly",gid,G0035,Dragonfly,G0035
+ETDA,GCMAN,gid,G0036,GCMAN,G0036
+ETDA,"FIN6, Skeleton Spider",gid,G0037,FIN6,G0037
+ETDA,"Stealth Falcon, FruityArmor",gid,G0038,Stealth Falcon,G0038
+ETDA,Suckfly,gid,G0039,Suckfly,G0039
+ETDA,"Patchwork, Dropping Elephant",gid,G0040,Patchwork,G0040
+ETDA,"Strider, ProjectSauron",gid,G0041,Strider,G0041
+ETDA,Group5,gid,G0043,Group5,G0043
+ETDA,"Winnti Group, Wicked Panda",gid,G0044,Winnti Group,G0044
+ETDA,"Stone Panda, APT 10, menuPass",gid,G0045,menuPass,G0045
+ETDA,FIN7,gid,G0046,FIN7,G0046
+ETDA,Gamaredon Group,gid,G0047,Gamaredon Group,G0047
+ETDA,RTM,gid,G0048,RTM,G0048
+ETDA,"OilRig, APT 34, Helix Kitten, Chrysene",gid,G0049,OilRig,G0049
+ETDA,"APT 32, OceanLotus, SeaLotus",gid,G0050,APT32,G0050
+ETDA,FIN10,gid,G0051,FIN10,G0051
+ETDA,"CopyKittens, Slayer Kitten",gid,G0052,CopyKittens,G0052
+ETDA,FIN5,gid,G0053,FIN5,G0053
+ETDA,Sowbug,gid,G0054,Sowbug,G0054
+ETDA,Neodymium,gid,G0055,NEODYMIUM,G0055
+ETDA,"Promethium, StrongPity",gid,G0056,PROMETHIUM,G0056
+ETDA,"Magic Hound, APT 35, Cobalt Illusion, Charming Kitten",gid,G0059,Magic Hound,G0059
+ETDA,"Bronze Butler, Tick, RedBaldNight, Stalker Panda",gid,G0060,BRONZE BUTLER,G0060
+ETDA,FIN8,gid,G0061,FIN8,G0061
+ETDA,TA459,gid,G0062,TA459,G0062
+ETDA,BlackOasis,gid,G0063,BlackOasis,G0063
+ETDA,"APT 33, Elfin, Magnallium",gid,G0064,APT33,G0064
+ETDA,"Leviathan, APT 40, TEMP.Periscope",gid,G0065,Leviathan,G0065
+ETDA,"Reaper, APT 37, Ricochet Chollima, ScarCruft",gid,G0067,APT37,G0067
+ETDA,Platinum,gid,G0068,PLATINUM,G0068
+ETDA,"MuddyWater, Seedworm, TEMP.Zagros, Static Kitten",gid,G0069,MuddyWater,G0069
+ETDA,Dark Caracal,gid,G0070,Dark Caracal,G0070
+ETDA,Orangeworm,gid,G0071,Orangeworm,G0071
+ETDA,Rancor,gid,G0075,Rancor,G0075
+ETDA,"Leafminer, Raspite",gid,G0077,Leafminer,G0077
+ETDA,Gorgon Group,gid,G0078,Gorgon Group,G0078
+ETDA,"DarkHydrus, LazyMeerkat",gid,G0079,DarkHydrus,G0079
+ETDA,Cobalt Group,gid,G0080,Cobalt Group,G0080
+ETDA,"Tropic Trooper, Pirate Panda, APT 23, KeyBoy",gid,G0081,Tropic Trooper,G0081
+ETDA,"Bluenoroff, APT 38, Stardust Chollima",gid,G0082,APT38,G0082
+ETDA,Gallmaker,gid,G0084,Gallmaker,G0084
+ETDA,"FIN4, Wolf Spider",gid,G0085,FIN4,G0085
+ETDA,"Chafer, APT 39",gid,G0087,APT39,G0087
+ETDA,TEMP.Veles,gid,G0088,TEMP.Veles,G0088
+ETDA,The White Company,gid,G0089,The White Company,G0089
+ETDA,WIRTE Group,gid,G0090,WIRTE,G0090
+ETDA,"Silence, Contract Crew",gid,G0091,Silence,G0091
+ETDA,"TA505, Graceful Spider, Gold Evergreen",gid,G0092,TA505,G0092
+ETDA,Gallium,gid,G0093,GALLIUM,G0093
+ETDA,"Kimsuky, Velvet Chollima",gid,G0094,Kimsuky,G0094
+ETDA,El Machete,gid,G0095,Machete,G0095
+ETDA,APT 41,gid,G0096,APT41,G0096
+ETDA,"BlackTech, Circuit Panda, Radio Panda",gid,G0098,BlackTech,G0098
+ETDA,Blind Eagle,gid,G0099,APT-C-36,G0099
+ETDA,"Inception Framework, Cloud Atlas",gid,G0100,Inception,G0100
+ETDA,"Wizard Spider, Gold Blackburn",gid,G0102,Wizard Spider,G0102
+ETDA,"Whitefly, Mofang",gid,G0103,Mofang,G0103
+ETDA,"Rocke, Iron Group",gid,G0106,Rocke,G0106
+ETDA,WindShift,gid,G0112,Windshift,G0112
+ETDA,Chimera,gid,G0114,Chimera,G0114
+ETDA,"Pinchy Spider, Gold Southfield",gid,G0115,GOLD SOUTHFIELD,G0115
+ETDA,"Parisite, Fox Kitten, Pioneer Kitten",gid,G0117,Fox Kitten,G0117
+ETDA,Indrik Spider,gid,G0119,Indrik Spider,G0119
+ETDA,Evilnum,gid,G0120,Evilnum,G0120
+ETDA,"SideWinder, Rattlesnake",gid,G0121,Sidewinder,G0121
+ETDA,"Mabna Institute, Cobalt Dickens, Silent Librarian",gid,G0122,Silent Librarian,G0122
+ETDA,Volatile Cedar,gid,G0123,Volatile Cedar,G0123
+ETDA,Operation Windigo,gid,G0124,Windigo,G0124
+ETDA,Hafnium,gid,G0125,HAFNIUM,G0125
+ETDA,"TA551, Shathak",gid,G0127,TA551,G0127
+ETDA,"APT 31, Judgment Panda, Zirconium",gid,G0128,ZIRCONIUM,G0128
+ETDA,"Mustang Panda, Bronze President",gid,G0129,Mustang Panda,G0129
+ETDA,"Flying Kitten, Ajax Security Team",gid,G0130,Ajax Security Team,G0130
+ETDA,"Tonto Team, HartBeat, Karma Panda",gid,G0131,Tonto Team,G0131
+ETDA,"DustSquad, Golden Falcon",gid,G0133,Nomadic Octopus,G0133
+ETDA,"Transparent Tribe, APT 36",gid,G0134,Transparent Tribe,G0134
+ETDA,IndigoZebra,gid,G0136,IndigoZebra,G0136
+ETDA,Ferocious Kitten,gid,G0137,Ferocious Kitten,G0137
+ETDA,"Andariel, Silent Chollima",gid,G0138,Andariel,G0138
+ETDA,LazyScripter,gid,G0140,LazyScripter,G0140
+ETDA,Confucius,gid,G0142,Confucius,G0142
+ETDA,Hexane,gid,G1001,HEXANE,G1001
+ETDA,Bitter,gid,G1002,BITTER,G1002
+ETDA,"SaintBear, Lorec53",gid,G1003,Ember Bear,G1003
+ETDA,Lapsus$,gid,G1004,LAPSUS$,G1004
+ETDA,Polonium,gid,G1005,POLONIUM,G1005
+ETDA,Earth Lusca,gid,G1006,Earth Lusca,G1006
+ETDA,Aoqin Dragon,gid,G1007,Aoqin Dragon,G1007
+ETDA,SideCopy,gid,G1008,SideCopy,G1008
+ETDA,Moses Staff,gid,G1009,Moses Staff,G1009
+ETDA,Big Panda,none,,,
+ETDA,Boulder Bear,none,,,
+ETDA,Clockwork Spider,none,,,
+ETDA,Corsair Jackal,none,,,
+ETDA,Dextorous Spider,none,,,
+ETDA,Dizzy Panda,none,,,
+ETDA,Electric Panda,none,,,
+ETDA,Eloquent Panda,none,,,
+ETDA,Flyfox,none,,,
+ETDA,Foxy Panda,none,,,
+ETDA,Ghost Jackal,none,,,
+ETDA,Gibberish Panda,none,,,
+ETDA,HolyWater,none,,,
+ETDA,Impersonating Panda,none,,,
+ETDA,Knockout Spider,none,,,
+ETDA,Kumsong121,none,,,
+ETDA,Magnetic Spider,none,,,
+ETDA,Outlaw Spider,none,,,
+ETDA,Overlord Spider,none,,,
+ETDA,Pale Panda,none,,,
+ETDA,ParkingBear,none,,,
+ETDA,Poisonous Panda,none,,,
+ETDA,Predator Panda,none,,,
+ETDA,Sabre Panda,none,,,
+ETDA,Singing Spider,none,,,
+ETDA,Solar Spider,none,,,
+ETDA,Spicy Panda,none,,,
+ETDA,Test Panda,none,,,
+ETDA,Toxic Panda,none,,,
+ETDA,Union Panda,none,,,
+ETDA,Union Spider,none,,,
+ETDA,Viking Jackal,none,,,
+ETDA,Wet Panda,none,,,
+ETDA,AeroBlade,none,,,
+ETDA,Aggah,none,,,
+ETDA,Allanite,none,,,
+ETDA,"ALPHV, BlackCat Gang",none,,,
+ETDA,"Anchor Panda, APT 14",none,,,
+ETDA,Angry Likho,none,,,
+ETDA,Antlion,none,,,
+ETDA,"APT 4, Maverick Panda, Wisp Team",none,,,
+ETDA,APT 6,none,,,
+ETDA,"APT 20, Violin Panda",none,,,
+ETDA,Earth Freybug,none,,,
+ETDA,Earth Longzhi,none,,,
+ETDA,APT-C-60,none,,,
+ETDA,AtlasCross,none,,,
+ETDA,AVIVORE,none,,,
+ETDA,Awaken Likho,none,,,
+ETDA,"Bad Magic, RedStinger",none,,,
+ETDA,The Big Bang,none,,,
+ETDA,Blackgear,none,,,
+ETDA,Blackwood,none,,,
+ETDA,"Blue Termite, Cloudy Omega",none,,,
+ETDA,Bookworm,none,,,
+ETDA,"Boss Spider, Gold Lowell",none,,,
+ETDA,"Buhtrap, Ratopak Spider",none,,,
+ETDA,Cadelle,none,,,
+ETDA,Calypso,none,,,
+ETDA,Carderbee,none,,,
+ETDA,CardinalLizard,none,,,
+ETDA,"Careto, The Mask",none,,,
+ETDA,CeranaKeeper,none,,,
+ETDA,ChamelGang,none,,,
+ETDA,CIA,none,,,
+ETDA,"Longhorn, The Lamberts",none,,,
+ETDA,[Unnamed group USA],none,,,
+ETDA,Circus Spider,none,,,
+ETDA,Clever Kitten,none,,,
+ETDA,CloudSorcerer,none,,,
+ETDA,"Corkow, Metel",none,,,
+ETDA,"Cosmic Leopard, Operation Celestial Force",none,,,
+ETDA,CostaRicto,none,,,
+ETDA,Curious Gorge,none,,,
+ETDA,CyberAv3ngers,none,,,
+ETDA,Cyber Berkut,none,,,
+ETDA,"Cyber Caliphate Army (CCA), United Cyber Caliphate (UCC)",none,,,
+ETDA,Dalbit,none,,,
+ETDA,DarkCasino,none,,,
+ETDA,Dark Pink,none,,,
+ETDA,DarkUniverse,none,,,
+ETDA,"Deceptikons, DeathStalker",none,,,
+ETDA,DNSpionage,none,,,
+ETDA,Domestic Kitten,none,,,
+ETDA,Donot Team,none,,,
+ETDA,Doppel Spider,none,,,
+ETDA,DragonSpark,none,,,
+ETDA,Dust Storm,none,,,
+ETDA,Earth Alux,none,,,
+ETDA,Earth Ammit,none,,,
+ETDA,Earth Baxia,none,,,
+ETDA,Earth Berberoka,none,,,
+ETDA,Earth Krahang,none,,,
+ETDA,Earth Kurma,none,,,
+ETDA,Earth Lamia,none,,,
+ETDA,Earth Minotaur,none,,,
+ETDA,Earth Wendigo,none,,,
+ETDA,"EmpireMonkey, CobaltGoblin",none,,,
+ETDA,APT9,none,,,
+ETDA,FIN11,none,,,
+ETDA,Fishing Elephant,none,,,
+ETDA,Flax Typhoon,none,,,
+ETDA,FunnyDream,none,,,
+ETDA,Gangnam Industrial Style,none,,,
+ETDA,GCHQ,none,,,
+ETDA,Gelsemium,none,,,
+ETDA,"GhostNet, Snooping Dragon",none,,,
+ETDA,"Goblin Panda, Cycldek, Conimes",none,,,
+ETDA,GoldenJackal,none,,,
+ETDA,Grayling,none,,,
+ETDA,GreenCharlie,none,,,
+ETDA,Hades,none,,,
+ETDA,Harvester,none,,,
+ETDA,"Hidden Lynx, Aurora Panda",none,,,
+ETDA,Honeybee,none,,,
+ETDA,Hurricane Panda,none,,,
+ETDA,Hydrochasma,none,,,
+ETDA,IAmTheKing,none,,,
+ETDA,"Icefog, Dagger Panda",none,,,
+ETDA,Indra,none,,,
+ETDA,"Infy, Prince of Persia",none,,,
+ETDA,InvisiMole,none,,,
+ETDA,IronHusky,none,,,
+ETDA,Karkadann,none,,,
+ETDA,Lancefly,none,,,
+ETDA,Lead,none,,,
+ETDA,leetMX,none,,,
+ETDA,Libyan Scorpions,none,,,
+ETDA,LightBasin,none,,,
+ETDA,LockBit Gang,none,,,
+ETDA,"LookBack, TA410",none,,,
+ETDA,Lucky Cat,none,,,
+ETDA,Lurk,none,,,
+ETDA,Madi,none,,,
+ETDA,"DEV-0270, Nemesis Kitten",none,,,
+ETDA,"TA455, Smoke Sandstorm",none,,,
+ETDA,Magic Kitten,none,,,
+ETDA,MalKamak,none,,,
+ETDA,Mallard Spider,none,,,
+ETDA,Mikroceen,none,,,
+ETDA,MoneyTaker,none,,,
+ETDA,Mysterious Elephant,none,,,
+ETDA,Nazar,none,,,
+ETDA,NB65,none,,,
+ETDA,"NetTraveler, APT 21, Hammer Panda",none,,,
+ETDA,Night Dragon,none,,,
+ETDA,"Nightshade Panda, APT 9, Group 27",none,,,
+ETDA,NineBlog,none,,,
+ETDA,"Nitro, Covert Grove",none,,,
+ETDA,OilAlpha,none,,,
+ETDA,"Greenbug, Volatile Kitten",none,,,
+ETDA,OldGremlin,none,,,
+ETDA,OnionDog,none,,,
+ETDA,OPERA1ER,none,,,
+ETDA,Operation Armor Piercer,none,,,
+ETDA,Operation Bandidos,none,,,
+ETDA,Operation Black Atlas,none,,,
+ETDA,Operation BugDrop,none,,,
+ETDA,Operation Comando,none,,,
+ETDA,Operation Crimson Palace,none,,,
+ETDA,Operation Digital Eye,none,,,
+ETDA,Operation Diplomatic Specter,none,,,
+ETDA,"Operation Domino, Operation Kremlin",none,,,
+ETDA,Operation Dragon Castling,none,,,
+ETDA,Operation Earth Kitsune,none,,,
+ETDA,Operation Electric Powder,none,,,
+ETDA,"Operation EmailThief, TEMP_Heretic",none,,,
+ETDA,Operation Epic Manchego,none,,,
+ETDA,Operation Ghostwriter,none,,,
+ETDA,Operation Ghoul,none,,,
+ETDA,Operation Groundbait,none,,,
+ETDA,Operation Harvest,none,,,
+ETDA,Operation Jacana,none,,,
+ETDA,Operation Layover,none,,,
+ETDA,Operation Manul,none,,,
+ETDA,Operation Olympic Games,none,,,
+ETDA,Operation Parliament,none,,,
+ETDA,"Operation Poisoned News, TwoSail Junk",none,,,
+ETDA,Operation Poison Needles,none,,,
+ETDA,Operation Potao Express,none,,,
+ETDA,Operation PseudoManuscrypt,none,,,
+ETDA,Operation Red Signature,none,,,
+ETDA,Operation RestyLink,none,,,
+ETDA,Operation RusticWeb,none,,,
+ETDA,Operation Rusty Flag,none,,,
+ETDA,Operation Shady RAT,none,,,
+ETDA,Operation SalmonSlalom,none,,,
+ETDA,Operation SignSight,none,,,
+ETDA,Operation Silent Skimmer,none,,,
+ETDA,Operation SLOW#TEMPEST,none,,,
+ETDA,Operation Spalax,none,,,
+ETDA,Operation Tainted Love,none,,,
+ETDA,Operation Titan Rain,none,,,
+ETDA,Operation Triangulation,none,,,
+ETDA,Operation TunnelSnake,none,,,
+ETDA,Operation ViceLeaker,none,,,
+ETDA,Operation WizardOpium,none,,,
+ETDA,Packrat,none,,,
+ETDA,PassCV,none,,,
+ETDA,PlushDaemon,none,,,
+ETDA,"Poison Carp, Evil Eye",none,,,
+ETDA,PowerPool,none,,,
+ETDA,Pusikurac,none,,,
+ETDA,Rampant Kitten,none,,,
+ETDA,RATicate,none,,,
+ETDA,RedAlpha,none,,,
+ETDA,RedFoxtrot,none,,,
+ETDA,RedGolf,none,,,
+ETDA,RevengeHotels,none,,,
+ETDA,Riddle Spider,none,,,
+ETDA,Roaming Tiger,none,,,
+ETDA,Safe,none,,,
+ETDA,Samurai Panda,none,,,
+ETDA,SandCat,none,,,
+ETDA,Sandman,none,,,
+ETDA,Scarab,none,,,
+ETDA,Shadow Academy,none,,,
+ETDA,Shadow Network,none,,,
+ETDA,ShaggyPanther,none,,,
+ETDA,"SharpPanda, Sharp Dragon",none,,,
+ETDA,ShroudedSnooper,none,,,
+ETDA,Siesta,none,,,
+ETDA,Sima,none,,,
+ETDA,Slingshot,none,,,
+ETDA,Snake Wine,none,,,
+ETDA,"Snowglobe, Animal Farm",none,,,
+ETDA,Space Pirates,none,,,
+ETDA,Sphinx,none,,,
+ETDA,"Sprite Spider, Gold Dupont",none,,,
+ETDA,Storm-0558,none,,,
+ETDA,SunCrypt Gang,none,,,
+ETDA,Sweed,none,,,
+ETDA,"Syrian Electronic Army (SEA), Deadeye Jackal",none,,,
+ETDA,"Goldmouse, APT-C-27",none,,,
+ETDA,"Pat Bear, APT-C-37",none,,,
+ETDA,"TA2101, Maze Team",none,,,
+ETDA,TA2552,none,,,
+ETDA,TA2722,none,,,
+ETDA,TA413,none,,,
+ETDA,TA428,none,,,
+ETDA,TA530,none,,,
+ETDA,TA555,none,,,
+ETDA,TA558,none,,,
+ETDA,TAG-28,none,,,
+ETDA,TAG-38,none,,,
+ETDA,TAG-100,none,,,
+ETDA,Taidoor,none,,,
+ETDA,TaskMasters,none,,,
+ETDA,TeamSpy Crew,none,,,
+ETDA,Tempting Cedar Spyware,none,,,
+ETDA,Terbium,none,,,
+ETDA,TheWizards,none,,,
+ETDA,TIDRONE,none,,,
+ETDA,Tiny Spider,none,,,
+ETDA,Tomiris,none,,,
+ETDA,Tortilla,none,,,
+ETDA,Tracer Kitten,none,,,
+ETDA,Traveling Spider,none,,,
+ETDA,"Tropical Scorpius, RomCom",none,,,
+ETDA,Twisted Panda,none,,,
+ETDA,UltraRank,none,,,
+ETDA,UNC215,none,,,
+ETDA,UNC2447,none,,,
+ETDA,UNC2891,none,,,
+ETDA,UNC4191,none,,,
+ETDA,"UNC5221, UTA0178",none,,,
+ETDA,Unfading Sea Haze,none,,,
+ETDA,Urpage,none,,,
+ETDA,"Vendetta, TA2719",none,,,
+ETDA,"Venom Spider, Golden Chickens",none,,,
+ETDA,Vicious Panda,none,,,
+ETDA,Viking Spider,none,,,
+ETDA,Void Arachne,none,,,
+ETDA,Void Blizzard,none,,,
+ETDA,Void Balaur,none,,,
+ETDA,Wassonite,none,,,
+ETDA,"Wicked Spider, APT 22",none,,,
+ETDA,WildCard,none,,,
+ETDA,"Wild Neutron, Butterfly, Sphinx Moth",none,,,
+ETDA,WildPressure,none,,,
+ETDA,WIP26,none,,,
+ETDA,Worok,none,,,
+ETDA,XDSpy,none,,,
+ETDA,xHunt,none,,,
+ETDA,YoroTrooper,none,,,
+ETDA,ZooPark,none,,,
+ETDA,[Unnamed groups: China],none,,,
+ETDA,[Unnamed groups: Iran],none,,,
+ETDA,[Unnamed groups: North Korea],none,,,
+ETDA,[Unnamed groups: Russia],none,,,
+ETDA,8220 Gang,none,,,
+ETDA,Achilles,none,,,
+ETDA,"ALTDOS, Desorden",none,,,
+ETDA,Andromeda Spider,none,,,
+ETDA,Avalanche,none,,,
+ETDA,"Bamboo Spider, TA544",none,,,
+ETDA,Boson Spider,none,,,
+ETDA,Circles,none,,,
+ETDA,CoralRaider,none,,,
+ETDA,Cron,none,,,
+ETDA,"Cyber fighters of Izz Ad-Din Al Qassam, Fraternal Jackal",none,,,
+ETDA,Dark Basin,none,,,
+ETDA,Dungeon Spider,none,,,
+ETDA,Fxmsp,none,,,
+ETDA,GambleForce,none,,,
+ETDA,Gnosticplayers,none,,,
+ETDA,Guru Spider,none,,,
+ETDA,Hacking Team,none,,,
+ETDA,Handala Hack Team,none,,,
+ETDA,Infraud Organization,none,,,
+ETDA,Karakurt,none,,,
+ETDA,Lunar Spider,none,,,
+ETDA,Monty Spider,none,,,
+ETDA,"Mummy Spider, TA542",none,,,
+ETDA,Narwhal Spider,none,,,
+ETDA,"NetSec, USDoD",none,,,
+ETDA,OurMine,none,,,
+ETDA,Pacha Group,none,,,
+ETDA,Parinacota,none,,,
+ETDA,Planetary Reef,none,,,
+ETDA,ResumeLooters,none,,,
+ETDA,"Retefe Gang, Operation Emmental",none,,,
+ETDA,Roaming Mantis,none,,,
+ETDA,Salty Spider,none,,,
+ETDA,"Scully Spider, TA547",none,,,
+ETDA,Shadow Brokers,none,,,
+ETDA,ShinyHunters,none,,,
+ETDA,Shark Spider,none,,,
+ETDA,Smoky Spider,none,,,
+ETDA,TA511,none,,,
+ETDA,TA516,none,,,
+ETDA,TA554,none,,,
+ETDA,UNC5537,none,,,
+ETDA,[Vault 7/8],none,,,
+ETDA,Yanbian Gang,none,,,
+ETDA,Yingmob,none,,,
+ETDA,Zombie Spider,none,,,
+Malpedia,GREF,alias,G0004,Ke3chang,GREF
+Malpedia,APT12,alias,G0005,APT12,APT12
+Malpedia,White Bear,alias,G0010,Turla,White Bear
+Malpedia,UNC2452,alias,G0016,APT29,UNC2452
+Malpedia,UNC3524,alias,G0016,APT29,UNC3524
+Malpedia,APT3,alias,G0022,APT3,APT3
+Malpedia,Raspberry Typhoon,alias,G0030,Lotus Blossom,Raspberry Typhoon
+Malpedia,IRIDIUM,alias,G0034,Sandworm Team,IRIDIUM
+Malpedia,VICEROY TIGER,alias,G0040,Patchwork,OPERATION HANGOVER
+Malpedia,CHRYSENE,alias,G0049,OilRig,APT34
+Malpedia,Charming Kitten,alias,G0059,Magic Hound,Charming Kitten
+Malpedia,TA453,alias,G0059,Magic Hound,TA453
+Malpedia,Orangeworm,alias,G0071,Orangeworm,Orangeworm
+Malpedia,RASPITE,alias,G0077,Leafminer,RASPITE
+Malpedia,STARDUST CHOLLIMA,alias,G0082,APT38,STARDUST CHOLLIMA
+Malpedia,SilverTerrier,alias,G0083,SilverTerrier,SilverTerrier
+Malpedia,Gallmaker,alias,G0084,Gallmaker,Gallmaker
+Malpedia,WIRTE,alias,G0090,WIRTE,WIRTE
+Malpedia,Silence group,alias,G0091,Silence,Silence
+Malpedia,FIN11,alias,G0092,TA505,TA505
+Malpedia,MONTY SPIDER,alias,G0092,TA505,Spandex Tempest
+Malpedia,GALLIUM,alias,G0093,GALLIUM,GALLIUM
+Malpedia,Operation Soft Cell,alias,G0093,GALLIUM,GALLIUM
+Malpedia,Kimsuky,alias,G0094,Kimsuky,Kimsuky
+Malpedia,APT43,alias,G0094,Kimsuky,APT43
+Malpedia,APT-C-36,alias,G0099,APT-C-36,APT-C-36
+Malpedia,UNC1878,alias,G0102,Wizard Spider,UNC1878
+Malpedia,WIZARD SPIDER,alias,G0102,Wizard Spider,WIZARD SPIDER
+Malpedia,GRIM SPIDER,alias,G0102,Wizard Spider,GRIM SPIDER
+Malpedia,Mofang,alias,G0103,Mofang,Mofang
+Malpedia,DarkVishnya,alias,G0105,DarkVishnya,DarkVishnya
+Malpedia,Rocke,alias,G0106,Rocke,Rocke
+Malpedia,Whitefly,alias,G0107,Whitefly,Whitefly
+Malpedia,Bahamut,alias,G0112,Windshift,Bahamut
+Malpedia,WindShift,alias,G0112,Windshift,WindShift
+Malpedia,GOLD SOUTHFIELD,alias,G0115,GOLD SOUTHFIELD,GOLD SOUTHFIELD
+Malpedia,PINCHY SPIDER,alias,G0115,GOLD SOUTHFIELD,PINCHY SPIDER
+Malpedia,Fox Kitten,alias,G0117,Fox Kitten,Fox Kitten
+Malpedia,Evil Corp,alias,G0119,Indrik Spider,Evil Corp
+Malpedia,INDRIK SPIDER,alias,G0119,Indrik Spider,INDRIK SPIDER
+Malpedia,Evilnum,alias,G0120,Evilnum,Evilnum
+Malpedia,RAZOR TIGER,alias,G0121,Sidewinder,Rattlesnake
+Malpedia,Silent Librarian,alias,G0122,Silent Librarian,Silent Librarian
+Malpedia,Volatile Cedar,alias,G0123,Volatile Cedar,Volatile Cedar
+Malpedia,Higaisa,alias,G0126,Higaisa,Higaisa
+Malpedia,APT31,alias,G0128,ZIRCONIUM,APT31
+Malpedia,Camaro Dragon,alias,G0129,Mustang Panda,Camaro Dragon
+Malpedia,RedDelta,alias,G0129,Mustang Panda,RedDelta
+Malpedia,UNC6384,alias,G0129,Mustang Panda,UNC6384
+Malpedia,Rocket Kitten,alias,G0130,Ajax Security Team,Rocket Kitten
+Malpedia,Flying Kitten,alias,G0130,Ajax Security Team,Flying Kitten
+Malpedia,DustSquad,alias,G0133,Nomadic Octopus,DustSquad
+Malpedia,Operation C-Major,alias,G0134,Transparent Tribe,APT 36
+Malpedia,BackdoorDiplomacy,alias,G0135,BackdoorDiplomacy,BackdoorDiplomacy
+Malpedia,IndigoZebra,alias,G0136,IndigoZebra,IndigoZebra
+Malpedia,Ferocious Kitten,alias,G0137,Ferocious Kitten,Ferocious Kitten
+Malpedia,Silent Chollima,alias,G0138,Andariel,Silent Chollima
+Malpedia,TeamTNT,alias,G0139,TeamTNT,TeamTNT
+Malpedia,LYCEUM,alias,G1001,HEXANE,LYCEUM
+Malpedia,HAZY TIGER,alias,G1002,BITTER,Bitter
+Malpedia,DEV-0586,alias,G1003,Ember Bear,DEV-0586
+Malpedia,LAPSUS,alias,G1004,LAPSUS$,LAPSUS
+Malpedia,POLONIUM,alias,G1005,POLONIUM,POLONIUM
+Malpedia,Aoqin Dragon,alias,G1007,Aoqin Dragon,Aoqin Dragon
+Malpedia,SideCopy,alias,G1008,SideCopy,SideCopy
+Malpedia,MosesStaff,alias,G1009,Moses Staff,MosesStaff
+Malpedia,EXOTIC LILY,alias,G1011,EXOTIC LILY,EXOTIC LILY
+Malpedia,Tortoiseshell,alias,G1012,CURIUM,Tortoiseshell
+Malpedia,Metador,alias,G1013,Metador,Metador
+Malpedia,Scattered Spider,alias,G1015,Scattered Spider,Scattered Spider
+Malpedia,FIN13,alias,G1016,FIN13,FIN13
+Malpedia,Volt Typhoon,alias,G1017,Volt Typhoon,Volt Typhoon
+Malpedia,TA2541,alias,G1018,TA2541,TA2541
+Malpedia,MoustachedBouncer,alias,G1019,MoustachedBouncer,MoustachedBouncer
+Malpedia,GOLD PRELUDE,alias,G1020,Mustard Tempest,GOLD PRELUDE
+Malpedia,Mustard Tempest,alias,G1020,Mustard Tempest,Mustard Tempest
+Malpedia,BRONZE STARLIGHT,alias,G1021,Cinnamon Tempest,BRONZE STARLIGHT
+Malpedia,ToddyCat,alias,G1022,ToddyCat,ToddyCat
+Malpedia,APT5,alias,G1023,APT5,APT5
+Malpedia,UNC2630,alias,G1023,APT5,UNC2630
+Malpedia,Storm-1567,alias,G1024,Akira,Akira
+Malpedia,Malteiro,alias,G1026,Malteiro,Malteiro
+Malpedia,AridViper,alias,G1028,APT-C-23,AridViper
+Malpedia,Pink Sandstorm,alias,G1030,Agrius,Pink Sandstorm
+Malpedia,Callisto,alias,G1033,Star Blizzard,COLDRIVER
+Malpedia,Cold River,alias,G1033,Star Blizzard,Cold River
+Malpedia,BRONZE HIGHLAND,alias,G1034,Daggerfly,BRONZE HIGHLAND
+Malpedia,Evasive Panda,alias,G1034,Daggerfly,Evasive Panda
+Malpedia,Winter Vivern,alias,G1035,Winter Vivern,Winter Vivern
+Malpedia,TA577,alias,G1037,TA577,TA577
+Malpedia,TA578,alias,G1038,TA578,TA578
+Malpedia,Earth Kapre,alias,G1039,RedCurl,RedCurl
+Malpedia,Sea Turtle,alias,G1041,Sea Turtle,Sea Turtle
+Malpedia,RedEcho,alias,G1042,RedEcho,RedEcho
+Malpedia,APT42,alias,G1044,APT42,APT42
+Malpedia,GhostEmperor,alias,G1045,Salt Typhoon,Salt Typhoon
+Malpedia,UNC4393,alias,G1046,Storm-1811,Storm-1811
+Malpedia,UNC3886,alias,G1048,UNC3886,UNC3886
+Malpedia,UNC4736,alias,G1049,AppleJeus,UNC4736
+Malpedia,WageMole,alias,G1052,Contagious Interview,PurpleBravo
+Malpedia,Contagious Interview,alias,G1052,Contagious Interview,Contagious Interview
+Malpedia,Storm-0501,alias,G1053,Storm-0501,Storm-0501
+Malpedia,MirrorFace,alias,G1054,MirrorFace,MirrorFace
+Malpedia,Void Manticore,alias,G1055,VOID MANTICORE,Void Manticore
+Malpedia,BANISHED KITTEN,alias,G1055,VOID MANTICORE,BANISHED KITTEN
+Malpedia,HomeLand Justice,alias,G1055,VOID MANTICORE,HomeLand Justice
+Malpedia,APT17,alias-gid,G0001,Axiom,G0001
+Malpedia,DragonOK,alias-gid,G0002,Moafee,G0002
+Malpedia,Cleaver,alias-gid,G0003,Cleaver,G0003
+Malpedia,APT15,alias-gid,G0004,Ke3chang,G0004
+Malpedia,APT1,alias-gid,G0006,APT1,G0006
+Malpedia,APT28,alias-gid,G0007,APT28,G0007
+Malpedia,FIN7,alias-gid,G0008,Carbanak,G0008
+Malpedia,APT19,alias-gid,G0009,Deep Panda,G0009
+Malpedia,Turla,alias-gid,G0010,Turla,G0010
+Malpedia,APT24,alias-gid,G0011,PittyTiger,G0011
+Malpedia,DarkHotel,alias-gid,G0012,Darkhotel,G0012
+Malpedia,Naikon,alias-gid,G0013,APT30,G0013
+Malpedia,APT30,alias-gid,G0013,APT30,G0013
+Malpedia,APT29,alias-gid,G0016,APT29,G0016
+Malpedia,TEMPER PANDA,alias-gid,G0018,admin@338,G0018
+Malpedia,Equation Group,alias-gid,G0020,Equation,G0020
+Malpedia,Molerats,alias-gid,G0021,Molerats,G0021
+Malpedia,APT16,alias-gid,G0023,APT16,G0023
+Malpedia,APT2,alias-gid,G0024,Putter Panda,G0024
+Malpedia,APT18,alias-gid,G0026,APT18,G0026
+Malpedia,APT27,alias-gid,G0027,Threat Group-3390,G0027
+Malpedia,Scarlet Mimic,alias-gid,G0029,Scarlet Mimic,G0029
+Malpedia,LOTUS PANDA,alias-gid,G0030,Lotus Blossom,G0030
+Malpedia,Lazarus Group,alias-gid,G0032,Lazarus Group,G0032
+Malpedia,Poseidon Group,alias-gid,G0033,Poseidon Group,G0033
+Malpedia,Sandworm,alias-gid,G0034,Sandworm Team,G0034
+Malpedia,ENERGETIC BEAR,alias-gid,G0035,Dragonfly,G0035
+Malpedia,GCMAN,alias-gid,G0036,GCMAN,G0036
+Malpedia,FIN6,alias-gid,G0037,FIN6,G0037
+Malpedia,Stealth Falcon,alias-gid,G0038,Stealth Falcon,G0038
+Malpedia,APT22,alias-gid,G0039,Suckfly,G0039
+Malpedia,QUILTED TIGER,alias-gid,G0040,Patchwork,G0040
+Malpedia,ProjectSauron,alias-gid,G0041,Strider,G0041
+Malpedia,Group5,alias-gid,G0043,Group5,G0043
+Malpedia,APT41,alias-gid,G0044,Winnti Group,G0044
+Malpedia,APT10,alias-gid,G0045,menuPass,G0045
+Malpedia,Gamaredon Group,alias-gid,G0047,Gamaredon Group,G0047
+Malpedia,RTM,alias-gid,G0048,RTM,G0048
+Malpedia,OilRig,alias-gid,G0049,OilRig,G0049
+Malpedia,APT32,alias-gid,G0050,APT32,G0050
+Malpedia,FIN10,alias-gid,G0051,FIN10,G0051
+Malpedia,CopyKittens,alias-gid,G0052,CopyKittens,G0052
+Malpedia,FIN5,alias-gid,G0053,FIN5,G0053
+Malpedia,Sowbug,alias-gid,G0054,Sowbug,G0054
+Malpedia,NEODYMIUM,alias-gid,G0055,NEODYMIUM,G0055
+Malpedia,PROMETHIUM,alias-gid,G0056,PROMETHIUM,G0056
+Malpedia,APT35,alias-gid,G0059,Magic Hound,G0059
+Malpedia,Tick,alias-gid,G0060,BRONZE BUTLER,G0060
+Malpedia,FIN8,alias-gid,G0061,FIN8,G0061
+Malpedia,TA459,alias-gid,G0062,TA459,G0062
+Malpedia,BlackOasis,alias-gid,G0063,BlackOasis,G0063
+Malpedia,APT33,alias-gid,G0064,APT33,G0064
+Malpedia,APT40,alias-gid,G0065,Leviathan,G0065
+Malpedia,Beijing Group,alias-gid,G0066,Elderwood,G0066
+Malpedia,APT37,alias-gid,G0067,APT37,G0067
+Malpedia,PLATINUM,alias-gid,G0068,PLATINUM,G0068
+Malpedia,MuddyWater,alias-gid,G0069,MuddyWater,G0069
+Malpedia,Dark Caracal,alias-gid,G0070,Dark Caracal,G0070
+Malpedia,RANCOR,alias-gid,G0075,Rancor,G0075
+Malpedia,Thrip,alias-gid,G0076,Thrip,G0076
+Malpedia,The Gorgon Group,alias-gid,G0078,Gorgon Group,G0078
+Malpedia,DarkHydrus,alias-gid,G0079,DarkHydrus,G0079
+Malpedia,Cobalt,alias-gid,G0080,Cobalt Group,G0080
+Malpedia,APT23,alias-gid,G0081,Tropic Trooper,G0081
+Malpedia,WOLF SPIDER,alias-gid,G0085,FIN4,G0085
+Malpedia,APT39,alias-gid,G0087,APT39,G0087
+Malpedia,TEMP.Veles,alias-gid,G0088,TEMP.Veles,G0088
+Malpedia,TA505,alias-gid,G0092,TA505,G0092
+Malpedia,El Machete,alias-gid,G0095,Machete,G0095
+Malpedia,BlackTech,alias-gid,G0098,BlackTech,G0098
+Malpedia,Inception Framework,alias-gid,G0100,Inception,G0100
+Malpedia,HAFNIUM,alias-gid,G0125,HAFNIUM,G0125
+Malpedia,GOLD CABIN,alias-gid,G0127,TA551,G0127
+Malpedia,Tonto Team,alias-gid,G0131,Tonto Team,G0131
+Malpedia,Earth Lusca,ambiguous,,,G0143(Aquatic Panda); G1006(Earth Lusca)
+Malpedia,MUSTANG PANDA,ambiguous,,,G0129(Mustang Panda); G1014(LuminousMoth)
+Malpedia,SaintBear,ambiguous,,,G1003(Ember Bear); G1031(Saint Bear)
+Malpedia,Vanilla Tempest,none,,,
+Malpedia,Hellsing,none,,,
+Malpedia,TA428,none,,,
+Malpedia,HenBox,none,,,
+Malpedia,VENOM SPIDER,none,,,
+Malpedia,[Unnamed group],none,,,
+Malpedia,Earth Estries,none,,,
+Malpedia,Gelsemium,none,,,
+Malpedia,Longhorn,none,,,
+Malpedia,Lucky Cat,none,,,
+Malpedia,Handala,none,,,
+Malpedia,Red Menshen,none,,,
+Malpedia,RomCom,none,,,
+Malpedia,SNOWGLOBE,none,,,
+Malpedia,SWEED,none,,,
+Malpedia,TA410,none,,,
+Malpedia,TA4922,none,,,
+Malpedia,UAC-0063,none,,,
+Malpedia,UAT-9244,none,,,
+Malpedia,YoroTrooper,none,,,
+Malpedia,APT-C-60,none,,,
+Malpedia,APT21,none,,,
+Malpedia,DNSpionage,none,,,
+Malpedia,DOPPEL SPIDER,none,,,
+Malpedia,Earth Berberoka,none,,,
+Malpedia,Ghostwriter,none,,,
+Malpedia,GOLD DUPONT,none,,,
+Malpedia,Greenbug,none,,,
+Malpedia,GreyEnergy,none,,,
+Malpedia,GreyVibe,none,,,
+Malpedia,IcePeony,none,,,
+Malpedia,Larva-208,none,,,
+Malpedia,MUMMY SPIDER,none,,,
+Malpedia,PlushDaemon,none,,,
+Malpedia,POISON CARP,none,,,
+Malpedia,RansomHub,none,,,
+Malpedia,TA2101,none,,,
+Malpedia,UNC1069,none,,,
+Malpedia,UNC1860,none,,,
+Malpedia,UNC2970,none,,,
+Malpedia,UNC5174,none,,,
+Malpedia,Unfading Sea Haze,none,,,
+Malpedia,Yanbian Gang,none,,,
+Malpedia,1937CN,none,,,
+Malpedia,Actor240524,none,,,
+Malpedia,Alpha Spider,none,,,
+Malpedia,Angry Likho,none,,,
+Malpedia,ANTHROPOID SPIDER,none,,,
+Malpedia,Antlion,none,,,
+Malpedia,APT-C-12,none,,,
+Malpedia,APT-C-27,none,,,
+Malpedia,APT-C-34,none,,,
+Malpedia,APT9,none,,,
+Malpedia,Blackwood,none,,,
+Malpedia,BuhTrap,none,,,
+Malpedia,Calypso,none,,,
+Malpedia,Caramel Tsunami,none,,,
+Malpedia,Careto,none,,,
+Malpedia,CeranaKeeper,none,,,
+Malpedia,CL-STA-1009,none,,,
+Malpedia,CL-STA-1087,none,,,
+Malpedia,CoralRaider,none,,,
+Malpedia,CosmicBeetle,none,,,
+Malpedia,Cyber Av3ngers,none,,,
+Malpedia,Cyber Serp,none,,,
+Malpedia,DAGGER PANDA,none,,,
+Malpedia,Danti,none,,,
+Malpedia,Denim Tsunami,none,,,
+Malpedia,Domestic Kitten,none,,,
+Malpedia,DragonForce,none,,,
+Malpedia,Dust Storm,none,,,
+Malpedia,Earth Baxia,none,,,
+Malpedia,ExCobalt,none,,,
+Malpedia,Flax Typhoon,none,,,
+Malpedia,GOLD REBELLION,none,,,
+Malpedia,GOLD WINTER,none,,,
+Malpedia,Groundbait,none,,,
+Malpedia,Hacking Team,none,,,
+Malpedia,Hive0137,none,,,
+Malpedia,Hive0163,none,,,
+Malpedia,Infy,none,,,
+Malpedia,Iron Group,none,,,
+Malpedia,LightBasin,none,,,
+Malpedia,MageCart,none,,,
+Malpedia,MALLARD SPIDER,none,,,
+Malpedia,Mythic Likho,none,,,
+Malpedia,NARWHAL SPIDER,none,,,
+Malpedia,Nazar,none,,,
+Malpedia,Nexus Zeta,none,,,
+Malpedia,NoName057(16),none,,,
+Malpedia,Operation ShadowHammer,none,,,
+Malpedia,Operation Sharpshooter,none,,,
+Malpedia,Pacha Group,none,,,
+Malpedia,Packrat,none,,,
+Malpedia,PowerPool,none,,,
+Malpedia,Rebel Jackal,none,,,
+Malpedia,RIDDLE SPIDER,none,,,
+Malpedia,RipperSec,none,,,
+Malpedia,SCULLY SPIDER,none,,,
+Malpedia,SEXi,none,,,
+Malpedia,SHADOW-WATER-063,none,,,
+Malpedia,SharpPanda,none,,,
+Malpedia,SLIME29,none,,,
+Malpedia,SLIME88,none,,,
+Malpedia,SloppyLemming,none,,,
+Malpedia,SMOKY SPIDER,none,,,
+Malpedia,SOLAR SPIDER,none,,,
+Malpedia,STAC5143,none,,,
+Malpedia,Storm-0249,none,,,
+Malpedia,Storm-0494,none,,,
+Malpedia,Storm-0506,none,,,
+Malpedia,Storm-0826,none,,,
+Malpedia,Storm-1113,none,,,
+Malpedia,Swan Vector,none,,,
+Malpedia,TA579,none,,,
+Malpedia,TA866,none,,,
+Malpedia,TAG-140,none,,,
+Malpedia,TeamXRat,none,,,
+Malpedia,The Gentlemen,none,,,
+Malpedia,TianWu,none,,,
+Malpedia,TraderTraitor,none,,,
+Malpedia,UAC-0006,none,,,
+Malpedia,UAC-0050,none,,,
+Malpedia,UAC-0149,none,,,
+Malpedia,UAC-0226,none,,,
+Malpedia,UNC1549,none,,,
+Malpedia,UNC215,none,,,
+Malpedia,UNC2814,none,,,
+Malpedia,UNC3569,none,,,
+Malpedia,UNC3973,none,,,
+Malpedia,UNC5537,none,,,
+Malpedia,UNC6353,none,,,
+Malpedia,UNC6692,none,,,
+Malpedia,Unit 8200,none,,,
+Malpedia,UTA0178,none,,,
+Malpedia,Void Arachne,none,,,
+Malpedia,Void Blizzard,none,,,
+Malpedia,Water Barghest,none,,,
+Malpedia,Water Orthrus,none,,,
+Malpedia,Webworm,none,,,
+Malpedia,WET PANDA,none,,,
+Malpedia,WildNeutron,none,,,
+Malpedia,Xcatze,none,,,
+Malpedia,313 Team,none,,,
+Malpedia,Ababil of Minab,none,,,
+Malpedia,Adrastea,none,,,
+Malpedia,AeroBlade,none,,,
+Malpedia,Aggressive Inventory Zombies,none,,,
+Malpedia,ALLANITE,none,,,
+Malpedia,Altahrea Team,none,,,
+Malpedia,ALTDOS,none,,,
+Malpedia,Altoufan Team,none,,,
+Malpedia,Amaranth-Dragon,none,,,
+Malpedia,ANDROMEDA SPIDER,none,,,
+Malpedia,Anonymous64,none,,,
+Malpedia,Anonymous KSA,none,,,
+Malpedia,Anonymous Sudan,none,,,
+Malpedia,AppMilad,none,,,
+Malpedia,APT.3102,none,,,
+Malpedia,APT14,none,,,
+Malpedia,APT20,none,,,
+Malpedia,APT26,none,,,
+Malpedia,APT4,none,,,
+Malpedia,APT45,none,,,
+Malpedia,APT6,none,,,
+Malpedia,APT73,none,,,
+Malpedia,APTIran,none,,,
+Malpedia,ArcaneDoor,none,,,
+Malpedia,Aslan Neferler Tim,none,,,
+Malpedia,Asnarök,none,,,
+Malpedia,AtlasCross,none,,,
+Malpedia,Attor,none,,,
+Malpedia,Avivore,none,,,
+Malpedia,Awaken Likho,none,,,
+Malpedia,Ayyıldız Tim,none,,,
+Malpedia,AzzaSec,none,,,
+Malpedia,BadRory,none,,,
+Malpedia,BAMBOO SPIDER,none,,,
+Malpedia,BatShadow,none,,,
+Malpedia,BazarCall,none,,,
+Malpedia,Bearlyfy,none,,,
+Malpedia,BelialDemon,none,,,
+Malpedia,Belsen Group,none,,,
+Malpedia,BiBiGun,none,,,
+Malpedia,Bignosa,none,,,
+Malpedia,BIG PANDA,none,,,
+Malpedia,BITWISE SPIDER,none,,,
+Malpedia,Blackatom,none,,,
+Malpedia,Blackgear,none,,,
+Malpedia,BlackJack,none,,,
+Malpedia,BlackMaskers,none,,,
+Malpedia,Blackmeta,none,,,
+Malpedia,Blacktail,none,,,
+Malpedia,BladedFeline,none,,,
+Malpedia,BladeHawk,none,,,
+Malpedia,BlueBottle,none,,,
+Malpedia,BlueHornet,none,,,
+Malpedia,Blue Termite,none,,,
+Malpedia,Blue Tsunami,none,,,
+Malpedia,Bohrium,none,,,
+Malpedia,Bondnet,none,,,
+Malpedia,Boolka,none,,,
+Malpedia,BOSON SPIDER,none,,,
+Malpedia,BOSS SPIDER,none,,,
+Malpedia,Boulder Bear,none,,,
+Malpedia,BrazenBamboo,none,,,
+Malpedia,BreachLaboratory,none,,,
+Malpedia,BRONZE EDGEWOOD,none,,,
+Malpedia,BRONZE SPIRAL,none,,,
+Malpedia,BRONZE SPRING,none,,,
+Malpedia,BRONZE VAPOR,none,,,
+Malpedia,Budminer,none,,,
+Malpedia,ByteToBreach,none,,,
+Malpedia,Cadelle,none,,,
+Malpedia,Caliente Bandits,none,,,
+Malpedia,Caracal Kitten,none,,,
+Malpedia,Carderbee,none,,,
+Malpedia,CardinalLizard,none,,,
+Malpedia,Carmine Tsunami,none,,,
+Malpedia,CashRewindo,none,,,
+Malpedia,ChainedShark,none,,,
+Malpedia,Chamelgang,none,,,
+Malpedia,Chaya_004,none,,,
+Malpedia,Chernovite,none,,,
+Malpedia,Chronus Group,none,,,
+Malpedia,CiberInteligenciaSV,none,,,
+Malpedia,CIRCUS SPIDER,none,,,
+Malpedia,CL-STA-0043,none,,,
+Malpedia,CL-STA-0048,none,,,
+Malpedia,CL-STA-1020,none,,,
+Malpedia,CL-UNK-1068,none,,,
+Malpedia,Clever Kitten,none,,,
+Malpedia,CLOCKWORK SPIDER,none,,,
+Malpedia,CloudSorcerer,none,,,
+Malpedia,COBALT JUNO,none,,,
+Malpedia,COBALT KATANA,none,,,
+Malpedia,Codefinger,none,,,
+Malpedia,Coinbase Cartel,none,,,
+Malpedia,ComicForm,none,,,
+Malpedia,Common Raven,none,,,
+Malpedia,Confucious,none,,,
+Malpedia,Conquerors Electronic Army,none,,,
+Malpedia,Copy-Paste,none,,,
+Malpedia,Corsair Jackal,none,,,
+Malpedia,Cosmic Lynx,none,,,
+Malpedia,CostaRicto,none,,,
+Malpedia,Cotton Sandstorm,none,,,
+Malpedia,CoughingDown,none,,,
+Malpedia,Crimson Collective,none,,,
+Malpedia,CryptoChameleon,none,,,
+Malpedia,CRYSTALRAY,none,,,
+Malpedia,Cuboid Sandstorm,none,,,
+Malpedia,Curious Gorge,none,,,
+Malpedia,Curly COMrades,none,,,
+Malpedia,Cutting Kitten,none,,,
+Malpedia,Cyber.Anarchy.Squad,none,,,
+Malpedia,CyberNiggers,none,,,
+Malpedia,Cyber Alliance,none,,,
+Malpedia,Cyber Army of Russia Reborn,none,,,
+Malpedia,Cyber Berkut,none,,,
+Malpedia,Cyber Caliphate Army,none,,,
+Malpedia,Cyber fighters of Izz Ad-Din Al Qassam,none,,,
+Malpedia,Cyber Islamic Resistance,none,,,
+Malpedia,Cyber Partisans,none,,,
+Malpedia,Cyber Toufan,none,,,
+Malpedia,Daixin Team,none,,,
+Malpedia,Dalbit,none,,,
+Malpedia,Dancing Salome,none,,,
+Malpedia,DangerousSavanna,none,,,
+Malpedia,DarkCasino,none,,,
+Malpedia,DarkGaboon,none,,,
+Malpedia,DarkPink,none,,,
+Malpedia,DarkRaaS,none,,,
+Malpedia,DarkSpectre,none,,,
+Malpedia,Dark Basin,none,,,
+Malpedia,Deadeye Jackal,none,,,
+Malpedia,DefrayX,none,,,
+Malpedia,Desorden Group,none,,,
+Malpedia,DEV-0147,none,,,
+Malpedia,DEV-0270,none,,,
+Malpedia,DEV-0569,none,,,
+Malpedia,DEV-0928,none,,,
+Malpedia,DEV-0950,none,,,
+Malpedia,DEV-1028,none,,,
+Malpedia,DEXTOROUS SPIDER,none,,,
+Malpedia,DiceyF,none,,,
+Malpedia,DieNet,none,,,
+Malpedia,DIZZY PANDA,none,,,
+Malpedia,DragonBreath,none,,,
+Malpedia,Dragonbridge,none,,,
+Malpedia,DragonRank,none,,,
+Malpedia,DragonSpark,none,,,
+Malpedia,DriftingCloud,none,,,
+Malpedia,DriveSurge,none,,,
+Malpedia,DUNGEON SPIDER,none,,,
+Malpedia,Earth Alux,none,,,
+Malpedia,Earth Freybug,none,,,
+Malpedia,Earth Kitsune,none,,,
+Malpedia,Earth Krahang,none,,,
+Malpedia,Earth Kurma,none,,,
+Malpedia,Earth Lamia,none,,,
+Malpedia,Earth Longzhi,none,,,
+Malpedia,Earth Naga,none,,,
+Malpedia,Earth Wendigo,none,,,
+Malpedia,Earth Yako,none,,,
+Malpedia,EC2 Grouper,none,,,
+Malpedia,Edalat-e Ali,none,,,
+Malpedia,Educated Manticore,none,,,
+Malpedia,ELECTRIC PANDA,none,,,
+Malpedia,ELOQUENT PANDA,none,,,
+Malpedia,ELUSIVE COMET,none,,,
+Malpedia,Evilbyte,none,,,
+Malpedia,EvilPost,none,,,
+Malpedia,EvilTraffic,none,,,
+Malpedia,EvilWeb,none,,,
+Malpedia,Fail0verflow,none,,,
+Malpedia,FASTCash,none,,,
+Malpedia,Femwar02,none,,,
+Malpedia,FIN1,none,,,
+Malpedia,Fishing Elephant,none,,,
+Malpedia,FishMedley,none,,,
+Malpedia,Flash Kitten,none,,,
+Malpedia,FlowerStorm,none,,,
+Malpedia,FlyingYeti,none,,,
+Malpedia,FOXY PANDA,none,,,
+Malpedia,FrostyNeighbor,none,,,
+Malpedia,FunkSec,none,,,
+Malpedia,FusionCore,none,,,
+Malpedia,Fxmsp,none,,,
+Malpedia,GamaCopy,none,,,
+Malpedia,GambleForce,none,,,
+Malpedia,GC01,none,,,
+Malpedia,GC02,none,,,
+Malpedia,GhostNet,none,,,
+Malpedia,GhostR,none,,,
+Malpedia,GhostRedirector,none,,,
+Malpedia,GhostSec,none,,,
+Malpedia,Ghost Jackal,none,,,
+Malpedia,GHOST STADIUM,none,,,
+Malpedia,GIBBERISH PANDA,none,,,
+Malpedia,Gitloker,none,,,
+Malpedia,Gnosticplayers,none,,,
+Malpedia,GOBLIN PANDA,none,,,
+Malpedia,GOFFEE,none,,,
+Malpedia,GoldenJackal,none,,,
+Malpedia,GoldFactory,none,,,
+Malpedia,GOLD BURLAP,none,,,
+Malpedia,GOLD EVERGREEN,none,,,
+Malpedia,GOLD FAIRFAX,none,,,
+Malpedia,GOLD FLANDERS,none,,,
+Malpedia,GOLD GALLEON,none,,,
+Malpedia,GOLD GARDEN,none,,,
+Malpedia,GOLD MANSARD,none,,,
+Malpedia,GOLD NORTHFIELD,none,,,
+Malpedia,GOLD RIVERVIEW,none,,,
+Malpedia,GOLD SKYLINE,none,,,
+Malpedia,GOLD SYMPHONY,none,,,
+Malpedia,GOLD WATERFALL,none,,,
+Malpedia,GopherWhisper,none,,,
+Malpedia,Gorilla,none,,,
+Malpedia,GozNym,none,,,
+Malpedia,GrayBravo,none,,,
+Malpedia,GrayCharlie,none,,,
+Malpedia,Grayling,none,,,
+Malpedia,Gray Sandstorm,none,,,
+Malpedia,GreedyBear,none,,,
+Malpedia,GreenSpot,none,,,
+Malpedia,GTFire,none,,,
+Malpedia,GTG-1002,none,,,
+Malpedia,Guacamaya,none,,,
+Malpedia,GURU SPIDER,none,,,
+Malpedia,Hagga,none,,,
+Malpedia,Head Mare,none,,,
+Malpedia,HellHounds,none,,,
+Malpedia,HexagonalRodent,none,,,
+Malpedia,Hezb,none,,,
+Malpedia,HiddenArt,none,,,
+Malpedia,HikkI-Chan,none,,,
+Malpedia,HIVE-0145,none,,,
+Malpedia,Hive0117,none,,,
+Malpedia,HollowQuill,none,,,
+Malpedia,Honeybee,none,,,
+Malpedia,HookAds,none,,,
+Malpedia,Houken,none,,,
+Malpedia,HOUND SPIDER,none,,,
+Malpedia,HummingBad,none,,,
+Malpedia,Hunt3r Kill3rs,none,,,
+Malpedia,HURRICANE PANDA,none,,,
+Malpedia,IMPERSONATING PANDA,none,,,
+Malpedia,INDOHAXSEC TEAM,none,,,
+Malpedia,Infrastructure Destruction Squad,none,,,
+Malpedia,INJ3CTOR3,none,,,
+Malpedia,Inteid,none,,,
+Malpedia,IntelBroker,none,,,
+Malpedia,InvisiMole,none,,,
+Malpedia,IRLeaks,none,,,
+Malpedia,IronErn440,none,,,
+Malpedia,IronHusky,none,,,
+Malpedia,ItaDuke,none,,,
+Malpedia,Jabaroot,none,,,
+Malpedia,JavaGhost,none,,,
+Malpedia,JINX-0126,none,,,
+Malpedia,JINX-0164,none,,,
+Malpedia,JuiceLedger,none,,,
+Malpedia,Kairos,none,,,
+Malpedia,Karakurt,none,,,
+Malpedia,Karkadann,none,,,
+Malpedia,Kasablanka,none,,,
+Malpedia,KAX17,none,,,
+Malpedia,Kazu,none,,,
+Malpedia,Keksec,none,,,
+Malpedia,KelvinSecurity,none,,,
+Malpedia,Keymous+,none,,,
+Malpedia,Killnet,none,,,
+Malpedia,Kinsing,none,,,
+Malpedia,Kiss-a-Dog,none,,,
+Malpedia,KromSec,none,,,
+Malpedia,Krybit,none,,,
+Malpedia,LabHost,none,,,
+Malpedia,Lamashtu,none,,,
+Malpedia,Lancefly,none,,,
+Malpedia,Larva-24005,none,,,
+Malpedia,Larva-24010,none,,,
+Malpedia,Larva-26002,none,,,
+Malpedia,Larva‑25012,none,,,
+Malpedia,Libyan Scorpions,none,,,
+Malpedia,Lifting Zmiy,none,,,
+Malpedia,LilacSquid,none,,,
+Malpedia,Lilac Typhoon,none,,,
+Malpedia,LIMINAL PANDA,none,,,
+Malpedia,LinkC Pub,none,,,
+Malpedia,LofyGang,none,,,
+Malpedia,LongNosedGoblin,none,,,
+Malpedia,LulzIntel,none,,,
+Malpedia,LulzSec Black,none,,,
+Malpedia,LUNAR SPIDER,none,,,
+Malpedia,Luna Moth,none,,,
+Malpedia,luoxk,none,,,
+Malpedia,Madi,none,,,
+Malpedia,Magic Kitten,none,,,
+Malpedia,MAGNETIC SPIDER,none,,,
+Malpedia,MalKamak,none,,,
+Malpedia,Malsmoke,none,,,
+Malpedia,Mana Team,none,,,
+Malpedia,Markopolo,none,,,
+Malpedia,Massgrave,none,,,
+Malpedia,MIMIC SPIDER,none,,,
+Malpedia,Mirage Tiger,none,,,
+Malpedia,Mocha Manakin,none,,,
+Malpedia,ModifiedElephant,none,,,
+Malpedia,Mogilevich,none,,,
+Malpedia,Molatori,none,,,
+Malpedia,MoneyTaker,none,,,
+Malpedia,Mora_001,none,,,
+Malpedia,MORH4x,none,,,
+Malpedia,Moshen Dragon,none,,,
+Malpedia,Moskalvzapoe,none,,,
+Malpedia,Mr_Rot13,none,,,
+Malpedia,MurenShark,none,,,
+Malpedia,N4ughtysecTU,none,,,
+Malpedia,Nam3L3ss,none,,,
+Malpedia,Narketing163,none,,,
+Malpedia,Natohub,none,,,
+Malpedia,NB65,none,,,
+Malpedia,NetRunnerPR,none,,,
+Malpedia,NewsPenguin,none,,,
+Malpedia,Nickel Alley,none,,,
+Malpedia,NightEagle,none,,,
+Malpedia,Night Dragon,none,,,
+Malpedia,Nitro,none,,,
+Malpedia,NOCTURNAL SPIDER,none,,,
+Malpedia,NOMAD PANDA,none,,,
+Malpedia,NOTROBIN,none,,,
+Malpedia,Nullbulge,none,,,
+Malpedia,NyxarGroup,none,,,
+Malpedia,OilAlpha,none,,,
+Malpedia,OldGremlin,none,,,
+Malpedia,OnionDog,none,,,
+Malpedia,Opal Sleet,none,,,
+Malpedia,Operation BugDrop,none,,,
+Malpedia,Operation Cobalt Whisper,none,,,
+Malpedia,Operation Comando,none,,,
+Malpedia,Operation DRBControl,none,,,
+Malpedia,Operation Emmental,none,,,
+Malpedia,Operation ForumTroll,none,,,
+Malpedia,Operation Ghoul,none,,,
+Malpedia,Operation Kabar Cobra,none,,,
+Malpedia,Operation Parliament,none,,,
+Malpedia,Operation Poison Needles,none,,,
+Malpedia,Operation Red Signature,none,,,
+Malpedia,Operation Shadow Force,none,,,
+Malpedia,Operation Triangulation,none,,,
+Malpedia,Operation WizardOpium,none,,,
+Malpedia,Operation Wocao,none,,,
+Malpedia,OurMine,none,,,
+Malpedia,OUTLAW SPIDER,none,,,
+Malpedia,OverFlame,none,,,
+Malpedia,OVERLORD SPIDER,none,,,
+Malpedia,PALE PANDA,none,,,
+Malpedia,PARINACOTA,none,,,
+Malpedia,PassCV,none,,,
+Malpedia,Patched Lightning,none,,,
+Malpedia,PayTool,none,,,
+Malpedia,Pearl Sleet,none,,,
+Malpedia,People's Cyber Army of Russia,none,,,
+Malpedia,PerSwaysion,none,,,
+Malpedia,PhantomControl,none,,,
+Malpedia,Phlox Tempest,none,,,
+Malpedia,Pickaxe,none,,,
+Malpedia,PIZZO SPIDER,none,,,
+Malpedia,PoisonSeed,none,,,
+Malpedia,POISONUS PANDA,none,,,
+Malpedia,Predatory Sparrow,none,,,
+Malpedia,PREDATOR PANDA,none,,,
+Malpedia,ProCC,none,,,
+Malpedia,Prolific Puma,none,,,
+Malpedia,Prophet Spider,none,,,
+Malpedia,puNK-003,none,,,
+Malpedia,PurpleHaze,none,,,
+Malpedia,R00tK1T,none,,,
+Malpedia,RADIO PANDA,none,,,
+Malpedia,RaHDit,none,,,
+Malpedia,RansomHouse,none,,,
+Malpedia,RansomVC,none,,,
+Malpedia,RATPAK SPIDER,none,,,
+Malpedia,Reckless Rabbit,none,,,
+Malpedia,Red-Lili,none,,,
+Malpedia,RedAlpha,none,,,
+Malpedia,Redfly,none,,,
+Malpedia,RedGolf,none,,,
+Malpedia,RedJuliett,none,,,
+Malpedia,RedKitten,none,,,
+Malpedia,RedStinger,none,,,
+Malpedia,Red Charon,none,,,
+Malpedia,Red Dev 17,none,,,
+Malpedia,Red Nue,none,,,
+Malpedia,REF2924,none,,,
+Malpedia,REF5961,none,,,
+Malpedia,REF7707,none,,,
+Malpedia,ResumeLooters,none,,,
+Malpedia,Returned Libra,none,,,
+Malpedia,RevengeHotels,none,,,
+Malpedia,RGB-TEAM,none,,,
+Malpedia,Roaming Mantis,none,,,
+Malpedia,Roaming Tiger,none,,,
+Malpedia,RUBYCARP,none,,,
+Malpedia,Ruby Sleet,none,,,
+Malpedia,RuskiNet,none,,,
+Malpedia,Ruthless Rabbit,none,,,
+Malpedia,Saad Tycoon,none,,,
+Malpedia,SABRE PANDA,none,,,
+Malpedia,SALTY SPIDER,none,,,
+Malpedia,SAMBASPIDER,none,,,
+Malpedia,SAMURAI PANDA,none,,,
+Malpedia,SandCat,none,,,
+Malpedia,Sandman APT,none,,,
+Malpedia,Sands Casino,none,,,
+Malpedia,Sath-ı Müdafaa,none,,,
+Malpedia,ScamClub,none,,,
+Malpedia,Scarab,none,,,
+Malpedia,SCARLETEEL,none,,,
+Malpedia,Scarred Manticore,none,,,
+Malpedia,Scattered Canary,none,,,
+Malpedia,ScreamedJungle,none,,,
+Malpedia,Scripted Sparrow,none,,,
+Malpedia,SHADOW-AETHER-015,none,,,
+Malpedia,Shadow-Earth-053,none,,,
+Malpedia,SHADOW-VOID-042,none,,,
+Malpedia,ShadowSyndicate,none,,,
+Malpedia,Shadow Network,none,,,
+Malpedia,ShadyPanda,none,,,
+Malpedia,ShaggyPanther,none,,,
+Malpedia,Shahid Hemmat,none,,,
+Malpedia,Shamoon Group,none,,,
+Malpedia,SHARK SPIDER,none,,,
+Malpedia,ShinyHunters,none,,,
+Malpedia,ShroudedSnooper,none,,,
+Malpedia,SiegedSec,none,,,
+Malpedia,Siesta,none,,,
+Malpedia,SilitNetwork,none,,,
+Malpedia,SILKFIN AGENCY,none,,,
+Malpedia,SilkSpecter,none,,,
+Malpedia,SilverFish,none,,,
+Malpedia,Sima,none,,,
+Malpedia,SINGING SPIDER,none,,,
+Malpedia,SingularityMD,none,,,
+Malpedia,Sinobi,none,,,
+Malpedia,SkidSec,none,,,
+Malpedia,Slingshot,none,,,
+Malpedia,SlopAds,none,,,
+Malpedia,Smishing Triad,none,,,
+Malpedia,SmugX,none,,,
+Malpedia,Snake Wine,none,,,
+Malpedia,SneakyChef,none,,,
+Malpedia,SnowSoul,none,,,
+Malpedia,Solntsepek,none,,,
+Malpedia,SongXY,none,,,
+Malpedia,Sp1d3r,none,,,
+Malpedia,SpaceBears,none,,,
+Malpedia,SparklingGoblin,none,,,
+Malpedia,SPICY PANDA,none,,,
+Malpedia,SPIKEDWINE,none,,,
+Malpedia,Stargazer Goblin,none,,,
+Malpedia,Starry Addax,none,,,
+Malpedia,Storm-0062,none,,,
+Malpedia,Storm-0324,none,,,
+Malpedia,Storm-0381,none,,,
+Malpedia,Storm-0473,none,,,
+Malpedia,Storm-0530,none,,,
+Malpedia,Storm-0539,none,,,
+Malpedia,Storm-0558,none,,,
+Malpedia,Storm-0829,none,,,
+Malpedia,Storm-0835,none,,,
+Malpedia,Storm-0867,none,,,
+Malpedia,Storm-0940,none,,,
+Malpedia,Storm-1044,none,,,
+Malpedia,Storm-1084,none,,,
+Malpedia,Storm-1099,none,,,
+Malpedia,Storm-1101,none,,,
+Malpedia,Storm-1133,none,,,
+Malpedia,Storm-1152,none,,,
+Malpedia,Storm-1167,none,,,
+Malpedia,Storm-1175,none,,,
+Malpedia,Storm-1283,none,,,
+Malpedia,Storm-1286,none,,,
+Malpedia,Storm-1295,none,,,
+Malpedia,Storm-1516,none,,,
+Malpedia,Storm-1575,none,,,
+Malpedia,Storm-1674,none,,,
+Malpedia,Storm-1679,none,,,
+Malpedia,Storm-1747,none,,,
+Malpedia,Storm-1849,none,,,
+Malpedia,Storm-1977,none,,,
+Malpedia,Storm-2077,none,,,
+Malpedia,Storm-2139,none,,,
+Malpedia,Storm-2372,none,,,
+Malpedia,Storm-2460,none,,,
+Malpedia,Storm-2561,none,,,
+Malpedia,Storm-2603,none,,,
+Malpedia,Storm-2657,none,,,
+Malpedia,Storm-2949,none,,,
+Malpedia,Storm Cloud,none,,,
+Malpedia,StucxTeam,none,,,
+Malpedia,Sunglow Blizzard,none,,,
+Malpedia,SYLHET GANG-SG,none,,,
+Malpedia,TA2536,none,,,
+Malpedia,TA2552,none,,,
+Malpedia,TA2719,none,,,
+Malpedia,TA2722,none,,,
+Malpedia,TA2723,none,,,
+Malpedia,TA2725,none,,,
+Malpedia,TA402,none,,,
+Malpedia,TA406,none,,,
+Malpedia,TA444,none,,,
+Malpedia,TA455,none,,,
+Malpedia,TA482,none,,,
+Malpedia,TA4903,none,,,
+Malpedia,TA499,none,,,
+Malpedia,TA516,none,,,
+Malpedia,TA530,none,,,
+Malpedia,TA547,none,,,
+Malpedia,TA554,none,,,
+Malpedia,TA555,none,,,
+Malpedia,TA558,none,,,
+Malpedia,TA570,none,,,
+Malpedia,TA571,none,,,
+Malpedia,TA575,none,,,
+Malpedia,TA584,none,,,
+Malpedia,TA800,none,,,
+Malpedia,TA829,none,,,
+Malpedia,TAG-112,none,,,
+Malpedia,TAG-124,none,,,
+Malpedia,TAG-28,none,,,
+Malpedia,TAG-56,none,,,
+Malpedia,Taidoor,none,,,
+Malpedia,TaskMasters,none,,,
+Malpedia,Team-Xecuter,none,,,
+Malpedia,Team46,none,,,
+Malpedia,TeamPCP,none,,,
+Malpedia,TeamSpy Crew,none,,,
+Malpedia,Teleboyi,none,,,
+Malpedia,TEMP.Hermit,none,,,
+Malpedia,TempTick,none,,,
+Malpedia,TEMP_Heretic,none,,,
+Malpedia,TERBIUM,none,,,
+Malpedia,TEST PANDA,none,,,
+Malpedia,TetrisPhantom,none,,,
+Malpedia,TheDarkOverlord,none,,,
+Malpedia,TheWizards,none,,,
+Malpedia,The Big Bang,none,,,
+Malpedia,The Shadow Brokers,none,,,
+Malpedia,Threatsec,none,,,
+Malpedia,Threat Actor 888,none,,,
+Malpedia,TIDRONE,none,,,
+Malpedia,TiltedTemple,none,,,
+Malpedia,TINY SPIDER,none,,,
+Malpedia,TOXCAR CYBER TEAM,none,,,
+Malpedia,TOXIC PANDA,none,,,
+Malpedia,TRACER KITTEN,none,,,
+Malpedia,TRAVELING SPIDER,none,,,
+Malpedia,TridentLocker,none,,,
+Malpedia,TRIPLESTRENGTH,none,,,
+Malpedia,Tstark,none,,,
+Malpedia,TunnelSnake,none,,,
+Malpedia,TurkHackTeam,none,,,
+Malpedia,TwoSail Junk,none,,,
+Malpedia,UAC-0020,none,,,
+Malpedia,UAC-0094,none,,,
+Malpedia,UAC-0099,none,,,
+Malpedia,UAC-0102,none,,,
+Malpedia,UAC-0118,none,,,
+Malpedia,UAC-0154,none,,,
+Malpedia,UAC-0184,none,,,
+Malpedia,UAC-0185,none,,,
+Malpedia,UAC-0194,none,,,
+Malpedia,UAC-0215,none,,,
+Malpedia,UAC-0219,none,,,
+Malpedia,UAC-0227,none,,,
+Malpedia,UAC-0239,none,,,
+Malpedia,UAC-0241,none,,,
+Malpedia,UAC-0245,none,,,
+Malpedia,UAT-10362,none,,,
+Malpedia,UAT-10608,none,,,
+Malpedia,UAT-5394,none,,,
+Malpedia,UAT-5918,none,,,
+Malpedia,UAT-6382,none,,,
+Malpedia,UAT-7237,none,,,
+Malpedia,UAT-8099,none,,,
+Malpedia,UAT-8302,none,,,
+Malpedia,UAT-8616,none,,,
+Malpedia,UAT-8837,none,,,
+Malpedia,UAT-9686,none,,,
+Malpedia,UAT-9921,none,,,
+Malpedia,Ukrainian Cyber Alliance,none,,,
+Malpedia,UNC2447,none,,,
+Malpedia,UNC2465,none,,,
+Malpedia,UNC2565,none,,,
+Malpedia,UNC2659,none,,,
+Malpedia,UNC2717,none,,,
+Malpedia,UNC3890,none,,,
+Malpedia,UNC4191,none,,,
+Malpedia,UNC4487,none,,,
+Malpedia,UNC4536,none,,,
+Malpedia,UNC4540,none,,,
+Malpedia,UNC4841,none,,,
+Malpedia,UNC4990,none,,,
+Malpedia,UNC5266,none,,,
+Malpedia,UNC5291,none,,,
+Malpedia,UNC5325,none,,,
+Malpedia,UNC5330,none,,,
+Malpedia,UNC5337,none,,,
+Malpedia,UNC5342,none,,,
+Malpedia,UNC5820,none,,,
+Malpedia,UNC6032,none,,,
+Malpedia,UNC6040,none,,,
+Malpedia,UNC6148,none,,,
+Malpedia,UNC6201,none,,,
+Malpedia,UNC6293,none,,,
+Malpedia,UNC6395,none,,,
+Malpedia,UNC6426,none,,,
+Malpedia,UNC6485,none,,,
+Malpedia,UNC6619,none,,,
+Malpedia,UNC6671,none,,,
+Malpedia,UNC6691,none,,,
+Malpedia,UNC6748,none,,,
+Malpedia,UNG0002,none,,,
+Malpedia,UNG0901,none,,,
+Malpedia,UNION PANDA,none,,,
+Malpedia,UNION SPIDER,none,,,
+Malpedia,UNK_AcademicFlare,none,,,
+Malpedia,UNK_DropPitch,none,,,
+Malpedia,UNK_FistBump,none,,,
+Malpedia,UNK_RemoteRogue,none,,,
+Malpedia,UNK_SparkyCarp,none,,,
+Malpedia,Unnamed Actor,none,,,
+Malpedia,UnsolicitedBooker,none,,,
+Malpedia,Urpage,none,,,
+Malpedia,USDoD,none,,,
+Malpedia,UserSec,none,,,
+Malpedia,UTA0218,none,,,
+Malpedia,UTA0352,none,,,
+Malpedia,UTA0355,none,,,
+Malpedia,UTA0388,none,,,
+Malpedia,UTG-Q-008,none,,,
+Malpedia,UTG-Q-010,none,,,
+Malpedia,Velvet Tempest,none,,,
+Malpedia,ViceLeaker,none,,,
+Malpedia,VICE SPIDER,none,,,
+Malpedia,ViciousTrap,none,,,
+Malpedia,Vicious Panda,none,,,
+Malpedia,Viking Jackal,none,,,
+Malpedia,VIKING SPIDER,none,,,
+Malpedia,Void Balaur,none,,,
+Malpedia,Void Banshee,none,,,
+Malpedia,Void Rabisu,none,,,
+Malpedia,VulzSecTeam,none,,,
+Malpedia,WARP PANDA,none,,,
+Malpedia,Wassonite,none,,,
+Malpedia,Watchdog,none,,,
+Malpedia,Water Bakunawa,none,,,
+Malpedia,Water Curupira,none,,,
+Malpedia,Water Gamayun,none,,,
+Malpedia,Water Kurita,none,,,
+Malpedia,Water Labbu,none,,,
+Malpedia,Water Makara,none,,,
+Malpedia,Water Saci,none,,,
+Malpedia,Water Sigbin,none,,,
+Malpedia,WeedSec,none,,,
+Malpedia,WeRedEvils,none,,,
+Malpedia,WhiteCobra,none,,,
+Malpedia,WildCard,none,,,
+Malpedia,WildPressure,none,,,
+Malpedia,WIP19,none,,,
+Malpedia,Witchetty,none,,,
+Malpedia,Worok,none,,,
+Malpedia,XakNet,none,,,
+Malpedia,XDSpy,none,,,
+Malpedia,Xiaoqiying,none,,,
+Malpedia,XinXin,none,,,
+Malpedia,Z-Pentest Alliance,none,,,
+Malpedia,Zarya,none,,,
+Malpedia,ZeffSec,none,,,
+Malpedia,ZeroSevenGroup,none,,,
+Malpedia,ZOMBIE SPIDER,none,,,
+Malpedia,ZooPark,none,,,
+Malpedia,[Vault 7/8],none,,,
+Malpedia,Stealth Mango and Tangelo,none,,,
