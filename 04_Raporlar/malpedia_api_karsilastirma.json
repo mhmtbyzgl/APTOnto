@@ -1,0 +1,86 @@
+{
+ "ozet": {
+  "karsilastirilan": 1010,
+  "ad_ayni": 1009,
+  "aka_ayni": 962,
+  "ulke_ayni": 1009,
+  "aile_ayni": 1000,
+  "aciklama_ayni": 1009,
+  "karar_ayni": 1005,
+  "html_eslesen": 180,
+  "html_eslesen_karar_ayni": 175
+ },
+ "karar_farklari": [
+  {
+   "slug": "apt41",
+   "html": [
+    "gid",
+    "G0044"
+   ],
+   "api": [
+    "gid",
+    "G0096"
+   ],
+   "aka_eklenen": [
+    "SPIRE CASTLE"
+   ],
+   "aka_cikan": []
+  },
+  {
+   "slug": "fin7",
+   "html": [
+    "gid",
+    "G0008"
+   ],
+   "api": [
+    "gid",
+    "G0046"
+   ],
+   "aka_eklenen": [
+    "WILD COMET"
+   ],
+   "aka_cikan": []
+  },
+  {
+   "slug": "apt17",
+   "html": [
+    "gid",
+    "G0001"
+   ],
+   "api": [
+    "gid",
+    "G0025"
+   ],
+   "aka_eklenen": [],
+   "aka_cikan": []
+  },
+  {
+   "slug": "dragonok",
+   "html": [
+    "gid",
+    "G0002"
+   ],
+   "api": [
+    "gid",
+    "G0017"
+   ],
+   "aka_eklenen": [],
+   "aka_cikan": []
+  },
+  {
+   "slug": "naikon",
+   "html": [
+    "gid",
+    "G0013"
+   ],
+   "api": [
+    "gid",
+    "G0019"
+   ],
+   "aka_eklenen": [
+    "NAIKON CASTLE"
+   ],
+   "aka_cikan": []
+  }
+ ]
+}

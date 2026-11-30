@@ -80,3 +80,22 @@ python3 02_Scriptler/build_instances.py \
 | Malpedia (Fraunhofer FKIE) | 19.06.2026'da çekildi | CC BY-NC-SA 3.0 (https://malpedia.caad.fkie.fraunhofer.de/usage/tos) |
 
 ETDA ve Malpedia verilerinden türetilen dosyalar (`aptonto-instances.ttl`, `aptonto-full.ttl`, `04_Raporlar/`) bu kaynakların ticari olmayan kullanım ve aynı lisansla paylaşım koşullarına tabidir.
+
+## Malpedia Verisini REST API ile İndirme
+
+Çalışmadaki Malpedia verisi 19.06.2026'da web sayfalarından toplanmıştır (`malpedia_scraper/`). Aynı alanlar kimlik doğrulama gerektirmeyen REST API ile de alınabilir; çıktı `build_instances.py --malpedia` ile doğrudan kullanılabilir:
+
+```
+python3 02_Scriptler/malpedia_scraper/malpedia_api.py \
+    --slugs 05_Kaynak_Veri/Malpedia/malpedia_scraper.json \
+    -o malpedia_api.json --cache malpedia_api_cache
+```
+
+API hız sınırı (HTTP 429) uygular; betik bekleyip yeniden dener ve kesilirse önbellekten devam eder.
+30.11.2026'da indirilen veri `05_Kaynak_Veri/Malpedia/malpedia_api_2026-11-30.json` dosyasındadır.
+
+`02_Scriptler/compare_malpedia.py` iki yolu alan ve eşleştirme kararı düzeyinde karşılaştırır (`04_Raporlar/malpedia_api_karsilastirma.json`): 1.010 aktörün 1.005'inde (%99,5) eşleştirme kararı aynıdır.
+
+## Bilinen Sorun: Birden Fazla G-ID İçeren Eş Anlamlı Listeleri
+
+Gömülü kimlik kuralı, eş anlamlılar listesinde birden fazla MITRE kimliği bulunan kayıtlarda listede ilk karşılaştığı kimliği seçer. Bu durum 7 Malpedia kaydından 6'sını (APT17, APT19, APT41, DragonOK, FIN7, Naikon) kaydın birincil adının gösterdiği gruptan farklı bir gruba bağlamıştır. `02_Scriptler/coklu_gid_etki.py`, birincil adı esas alan düzeltilmiş kuralın etkisini ölçer (`04_Raporlar/coklu_gid_etki.json`): zenginleşen grup 164 → 165, köken ülke atfı 151 → 152, StateSponsoredAPT 129 → 130. Depodaki ontoloji dosyaları ve bölümdeki değerler yayımlanan (düzeltilmemiş) bütünleştirmeye aittir.

@@ -1,0 +1,80 @@
+{
+ "orijinal": {
+  "triples": 45797,
+  "actors": 174,
+  "enriched": 164,
+  "d_uses": 174,
+  "d_aliasName": 157,
+  "d_attributedTo": 151,
+  "d_malpediaId": 150,
+  "d_etdaId": 145,
+  "d_motivation": 145,
+  "d_firstSeenDate": 145,
+  "d_targets": 140,
+  "d_conductedCampaign": 116,
+  "d_sponsor": 63,
+  "state_pattern": 129,
+  "ransom_pattern": 34,
+  "audit_malpedia": {
+   "alias-gid": 74,
+   "alias": 106,
+   "none": 827,
+   "ambiguous": 3
+  }
+ },
+ "duzeltilmis": {
+  "triples": 45795,
+  "actors": 174,
+  "enriched": 165,
+  "d_uses": 174,
+  "d_aliasName": 157,
+  "d_attributedTo": 152,
+  "d_malpediaId": 151,
+  "d_etdaId": 145,
+  "d_motivation": 145,
+  "d_firstSeenDate": 145,
+  "d_targets": 140,
+  "d_conductedCampaign": 116,
+  "d_sponsor": 63,
+  "state_pattern": 130,
+  "ransom_pattern": 34,
+  "audit_malpedia": {
+   "alias-gid": 74,
+   "alias": 106,
+   "none": 827,
+   "ambiguous": 3
+  }
+ },
+ "degisen_atamalar": [
+  [
+   "APT17",
+   "G0001",
+   "G0025"
+  ],
+  [
+   "APT19",
+   "G0009",
+   "G0073"
+  ],
+  [
+   "APT41",
+   "G0044",
+   "G0096"
+  ],
+  [
+   "DragonOK",
+   "G0002",
+   "G0017"
+  ],
+  [
+   "FIN7",
+   "G0008",
+   "G0046"
+  ],
+  [
+   "Naikon",
+   "G0013",
+   "G0019"
+  ]
+ ]
+}
