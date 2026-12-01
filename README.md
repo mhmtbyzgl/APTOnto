@@ -33,6 +33,7 @@ besleyen veri hattı.
 04_Raporlar/
     match_report.json   → Eşleştirme istatistikleri (kaç kayıt nasıl eşleşti)
     match_audit.csv     → Her eşleşmenin denetim kaydı (manuel doğrulama için)
+    eslestirme_dogrulama.xlsx → 140 kayıtlık elle doğrulama tablosu
 
 05_Kaynak_Veri/
     MITRE/enterprise-attack.json          → MITRE ATT&CK STIX (omurga)
@@ -80,6 +81,15 @@ python3 02_Scriptler/build_instances.py \
 | Malpedia (Fraunhofer FKIE) | 19.06.2026'da çekildi | CC BY-NC-SA 3.0 (https://malpedia.caad.fkie.fraunhofer.de/usage/tos) |
 
 ETDA ve Malpedia verilerinden türetilen dosyalar (`aptonto-instances.ttl`, `aptonto-full.ttl`, `04_Raporlar/`) bu kaynakların ticari olmayan kullanım ve aynı lisansla paylaşım koşullarına tabidir.
+
+## Eşleştirme Doğrulaması
+
+`04_Raporlar/eslestirme_dogrulama.xlsx`, `match_audit.csv`'deki 1.513 kayıttan tabakalı rastgele seçilen 140 kaydın elle doğrulamasını içerir (seed = 42):
+
+- **İlk 50 kayıt:** 15 kimlik, 15 takma ad, 6 belirsiz (tamamı), 14 eşleşmeyen. Birinci yazar MITRE ATT&CK grup sayfalarından etiketledi.
+- **Ek 90 kayıt (Aralık 2026):** aynı üreteç sürdürülerek kalan kayıtlardan 15 kimlik, 15 takma ad, 60 eşleşmeyen. Etiketler ATT&CK v19.1 STIX verisindeki ad, takma ad ve açıklamalar ile kaynak kaydın açıklaması taranarak çıkarıldı ve birinci yazar tarafından gözden geçirildi. Her kararın gerekçesi `Not` sütunundadır.
+
+Ek örneklem `02_Scriptler/ek_orneklem.py` ile yeniden üretilebilir (`05_Kaynak_Veri/MITRE/enterprise-attack.json` gerekir). Katman bazında %95 Clopper–Pearson aralıkları `Sonuç` sayfasında hesaplanır.
 
 ## Malpedia Verisini REST API ile İndirme
 
